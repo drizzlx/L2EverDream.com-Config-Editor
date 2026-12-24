@@ -2,7 +2,7 @@
 
 Skills, buffs, damage and class balance.
 
-**80 settings** in the **Skills & Combat** category of the Server tab. [All categories](Settings-Reference) · [How to read this page](Settings-Reference#how-to-read-these-pages)
+**80 settings** in the **Skills & Combat** category of the Server tab. [All categories](Settings-Reference.md) · [How to read this page](Settings-Reference.md#how-to-read-these-pages)
 
 ## Skills & learning
 
@@ -30,7 +30,7 @@ Turns on the list of skills with their own duration below. Takes effect the next
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Custom skill durations](Settings-Skills-Combat#custom-skill-durations-skilldurationlist) — it only works while this is On
+- **Controls:** [Custom skill durations](Settings-Skills-Combat.md#custom-skill-durations-skilldurationlist) — it only works while this is On
 
 ### Custom skill durations (SkillDurationList)
 
@@ -39,7 +39,7 @@ Turns on the list of skills with their own duration below. Takes effect the next
 Choose skills and how long their effect lasts, up to 12 hours. The server uses the new duration for everyone who casts the skill (you, simulated players and monsters). Takes effect the next time the world starts.
 
 - **Allowed:** `skillId,seconds` pairs (edited on its own page)
-- **Needs:** [Use custom skill durations](Settings-Skills-Combat#use-custom-skill-durations-enablemodifyskillduration) to be On — This list is ignored until custom skill durations are switched on.
+- **Needs:** [Use custom skill durations](Settings-Skills-Combat.md#use-custom-skill-durations-enablemodifyskillduration) to be On — This list is ignored until custom skill durations are switched on.
 
 ### Use custom skill cooldowns (EnableModifySkillReuse)
 
@@ -49,7 +49,7 @@ When this is enabled it will read the "SkillReuseList" option.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Custom skill cooldowns](Settings-Skills-Combat#custom-skill-cooldowns-skillreuselist) — it only works while this is On
+- **Controls:** [Custom skill cooldowns](Settings-Skills-Combat.md#custom-skill-cooldowns-skillreuselist) — it only works while this is On
 
 ### Custom skill cooldowns (SkillReuseList)
 
@@ -58,7 +58,7 @@ When this is enabled it will read the "SkillReuseList" option.
 Format: skillId,milliseconds;skillId,milliseconds.
 
 - **Allowed:** `id,value` pairs separated by semicolons, e.g. `57,2;4037,1.5`
-- **Needs:** [Use custom skill cooldowns](Settings-Skills-Combat#use-custom-skill-cooldowns-enablemodifyskillreuse) to be On — This list is ignored until custom skill cooldowns are switched on.
+- **Needs:** [Use custom skill cooldowns](Settings-Skills-Combat.md#use-custom-skill-cooldowns-enablemodifyskillreuse) to be On — This list is ignored until custom skill cooldowns are switched on.
 
 ### Learn class skills automatically (AutoLearnSkills)
 
@@ -68,8 +68,8 @@ If it's true all class skills will be delivered upon level up and login.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Also auto-learn skills that normally need a book](Settings-Skills-Combat#also-auto-learn-skills-that-normally-need-a-book-autolearnskillswithoutitems) — it only works while this is On
-- **Controls:** [Also auto-learn Forgotten Scroll skills](Settings-Skills-Combat#also-auto-learn-forgotten-scroll-skills-autolearnforgottenscrollskills) — it only works while this is On
+- **Controls:** [Also auto-learn skills that normally need a book](Settings-Skills-Combat.md#also-auto-learn-skills-that-normally-need-a-book-autolearnskillswithoutitems) — it only works while this is On
+- **Controls:** [Also auto-learn Forgotten Scroll skills](Settings-Skills-Combat.md#also-auto-learn-forgotten-scroll-skills-autolearnforgottenscrollskills) — it only works while this is On
 
 ### Also auto-learn skills that normally need a book (AutoLearnSkillsWithoutItems)
 
@@ -79,7 +79,7 @@ Auto learn skills that need items to be learned. Forgotten Scroll skills have th
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Learn class skills automatically](Settings-Skills-Combat#learn-class-skills-automatically-autolearnskills) to be On — Only applies while skills are learned automatically.
+- **Needs:** [Learn class skills automatically](Settings-Skills-Combat.md#learn-class-skills-automatically-autolearnskills) to be On — Only applies while skills are learned automatically.
 
 ### Also auto-learn Forgotten Scroll skills (AutoLearnForgottenScrollSkills)
 
@@ -89,7 +89,7 @@ If it's true skills from forgotten scrolls will be delivered upon level up and l
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Learn class skills automatically](Settings-Skills-Combat#learn-class-skills-automatically-autolearnskills) to be On — Only applies while skills are learned automatically.
+- **Needs:** [Learn class skills automatically](Settings-Skills-Combat.md#learn-class-skills-automatically-autolearnskills) to be On — Only applies while skills are learned automatically.
 
 ### Clan skills require Life Crystals (LifeCrystalNeeded)
 
@@ -569,7 +569,7 @@ Restore buff if the original caster was a Player.
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Controls:** […when cancelled in the Olympiad](Settings-Skills-Combat#when-cancelled-in-the-olympiad-returnplayerolys) — it only works while this is On
+- **Controls:** […when cancelled in the Olympiad](Settings-Skills-Combat.md#when-cancelled-in-the-olympiad-returnplayerolys) — it only works while this is On
 
 ### …when cancelled in the Olympiad (ReturnPlayerOlys)
 
@@ -579,7 +579,7 @@ Restore buffs for Players who are currently participating in the Olympiad. This 
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** […when cancelled by players](Settings-Skills-Combat#when-cancelled-by-players-returnplayer) to be On — Olympiad returns only apply when returning buffs cancelled by players.
+- **Needs:** […when cancelled by players](Settings-Skills-Combat.md#when-cancelled-by-players-returnplayer) to be On — Olympiad returns only apply when returning buffs cancelled by players.
 
 ### Buffs come back after (TimeToReturn)
 

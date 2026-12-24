@@ -2,7 +2,7 @@
 
 Shops, private stores, offline trading, manor and money.
 
-**46 settings** in the **Economy & Trade** category of the Server tab. [All categories](Settings-Reference) · [How to read this page](Settings-Reference#how-to-read-these-pages)
+**46 settings** in the **Economy & Trade** category of the Server tab. [All categories](Settings-Reference.md) · [How to read this page](Settings-Reference.md#how-to-read-these-pages)
 
 ## NPC shops & multisell
 
@@ -39,8 +39,8 @@ If True player can try on weapon and armor in shop.
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Controls:** [Try-on lasts](Settings-Economy-Trade#try-on-lasts-weardelay) — it only works while this is On
-- **Controls:** [Try-on price](Settings-Economy-Trade#try-on-price-wearprice) — it only works while this is On
+- **Controls:** [Try-on lasts](Settings-Economy-Trade.md#try-on-lasts-weardelay) — it only works while this is On
+- **Controls:** [Try-on price](Settings-Economy-Trade.md#try-on-price-wearprice) — it only works while this is On
 
 ### Try-on lasts (WearDelay)
 
@@ -48,7 +48,7 @@ If True player can try on weapon and armor in shop.
 
 - **Default:** `5`
 - **Allowed:** 0 – 2147483647 seconds
-- **Needs:** [Allow trying on gear in shops](Settings-Economy-Trade#allow-trying-on-gear-in-shops-allowwear) to be On — Trying on gear is off.
+- **Needs:** [Allow trying on gear in shops](Settings-Economy-Trade.md#allow-trying-on-gear-in-shops-allowwear) to be On — Trying on gear is off.
 
 ### Try-on price (WearPrice)
 
@@ -58,7 +58,7 @@ Adena cost to try on an item.
 
 - **Default:** `10`
 - **Allowed:** 0 – 2147483647 adena
-- **Needs:** [Allow trying on gear in shops](Settings-Economy-Trade#allow-trying-on-gear-in-shops-allowwear) to be On — Trying on gear is off.
+- **Needs:** [Allow trying on gear in shops](Settings-Economy-Trade.md#allow-trying-on-gear-in-shops-allowwear) to be On — Trying on gear is off.
 
 ### NPC shops pay nothing for items (MerchantZeroSellPrice)
 
@@ -97,18 +97,18 @@ Option to enable or disable offline trade feature.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Private workshops stay open after logout](Settings-Economy-Trade#private-workshops-stay-open-after-logout-offlinecraftenable) — it only works while this is On
-- **Controls:** [Only in peace zones](Settings-Economy-Trade#only-in-peace-zones-offlinemodeinpeacezone) — it only works while this is On
-- **Controls:** [Offline traders can't be hurt](Settings-Economy-Trade#offline-traders-can-t-be-hurt-offlinemodenodamage) — it only works while this is On
-- **Controls:** [Color the names of offline traders](Settings-Economy-Trade#color-the-names-of-offline-traders-offlinesetnamecolor) — it only works while this is On
-- **Controls:** [Offline traders earn fame](Settings-Economy-Trade#offline-traders-earn-fame-offlinefame) — it only works while this is On
-- **Controls:** [Reopen offline stores after a restart](Settings-Economy-Trade#reopen-offline-stores-after-a-restart-restoreoffliners) — it only works while this is On
-- **Controls:** [Close offline stores after](Settings-Economy-Trade#close-offline-stores-after-offlinemaxdays) — it only works while this is On
-- **Controls:** [Log out traders who sold everything](Settings-Economy-Trade#log-out-traders-who-sold-everything-offlinedisconnectfinished) — it only works while this is On
-- **Controls:** [Close offline stores when the account logs in](Settings-Economy-Trade#close-offline-stores-when-the-account-logs-in-offlinedisconnectsameaccount) — it only works while this is On
-- **Controls:** [Save offline stores immediately](Settings-Economy-Trade#save-offline-stores-immediately-storeofflinetradeinrealtime) — it only works while this is On
-- **Controls:** [Enable the .offline command](Settings-Economy-Trade#enable-the-offline-command-enableofflinecommand) — it only works while this is On
-- **Controls:** [Visual effect on offline traders](Settings-Economy-Trade#visual-effect-on-offline-traders-offlineabnormaleffect) — it only works while this is On
+- **Controls:** [Private workshops stay open after logout](Settings-Economy-Trade.md#private-workshops-stay-open-after-logout-offlinecraftenable) — it only works while this is On
+- **Controls:** [Only in peace zones](Settings-Economy-Trade.md#only-in-peace-zones-offlinemodeinpeacezone) — it only works while this is On
+- **Controls:** [Offline traders can't be hurt](Settings-Economy-Trade.md#offline-traders-can-t-be-hurt-offlinemodenodamage) — it only works while this is On
+- **Controls:** [Color the names of offline traders](Settings-Economy-Trade.md#color-the-names-of-offline-traders-offlinesetnamecolor) — it only works while this is On
+- **Controls:** [Offline traders earn fame](Settings-Economy-Trade.md#offline-traders-earn-fame-offlinefame) — it only works while this is On
+- **Controls:** [Reopen offline stores after a restart](Settings-Economy-Trade.md#reopen-offline-stores-after-a-restart-restoreoffliners) — it only works while this is On
+- **Controls:** [Close offline stores after](Settings-Economy-Trade.md#close-offline-stores-after-offlinemaxdays) — it only works while this is On
+- **Controls:** [Log out traders who sold everything](Settings-Economy-Trade.md#log-out-traders-who-sold-everything-offlinedisconnectfinished) — it only works while this is On
+- **Controls:** [Close offline stores when the account logs in](Settings-Economy-Trade.md#close-offline-stores-when-the-account-logs-in-offlinedisconnectsameaccount) — it only works while this is On
+- **Controls:** [Save offline stores immediately](Settings-Economy-Trade.md#save-offline-stores-immediately-storeofflinetradeinrealtime) — it only works while this is On
+- **Controls:** [Enable the .offline command](Settings-Economy-Trade.md#enable-the-offline-command-enableofflinecommand) — it only works while this is On
+- **Controls:** [Visual effect on offline traders](Settings-Economy-Trade.md#visual-effect-on-offline-traders-offlineabnormaleffect) — it only works while this is On
 
 ### Private workshops stay open after logout (OfflineCraftEnable)
 
@@ -118,7 +118,7 @@ Option to enable or disable offline craft feature.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Private stores stay open after logout](Settings-Economy-Trade#private-stores-stay-open-after-logout-offlinetradeenable) to be On
+- **Needs:** [Private stores stay open after logout](Settings-Economy-Trade.md#private-stores-stay-open-after-logout-offlinetradeenable) to be On
 
 ### Only in peace zones (OfflineModeInPeaceZone)
 
@@ -128,7 +128,7 @@ If set to True, off-line shops will be possible only peace zones.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Private stores stay open after logout](Settings-Economy-Trade#private-stores-stay-open-after-logout-offlinetradeenable) to be On
+- **Needs:** [Private stores stay open after logout](Settings-Economy-Trade.md#private-stores-stay-open-after-logout-offlinetradeenable) to be On
 
 ### Offline traders can't be hurt (OfflineModeNoDamage)
 
@@ -138,7 +138,7 @@ If set to True, players in off-line shop mode wont take any damage, thus they ca
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Private stores stay open after logout](Settings-Economy-Trade#private-stores-stay-open-after-logout-offlinetradeenable) to be On
+- **Needs:** [Private stores stay open after logout](Settings-Economy-Trade.md#private-stores-stay-open-after-logout-offlinetradeenable) to be On
 
 ### Color the names of offline traders (OfflineSetNameColor)
 
@@ -148,8 +148,8 @@ If set to True, name color will be changed then entering offline mode.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Private stores stay open after logout](Settings-Economy-Trade#private-stores-stay-open-after-logout-offlinetradeenable) to be On
-- **Controls:** [Offline trader name color](Settings-Economy-Trade#offline-trader-name-color-offlinenamecolor) — it only works while this is On
+- **Needs:** [Private stores stay open after logout](Settings-Economy-Trade.md#private-stores-stay-open-after-logout-offlinetradeenable) to be On
+- **Controls:** [Offline trader name color](Settings-Economy-Trade.md#offline-trader-name-color-offlinenamecolor) — it only works while this is On
 
 ### Offline trader name color (OfflineNameColor)
 
@@ -159,7 +159,7 @@ Hex color, e.g. 808080.
 
 - **Default:** `808080`
 - **Allowed:** a 6-digit colour code, e.g. `00FF00`
-- **Needs:** [Color the names of offline traders](Settings-Economy-Trade#color-the-names-of-offline-traders-offlinesetnamecolor) to be On — Name coloring for offline traders is off.
+- **Needs:** [Color the names of offline traders](Settings-Economy-Trade.md#color-the-names-of-offline-traders-offlinesetnamecolor) to be On — Name coloring for offline traders is off.
 
 ### Offline traders earn fame (OfflineFame)
 
@@ -169,7 +169,7 @@ Allow fame for characters in offline mode.
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Needs:** [Private stores stay open after logout](Settings-Economy-Trade#private-stores-stay-open-after-logout-offlinetradeenable) to be On
+- **Needs:** [Private stores stay open after logout](Settings-Economy-Trade.md#private-stores-stay-open-after-logout-offlinetradeenable) to be On
 
 ### Reopen offline stores after a restart (RestoreOffliners)
 
@@ -179,7 +179,7 @@ Restore offline traders after restart/shutdown.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Private stores stay open after logout](Settings-Economy-Trade#private-stores-stay-open-after-logout-offlinetradeenable) to be On
+- **Needs:** [Private stores stay open after logout](Settings-Economy-Trade.md#private-stores-stay-open-after-logout-offlinetradeenable) to be On
 
 ### Close offline stores after (OfflineMaxDays)
 
@@ -189,7 +189,7 @@ Restore offline traders after restart/shutdown.
 
 - **Default:** `10`
 - **Allowed:** 0 – 2147483647 days
-- **Needs:** [Private stores stay open after logout](Settings-Economy-Trade#private-stores-stay-open-after-logout-offlinetradeenable) to be On
+- **Needs:** [Private stores stay open after logout](Settings-Economy-Trade.md#private-stores-stay-open-after-logout-offlinetradeenable) to be On
 
 ### Log out traders who sold everything (OfflineDisconnectFinished)
 
@@ -199,7 +199,7 @@ Disconnect shop after finished selling, buying.
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Needs:** [Private stores stay open after logout](Settings-Economy-Trade#private-stores-stay-open-after-logout-offlinetradeenable) to be On
+- **Needs:** [Private stores stay open after logout](Settings-Economy-Trade.md#private-stores-stay-open-after-logout-offlinetradeenable) to be On
 
 ### Close offline stores when the account logs in (OfflineDisconnectSameAccount)
 
@@ -209,7 +209,7 @@ Disconnect shop when character from same account logins to the game.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Private stores stay open after logout](Settings-Economy-Trade#private-stores-stay-open-after-logout-offlinetradeenable) to be On
+- **Needs:** [Private stores stay open after logout](Settings-Economy-Trade.md#private-stores-stay-open-after-logout-offlinetradeenable) to be On
 
 ### Save offline stores immediately (StoreOfflineTradeInRealtime)
 
@@ -219,7 +219,7 @@ Store offline trader transactions in realtime. Uses more datatabase resources, b
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Needs:** [Private stores stay open after logout](Settings-Economy-Trade#private-stores-stay-open-after-logout-offlinetradeenable) to be On
+- **Needs:** [Private stores stay open after logout](Settings-Economy-Trade.md#private-stores-stay-open-after-logout-offlinetradeenable) to be On
 
 ### Enable the .offline command (EnableOfflineCommand)
 
@@ -229,7 +229,7 @@ Enable .offline command for logging out.
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Needs:** [Private stores stay open after logout](Settings-Economy-Trade#private-stores-stay-open-after-logout-offlinetradeenable) to be On
+- **Needs:** [Private stores stay open after logout](Settings-Economy-Trade.md#private-stores-stay-open-after-logout-offlinetradeenable) to be On
 
 ### Visual effect on offline traders (OfflineAbnormalEffect)
 
@@ -237,7 +237,7 @@ Enable .offline command for logging out.
 
 Abnormal effect for offline traders. Can use multiple enums separated by commas to choose random effect. Leave empty to disable. Example: SLEEP
 
-- **Needs:** [Private stores stay open after logout](Settings-Economy-Trade#private-stores-stay-open-after-logout-offlinetradeenable) to be On
+- **Needs:** [Private stores stay open after logout](Settings-Economy-Trade.md#private-stores-stay-open-after-logout-offlinetradeenable) to be On
 
 ## Selling buffs
 
@@ -249,11 +249,11 @@ Enable/Disable selling buffs
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [MP cost of sold buffs](Settings-Economy-Trade#mp-cost-of-sold-buffs-mpcostmultipler) — it only works while this is On
-- **Controls:** [Payment item ID](Settings-Economy-Trade#payment-item-id-paymentid) — it only works while this is On
-- **Controls:** [Lowest buff price](Settings-Economy-Trade#lowest-buff-price-minimumprice) — it only works while this is On
-- **Controls:** [Highest buff price](Settings-Economy-Trade#highest-buff-price-maximumprice) — it only works while this is On
-- **Controls:** [Most buffs in one shop](Settings-Economy-Trade#most-buffs-in-one-shop-maxbuffs) — it only works while this is On
+- **Controls:** [MP cost of sold buffs](Settings-Economy-Trade.md#mp-cost-of-sold-buffs-mpcostmultipler) — it only works while this is On
+- **Controls:** [Payment item ID](Settings-Economy-Trade.md#payment-item-id-paymentid) — it only works while this is On
+- **Controls:** [Lowest buff price](Settings-Economy-Trade.md#lowest-buff-price-minimumprice) — it only works while this is On
+- **Controls:** [Highest buff price](Settings-Economy-Trade.md#highest-buff-price-maximumprice) — it only works while this is On
+- **Controls:** [Most buffs in one shop](Settings-Economy-Trade.md#most-buffs-in-one-shop-maxbuffs) — it only works while this is On
 
 ### MP cost of sold buffs (MpCostMultipler)
 
@@ -263,7 +263,7 @@ Multipler for mana cost of buffs
 
 - **Default:** `1`
 - **Allowed:** 0 – 2147483647 times
-- **Needs:** [Players can sell their buffs (.sellbuffs)](Settings-Economy-Trade#players-can-sell-their-buffs-sellbuffs-sellbuffenable) to be On
+- **Needs:** [Players can sell their buffs (.sellbuffs)](Settings-Economy-Trade.md#players-can-sell-their-buffs-sellbuffs-sellbuffenable) to be On
 
 ### Payment item ID (PaymentID)
 
@@ -273,7 +273,7 @@ Multipler for mana cost of buffs
 
 - **Default:** `57`
 - **Allowed:** 0 – 2147483647
-- **Needs:** [Players can sell their buffs (.sellbuffs)](Settings-Economy-Trade#players-can-sell-their-buffs-sellbuffs-sellbuffenable) to be On
+- **Needs:** [Players can sell their buffs (.sellbuffs)](Settings-Economy-Trade.md#players-can-sell-their-buffs-sellbuffs-sellbuffenable) to be On
 
 ### Lowest buff price (MinimumPrice)
 
@@ -283,7 +283,7 @@ Minimum price of every buff
 
 - **Default:** `100000`
 - **Allowed:** 0 – 9223372036854775807
-- **Needs:** [Players can sell their buffs (.sellbuffs)](Settings-Economy-Trade#players-can-sell-their-buffs-sellbuffs-sellbuffenable) to be On
+- **Needs:** [Players can sell their buffs (.sellbuffs)](Settings-Economy-Trade.md#players-can-sell-their-buffs-sellbuffs-sellbuffenable) to be On
 
 ### Highest buff price (MaximumPrice)
 
@@ -293,7 +293,7 @@ Maximum price of every buff
 
 - **Default:** `100000000`
 - **Allowed:** 0 – 9223372036854775807
-- **Needs:** [Players can sell their buffs (.sellbuffs)](Settings-Economy-Trade#players-can-sell-their-buffs-sellbuffs-sellbuffenable) to be On
+- **Needs:** [Players can sell their buffs (.sellbuffs)](Settings-Economy-Trade.md#players-can-sell-their-buffs-sellbuffs-sellbuffenable) to be On
 
 ### Most buffs in one shop (MaxBuffs)
 
@@ -303,7 +303,7 @@ Maximum count of buffs in sell list
 
 - **Default:** `15`
 - **Allowed:** 0 – 2147483647
-- **Needs:** [Players can sell their buffs (.sellbuffs)](Settings-Economy-Trade#players-can-sell-their-buffs-sellbuffs-sellbuffenable) to be On
+- **Needs:** [Players can sell their buffs (.sellbuffs)](Settings-Economy-Trade.md#players-can-sell-their-buffs-sellbuffs-sellbuffenable) to be On
 
 ## Manor
 
@@ -367,7 +367,7 @@ Manor Save Type. True = Save data into the database after every action
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Save the manor every](Settings-Economy-Trade#save-the-manor-every-altmanorsaveperiodrate) — it only works while this is Off
+- **Controls:** [Save the manor every](Settings-Economy-Trade.md#save-the-manor-every-altmanorsaveperiodrate) — it only works while this is Off
 
 ### Save the manor every (AltManorSavePeriodRate)
 
@@ -377,7 +377,7 @@ Manor Save Period (used only if AltManorSaveAllActions = False)
 
 - **Default:** `2`
 - **Allowed:** 0 – 2147483647 hours
-- **Needs:** [Save the manor after every action](Settings-Economy-Trade#save-the-manor-after-every-action-altmanorsaveallactions) to be Off — Not used while the manor saves after every action.
+- **Needs:** [Save the manor after every action](Settings-Economy-Trade.md#save-the-manor-after-every-action-altmanorsaveallactions) to be Off — Not used while the manor saves after every action.
 
 ### Manor crop harvest rate (RateDropManor)
 
@@ -396,8 +396,8 @@ Enable/Disable Banking System
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Gold bars per exchange](Settings-Economy-Trade#gold-bars-per-exchange-bankinggoldbarcount) — it only works while this is On
-- **Controls:** [Adena per exchange](Settings-Economy-Trade#adena-per-exchange-bankingadenacount) — it only works while this is On
+- **Controls:** [Gold bars per exchange](Settings-Economy-Trade.md#gold-bars-per-exchange-bankinggoldbarcount) — it only works while this is On
+- **Controls:** [Adena per exchange](Settings-Economy-Trade.md#adena-per-exchange-bankingadenacount) — it only works while this is On
 
 ### Gold bars per exchange (BankingGoldbarCount)
 
@@ -407,7 +407,7 @@ Amount of Goldbars a player gets when they use the ".deposit" command. Also the 
 
 - **Default:** `1`
 - **Allowed:** 0 – 2147483647
-- **Needs:** [Enable banking (.deposit / .withdraw)](Settings-Economy-Trade#enable-banking-deposit-withdraw-bankingenabled) to be On
+- **Needs:** [Enable banking (.deposit / .withdraw)](Settings-Economy-Trade.md#enable-banking-deposit-withdraw-bankingenabled) to be On
 
 ### Adena per exchange (BankingAdenaCount)
 
@@ -417,7 +417,7 @@ Amount of Adena a player gets when they use the ".withdraw" command. Also the sa
 
 - **Default:** `500000000`
 - **Allowed:** 0 – 2147483647 adena
-- **Needs:** [Enable banking (.deposit / .withdraw)](Settings-Economy-Trade#enable-banking-deposit-withdraw-bankingenabled) to be On
+- **Needs:** [Enable banking (.deposit / .withdraw)](Settings-Economy-Trade.md#enable-banking-deposit-withdraw-bankingenabled) to be On
 
 ## Scheme buffer
 

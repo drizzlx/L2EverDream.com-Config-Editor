@@ -9,7 +9,7 @@ Requires Windows and the [.NET 10 SDK](https://dotnet.microsoft.com/download). P
 catalog.
 
 ```
-git clone https://github.com/PlexXoniC/L2EverDream.com-Config-Editor.git
+git clone https://github.com/drizzlx/L2EverDream.com-Config-Editor.git
 cd L2EverDream.com-Config-Editor
 dotnet build L2EverdreamConfig.slnx
 dotnet test tests/L2Config.Core.Tests
@@ -107,19 +107,7 @@ from a demo world with made-up characters (the procedure is in `PROJECT.md`).
 - **`SkillDurationList`** is keyed by skill ID for every caster, skips toggles, and for enchanted "+Time" levels 100–139 adds the listed
   seconds instead of replacing the duration. The skill list is read from the datapack.
 
-## Updating this wiki
+## Updating these guides
 
-The wiki's source is `docs/wiki/` in the main repository. Page file names are wiki page names (`Server-Settings.md` → *Server
-Settings*); `_Sidebar.md` and `_Footer.md` appear on every page. Images link to `docs/images/` on the main branch. To publish:
-
-1. The first time only, create one page on GitHub (**Wiki › Create the first page** › **Save page**) so the wiki repository exists.
-2. Clone it next to the main repository, copy the pages over, and push:
-
-```
-git clone https://github.com/PlexXoniC/L2EverDream.com-Config-Editor.wiki.git
-copy L2EverDream.com-Config-Editor\docs\wiki\*.md L2EverDream.com-Config-Editor.wiki\
-cd L2EverDream.com-Config-Editor.wiki
-git add -A
-git commit -m "Update wiki"
-git push
-```
+The guides are the files in `docs/wiki/`; there is no separate GitHub wiki. Link between pages with the file name
+(`Server-Settings.md`). `_Sidebar.md` is the list of pages. Images link to `docs/images/` on the main branch.

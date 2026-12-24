@@ -2,16 +2,16 @@
 
 The **Client** tab edits your Lineage 2 client's settings: **81 settings** from two files in the client's `system` folder.
 
-![The Client tab](https://raw.githubusercontent.com/PlexXoniC/L2EverDream.com-Config-Editor/main/docs/images/client.png)
+![The Client tab](https://raw.githubusercontent.com/drizzlx/L2EverDream.com-Config-Editor/main/docs/images/client.png)
 
 | Category | Groups |
 |---|---|
-| [Graphics](Settings-Graphics) | Display · Detail & effects · Draw distance · Window |
-| [Sound](Settings-Sound) | Volume |
-| [Gameplay & Interface](Settings-Gameplay-Interface) | Names shown · Chat & messages · Camera & controls · Interface · Language & font |
-| [Connection & Login](Settings-Connection-Login) | Server · Automatic login |
+| [Graphics](Settings-Graphics.md) | Display · Detail & effects · Draw distance · Window |
+| [Sound](Settings-Sound.md) | Volume |
+| [Gameplay & Interface](Settings-Gameplay-Interface.md) | Names shown · Chat & messages · Camera & controls · Interface · Language & font |
+| [Connection & Login](Settings-Connection-Login.md) | Server · Automatic login |
 
-The section list, search, filters and setting cards work exactly as on the [Server tab](Server-Settings).
+The section list, search, filters and setting cards work exactly as on the [Server tab](Server-Settings.md).
 
 ## The three files
 

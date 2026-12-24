@@ -12,31 +12,31 @@ search box at the top of the page.
 
 | Category | Settings | What it covers |
 |---|---|---|
-| [Your World](Settings-Your-World) | 5 | The L2Everdream world profile the launcher starts with. |
-| [Rates & Rewards](Settings-Rates-Rewards) | 50 | How fast characters level and how much monsters and quests give. |
-| [Characters](Settings-Characters) | 118 | Creating characters, levels, stats, limits and everyday rules. |
-| [Skills & Combat](Settings-Skills-Combat) | 80 | Skills, buffs, damage and class balance. |
-| [Items & Enchanting](Settings-Items-Enchanting) | 50 | Enchanting, augmenting, crafting and items on the ground. |
-| [Economy & Trade](Settings-Economy-Trade) | 46 | Shops, private stores, offline trading, manor and money. |
-| [PvP & Karma](Settings-PvP-Karma) | 83 | Player killing, karma, fame and PvP rewards. |
-| [Clans & Sieges](Settings-Clans-Sieges) | 223 | Clans, alliances, castles, fortresses, clan halls and sieges. |
-| [Olympiad & Heroes](Settings-Olympiad-Heroes) | 30 | The Grand Olympiad schedule, rules and rewards. |
-| [Events & Activities](Settings-Events-Activities) | 69 | Seven Signs, Dimensional Rift, lottery, fishing, weddings and instances. |
-| [Monsters & Bosses](Settings-Monsters-Bosses) | 127 | Monster behaviour, champions, stat multipliers and boss spawns. |
-| [Chat & Community](Settings-Chat-Community) | 41 | Chat channels, filters, Community Board, languages and messages. |
-| [Convenience Features](Settings-Convenience-Features) | 82 | Optional helpers: auto-play, auto-potions, free mounts and service NPCs. |
-| [GM & Administration](Settings-GM-Administration) | 33 | Game Master powers, punishments and logging. |
-| [Protection & Anti-cheat](Settings-Protection-Anti-cheat) | 112 | Flood protection, captcha, dual-boxing and login security. |
-| [Server & Performance](Settings-Server-Performance) | 178 | Technical server settings. Most players never need these. |
+| [Your World](Settings-Your-World.md) | 5 | The L2Everdream world profile the launcher starts with. |
+| [Rates & Rewards](Settings-Rates-Rewards.md) | 50 | How fast characters level and how much monsters and quests give. |
+| [Characters](Settings-Characters.md) | 118 | Creating characters, levels, stats, limits and everyday rules. |
+| [Skills & Combat](Settings-Skills-Combat.md) | 80 | Skills, buffs, damage and class balance. |
+| [Items & Enchanting](Settings-Items-Enchanting.md) | 50 | Enchanting, augmenting, crafting and items on the ground. |
+| [Economy & Trade](Settings-Economy-Trade.md) | 46 | Shops, private stores, offline trading, manor and money. |
+| [PvP & Karma](Settings-PvP-Karma.md) | 83 | Player killing, karma, fame and PvP rewards. |
+| [Clans & Sieges](Settings-Clans-Sieges.md) | 223 | Clans, alliances, castles, fortresses, clan halls and sieges. |
+| [Olympiad & Heroes](Settings-Olympiad-Heroes.md) | 30 | The Grand Olympiad schedule, rules and rewards. |
+| [Events & Activities](Settings-Events-Activities.md) | 69 | Seven Signs, Dimensional Rift, lottery, fishing, weddings and instances. |
+| [Monsters & Bosses](Settings-Monsters-Bosses.md) | 127 | Monster behaviour, champions, stat multipliers and boss spawns. |
+| [Chat & Community](Settings-Chat-Community.md) | 41 | Chat channels, filters, Community Board, languages and messages. |
+| [Convenience Features](Settings-Convenience-Features.md) | 82 | Optional helpers: auto-play, auto-potions, free mounts and service NPCs. |
+| [GM & Administration](Settings-GM-Administration.md) | 33 | Game Master powers, punishments and logging. |
+| [Protection & Anti-cheat](Settings-Protection-Anti-cheat.md) | 112 | Flood protection, captcha, dual-boxing and login security. |
+| [Server & Performance](Settings-Server-Performance.md) | 178 | Technical server settings. Most players never need these. |
 
 ## Client tab
 
 | Category | Settings | What it covers |
 |---|---|---|
-| [Graphics](Settings-Graphics) | 40 | Resolution, detail, draw distance and effects in the game client. |
-| [Sound](Settings-Sound) | 5 | Volume levels in the game client. |
-| [Gameplay & Interface](Settings-Gameplay-Interface) | 31 | Names above heads, chat, camera and interface options. |
-| [Connection & Login](Settings-Connection-Login) | 6 | Where the client connects and automatic login. |
+| [Graphics](Settings-Graphics.md) | 40 | Resolution, detail, draw distance and effects in the game client. |
+| [Sound](Settings-Sound.md) | 5 | Volume levels in the game client. |
+| [Gameplay & Interface](Settings-Gameplay-Interface.md) | 31 | Names above heads, chat, camera and interface options. |
+| [Connection & Login](Settings-Connection-Login.md) | 6 | Where the client connects and automatic login. |
 
 ## How to read these pages
 
@@ -63,5 +63,5 @@ Each setting looks like this:
 | **Works with** | A related setting worth looking at together |
 
 Server settings take effect the next time you start your world from the launcher; client settings the next time you
-start Lineage 2. See [Server settings](Server-Settings) and [Client settings](Client-Settings) for how to find,
+start Lineage 2. See [Server settings](Server-Settings.md) and [Client settings](Client-Settings.md) for how to find,
 change and save them.

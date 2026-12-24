@@ -18,7 +18,7 @@ A standalone Windows desktop app (C# / WPF, one self-contained `.exe`, no instal
 | **Local only** | Edits the world on this PC and the client on this PC. Never the public L2Everdream servers. |
 | **Editor only** | Never starts or stops the server, database or client — that is the launcher's job. It only reads a port and the process list to warn that changes apply on the next start. |
 | **Every config it can** | Server `.ini` (game + login), the launcher's `world-profile.json`, client `Option.ini` and the encrypted `l2.ini`. XML configs are listed (not yet edited). |
-| **User picks both folders** | No default or auto-detected paths. The server folder must contain `game\config\Server.ini`; the client folder must contain `system\l2.ini` (the client folder or its `system` folder both work). Choices are remembered. |
+| **User picks both folders** | No default folders. For the server the user picks the launcher install, data, server or world version folder, or a plain server folder with `game\config\Server.ini`; the app resolves the live world from it (`L2Locations.Resolve`) and shows that folder. The client folder must contain `system\l2.ini` (or be the `system` folder). Choices are remembered. |
 | **Valid values only** | Every setting has a type, range and/or format; editors refuse bad input and Save refuses out-of-range values with a plain-language reason. |
 | **Friendly first, real name always visible** | Each setting shows a plain-English name, and a chip with the real `File › [Section] › Key` it is saved to. Search matches both. |
 | **No personal names** | Nobody (owner, comment authors, anyone) is named in the app, catalog, docs or messages. The catalog generator strips attributions from config comments. |
@@ -55,7 +55,7 @@ dotnet test tests/L2Config.Core.Tests
 - No machine-specific paths are committed. This PC's paths live in the git-ignored `CLAUDE.local.md` and `test-paths.local.json`.
 
 **Release builds.** Both are one `L2EverdreamConfig.exe` with the catalog embedded and no side files. The version is `<Version>` in
-`src/L2Config.App/L2Config.App.csproj`, currently 1.3.0.
+`src/L2Config.App/L2Config.App.csproj`, currently 1.4.0.
 
 ```bash
 dotnet publish src/L2Config.App -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:EnableCompressionInSingleFile=true -o publish/standalone
@@ -75,12 +75,10 @@ dotnet publish src/L2Config.App -c Release -r win-x64 --self-contained false -p:
   the exe and `LICENSE.txt`. The release notes list SHA-256 hashes (`certutil -hashfile <zip> SHA256`).
 - Both variants were verified by running the exe alone from an empty folder.
 - `README.md` is the user-facing GitHub page. Keep its numbers (settings, tests, sizes) in step with this file.
-- **Wiki:** `docs/wiki/` is the source of the GitHub wiki: 15 hand-written guide pages, 20 generated settings-reference pages
+- **Guides:** `docs/wiki/` holds the user guides, read straight from the repository (there is no GitHub wiki): 15 hand-written guide pages, 20 generated settings-reference pages
   (`Settings-<Category>.md`) plus `Settings-Reference.md` from `python catalog/build_wiki.py`, and `_Sidebar.md` / `_Footer.md`.
   Regenerate the reference after changing the catalog; never hand-edit the generated pages. Pages link to each other by
-  page name and to images on the main branch (`raw.githubusercontent.com/…/main/docs/images/`). Keep it in step with the app and the README.
-  To publish: create the first wiki page once on GitHub (Wiki › Create the first page), then clone
-  `https://github.com/PlexXoniC/L2EverDream.com-Config-Editor.wiki.git`, copy `docs/wiki/*.md` into it, commit and push.
+  file name and to images on the main branch (`raw.githubusercontent.com/…/main/docs/images/`). Keep it in step with the app and the README.
 
 **README screenshots** (`docs/images/*.png`) must show no real folders, account or character names. They are made in snapshot mode
 (1280x820 at 125 % scaling). `rates.png` and `drops.png` show no folder bar and no characters, so they come from a real install
@@ -127,7 +125,7 @@ test-paths.local.json            git-ignored: server/client folders used by the 
 PROJECT.md                       ← this file
 README.md                        user-facing GitHub page (download, features, FAQ, developer notes)
 docs/images/                     README and wiki screenshots (see §2 for how they are made)
-docs/wiki/                       GitHub wiki source: one .md per page, _Sidebar.md, _Footer.md (see §2)
+docs/wiki/                       User guides: one .md per page, _Sidebar.md, _Footer.md (see §2)
 catalog/                         the friendly layer (data + generators)
   build_catalog.py               → catalog.json   (names, groups, editors, limits, descriptions)
   build_custom_config.py         → custom-config.json (differences from stock L2J Mobius)
@@ -159,7 +157,7 @@ tests/L2Config.Core.Tests/       xUnit
 | `Ini/IniDocument.cs` | Line-preserving INI editor: comments, spacing, order, line endings and BOM survive; missing keys/sections are appended. |
 | `Client/CameraBinding.cs` | The right mouse button's binding in `user.ini`, which is where how far the camera zooms out really lives: the client puts `MaxZoomingDist` back to 250 whenever it closes, so the limit is re-applied by a command on the binding instead. Reads and writes the three states the editor offers (shipped, zoom out, zoom out without the tap-to-snap-back) and carries over anything else bound to that button. |
 | `Ini/L2IniCodec.cs` | Client ini formats: `Lineage2Ver413` (RSA-1024 blocks + zlib + CRC32 tail), `Lineage2Ver111` (XOR 0xAC), plain. Plain and `Ver111` files come back byte-for-byte; a `Ver413` file re-encodes to different bytes but to the same text (the client reads the text), so every client save decodes what it encoded and refuses to write if it differs. |
-| `Storage/L2Locations.cs` | The two chosen folders and every path derived from them; folder validation. |
+| `Storage/L2Locations.cs` | The two chosen folders and every path derived from them; resolving the live world (`current.json`, `packs\<version>`) and data folder; spotting that an update moved it. |
 | `Storage/ConfigFiles.cs` | `ServerIniFile` (install copy + launcher player copy), `ClientIniFile` (re-verifies encoding before writing), `WorldProfileFile` (keeps JSON types and unknown fields). Atomic writes. |
 | `Storage/SettingsStore.cs` | Loads every file the catalog uses; validates **all** changes before writing any; backs up, then saves. |
 | `Storage/SettingValues.cs` | Equality (numbers/booleans), range and format validation, bool formatting in the file's own style, range text. |
@@ -227,7 +225,14 @@ tests/L2Config.Core.Tests/       xUnit
 
 - The L2Everdream launcher keeps protected **player copies** of 27 game and 5 login config files and merges them over
   the install on every start and update. Writing both copies keeps them in agreement, so edits survive updates.
-  (`Data root` is the `L2Everdream-data` folder beside the chosen server folder.)
+  (`Data root` is `%LOCALAPPDATA%\L2Everdream-data` for a launcher install or a versioned world, else the
+  `L2Everdream-data` folder beside the chosen server folder.)
+
+**Which folder is the world** (follows the launcher's `BundleLayout.worldRoot` and `pack/WorldLocation`): the server folder is
+`%LOCALAPPDATA%\L2Everdream-data\server` when the launcher is on the same drive as `%LOCALAPPDATA%`, else
+`<install parent>\L2Everdream-world\server`. Its `current.json` names the live version; the world is `packs\<version>` when
+that folder exists, else the old install folder. It is resolved again on every reload, on tab switches and every few seconds,
+and every write first checks that it has not moved. See `docs/audit-launcher-packs.md`.
 - **Launcher-managed values are read-only** in the app, with the reason shown: both `Database.ini` URLs, `LoginPort`
   (game and login `Server.ini`), login `AutoCreateAccounts`, the world name, and client `ServerAddr`. The launcher rewrites
   these on every start. `ClassMaster.xml` is likewise written by the launcher from the "Free class change" setting.
@@ -497,3 +502,4 @@ behaviour or adding a new file type.
 | 2026-10-06 | New **GM Shop** tab: a shopkeeper beside the gatekeeper in every town, selling the world's own items at the world's own prices, with armour sets sold whole. It writes only new files, in the folders the server keeps for custom content, so an L2Everdream update leaves them alone; anything replaced is backed up and Remove takes every one of them out. This is the one place the app adds content to a world rather than editing a setting (rule 2 amended with the user). |
 | 2026-10-08 | Version 1.3.0. Eight tabs fit one row again (the pills are a little tighter). A snapshot run no longer reads or writes the player's own GM Shop choices, so it starts from the defaults the way the rest of snapshot mode does. Every screenshot re-taken from a demo world, plus a new `gm-shop.png`; the demo now also needs `stats\npcs`, `stats\armorsets` and `spawns` for that tab. The GM Shop tab now says which part of the datapack is missing when the server folder is not a world, and will not write a shop until it is. |
 | 2026-10-08 | Client `user.ini` joins the catalog with its first setting: how far the camera zooms out. The client puts `MaxZoomingDist` back to 250 every time it closes, so the limit lives as a command on the `RightMouse` binding — one card on that real key offers the shipped binding, the zoom-out fix, or the fix without the tap-to-snap-back, and anything else bound to that button is carried over. Corrected the claim that the ini codec is byte-for-byte: `Ver413` files re-encode to different bytes but the same text, which every client save already checks. |
+| 2026-12-24 | Version 1.4.0. Follows the launcher's versioned world folders (the live version from `current.json`, data under `%LOCALAPPDATA%`), and follows again after an update. Database errors name the address, database and reason. Shop files are written by temp-and-move, and removing a shop also removes the launcher's override copy. Links and guides point at this copy of the repository. |

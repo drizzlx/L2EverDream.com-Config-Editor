@@ -3,7 +3,7 @@
 Many settings do nothing unless another setting is on, and some switch a whole feature on or off. Setting cards show this directly, and
 the lines update as you edit (before you save).
 
-![Relation lines on the Your World settings](https://raw.githubusercontent.com/PlexXoniC/L2EverDream.com-Config-Editor/main/docs/images/server.png)
+![Relation lines on the Your World settings](https://raw.githubusercontent.com/drizzlx/L2EverDream.com-Config-Editor/main/docs/images/server.png)
 
 | Line | Colour | Meaning |
 |---|---|---|

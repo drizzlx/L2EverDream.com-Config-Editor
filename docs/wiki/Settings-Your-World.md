@@ -2,7 +2,7 @@
 
 The L2Everdream world profile the launcher starts with.
 
-**5 settings** in the **Your World** category of the Server tab. [All categories](Settings-Reference) · [How to read this page](Settings-Reference#how-to-read-these-pages)
+**5 settings** in the **Your World** category of the Server tab. [All categories](Settings-Reference.md) · [How to read this page](Settings-Reference.md#how-to-read-these-pages)
 
 ## Population
 
@@ -23,7 +23,7 @@ How many sim-run offline shops appear in towns. Above 100% needs "Allow more sho
 
 - **Default:** `100`
 - **Allowed:** 0 – 200 %
-- **Needs:** [Allow more shops than shipped](Settings-Your-World#allow-more-shops-than-shipped-shopsoverarmed) to be On — Above 100% only works while "Allow more shops than shipped" is on; the launcher caps it at 100% otherwise.
+- **Needs:** [Allow more shops than shipped](Settings-Your-World.md#allow-more-shops-than-shipped-shopsoverarmed) to be On — Above 100% only works while "Allow more shops than shipped" is on; the launcher caps it at 100% otherwise.
 
 ### Allow more shops than shipped (shopsOverArmed)
 
@@ -33,7 +33,7 @@ Lets the offline shops setting go up to 200%. More shops use more memory.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Offline shops](Settings-Your-World#offline-shops-shopspercent) — it only works while this is On
+- **Controls:** [Offline shops](Settings-Your-World.md#offline-shops-shopspercent) — it only works while this is On
 
 ## World rules
 

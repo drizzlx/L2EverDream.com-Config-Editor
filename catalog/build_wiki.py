@@ -18,9 +18,9 @@ INDEX = "Settings-Reference"
 
 # A line added under the heading of a few category pages, pointing at the guide that covers them.
 CATEGORY_NOTES = {
-    "rates": "> **Setting these by hand is easy to get wrong.** The [Rates](Rates-and-Drops) tab turns one number into "
+    "rates": "> **Setting these by hand is easy to get wrong.** The [Rates](Rates-and-Drops.md) tab turns one number into "
              "all of them and splits it between drop chance and drop amount so none of it is wasted, and the "
-             "[Drops](Rates-and-Drops#the-drops-tab) tab shows what your world really gives, monster by monster.",
+             "[Drops](Rates-and-Drops.md#the-drops-tab) tab shows what your world really gives, monster by monster.",
 }
 
 TARGET_WORDS = {
@@ -121,7 +121,7 @@ def link(setting, by_id, group_names):
     """A link to another setting, on this page or another."""
     page = PAGE_NAMES[setting["category"]]
     heading = f"{setting['name']} ({setting['key']})"
-    return f"[{setting['name']}]({page}#{anchor(heading)})"
+    return f"[{setting['name']}]({page}.md#{anchor(heading)})"
 
 
 def main():
@@ -153,7 +153,7 @@ def main():
             "",
             f"**{len(in_category)} settings** in the **{c['name']}** category of the "
             f"{'Client' if scope == 'client' else 'Server'} tab. "
-            f"[All categories]({INDEX}) · [How to read this page]({INDEX}#how-to-read-these-pages)",
+            f"[All categories]({INDEX}.md) · [How to read this page]({INDEX}.md#how-to-read-these-pages)",
             "",
         ]
         if c["id"] in CATEGORY_NOTES:
@@ -230,11 +230,11 @@ def main():
     ]
     for c, page, count in written:
         if c["scope"] != "client":
-            index.append(f"| [{c['name']}]({page}) | {count} | {c['description']} |")
+            index.append(f"| [{c['name']}]({page}.md) | {count} | {c['description']} |")
     index += ["", "## Client tab", "", "| Category | Settings | What it covers |", "|---|---|---|"]
     for c, page, count in written:
         if c["scope"] == "client":
-            index.append(f"| [{c['name']}]({page}) | {count} | {c['description']} |")
+            index.append(f"| [{c['name']}]({page}.md) | {count} | {c['description']} |")
     index += [
         "",
         "## How to read these pages",
@@ -262,7 +262,7 @@ def main():
         "| **Works with** | A related setting worth looking at together |",
         "",
         "Server settings take effect the next time you start your world from the launcher; client settings the next time you",
-        "start Lineage 2. See [Server settings](Server-Settings) and [Client settings](Client-Settings) for how to find,",
+        "start Lineage 2. See [Server settings](Server-Settings.md) and [Client settings](Client-Settings.md) for how to find,",
         "change and save them.",
     ]
     with open(os.path.join(WIKI, INDEX + ".md"), "w", encoding="utf-8", newline="\n") as fh:

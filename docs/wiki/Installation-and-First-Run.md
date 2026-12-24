@@ -4,7 +4,7 @@ L2Everdream Config has no installer. It is one program file that runs from any f
 
 ## 1. Download
 
-Get the latest version from the [Releases page](https://github.com/PlexXoniC/L2EverDream.com-Config-Editor/releases/latest). There are
+Get the latest version from the [Releases page](https://github.com/drizzlx/L2EverDream.com-Config-Editor/releases/latest). There are
 two downloads with the same program inside:
 
 | Download | Size | Choose it when |
@@ -30,18 +30,20 @@ The program needs Windows 10 or 11, 64-bit. It does not need administrator right
 
 ## 3. Choose your folders
 
-The program never guesses where your game is. The first time, each tab asks for its folder, with one gold button:
+You choose the folders. The first time, each tab asks for its folder, with one gold button:
 
 | Tab | Choose | The right folder contains |
 |---|---|---|
-| **Server** | Your L2Everdream install. With the official launcher this is `%LOCALAPPDATA%\L2Everdream`. Paste that into the folder picker's address bar and press Enter. | `game\config\Server.ini` |
+| **Server** | Your L2Everdream install. With the official launcher this is `%LOCALAPPDATA%\L2Everdream`. Paste that into the folder picker's address bar and press Enter. | `L2Everdream.exe`, or `game\config\Server.ini` |
 | **Client** | Your Lineage 2 Interlude folder, or its `system` folder | `system\l2.ini` |
 
 If you pick the wrong folder, the program tells you what it expected to find. Your choices are remembered, and **Change folder…** in
 the folder bar at the top of each tab picks another one.
 
-The launcher keeps your personal copies of the settings in `%LOCALAPPDATA%\L2Everdream-data`, beside the install folder. The program
-finds that folder by itself, so you don't choose it.
+The launcher downloads your world into versioned folders, so the folder you choose is usually not the one the world runs
+from. The program works that out: it follows the launcher to the current world version and to your personal copies of the
+settings in `%LOCALAPPDATA%\L2Everdream-data`, and follows again after a world update. The folder bar shows the world folder
+it is editing. You can also choose the `L2Everdream-data` folder, its `server` folder or a world version folder.
 
 ## 4. Your first change
 
@@ -51,7 +53,7 @@ finds that folder by itself, so you don't choose it.
 4. Server changes take effect the next time you start your world from the launcher. Client changes take effect the next time you
    start Lineage 2.
 
-See [Server settings](Server-Settings) for everything the cards and filters do.
+See [Server settings](Server-Settings.md) for everything the cards and filters do.
 
 ## Updating the program
 

@@ -2,7 +2,7 @@
 
 Volume levels in the game client.
 
-**5 settings** in the **Sound** category of the Client tab. [All categories](Settings-Reference) · [How to read this page](Settings-Reference#how-to-read-these-pages)
+**5 settings** in the **Sound** category of the Client tab. [All categories](Settings-Reference.md) · [How to read this page](Settings-Reference.md#how-to-read-these-pages)
 
 ## Volume
 

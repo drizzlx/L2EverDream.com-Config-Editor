@@ -2,7 +2,7 @@
 
 Where the client connects and automatic login.
 
-**6 settings** in the **Connection & Login** category of the Client tab. [All categories](Settings-Reference) · [How to read this page](Settings-Reference#how-to-read-these-pages)
+**6 settings** in the **Connection & Login** category of the Client tab. [All categories](Settings-Reference.md) · [How to read this page](Settings-Reference.md#how-to-read-these-pages)
 
 ## Server
 
@@ -31,15 +31,15 @@ Skip the login screen using the account below. Stored in plain text inside l2.in
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Account name](Settings-Connection-Login#account-name-l2id) — it only works while this is On
-- **Controls:** [Account password](Settings-Connection-Login#account-password-l2passwd) — it only works while this is On
-- **Controls:** [Character slot to enter](Settings-Connection-Login#character-slot-to-enter-l2slot) — it only works while this is On
+- **Controls:** [Account name](Settings-Connection-Login.md#account-name-l2id) — it only works while this is On
+- **Controls:** [Account password](Settings-Connection-Login.md#account-password-l2passwd) — it only works while this is On
+- **Controls:** [Character slot to enter](Settings-Connection-Login.md#character-slot-to-enter-l2slot) — it only works while this is On
 
 ### Account name (L2ID)
 
 `l2.ini › [AutoLogOn] › L2ID` · text
 
-- **Needs:** [Log in automatically](Settings-Connection-Login#log-in-automatically-isl2autologon) to be On — Automatic login is off.
+- **Needs:** [Log in automatically](Settings-Connection-Login.md#log-in-automatically-isl2autologon) to be On — Automatic login is off.
 
 ### Account password (L2Passwd)
 
@@ -47,7 +47,7 @@ Skip the login screen using the account below. Stored in plain text inside l2.in
 
 Hidden here, but stored in plain text inside l2.ini.
 
-- **Needs:** [Log in automatically](Settings-Connection-Login#log-in-automatically-isl2autologon) to be On — Automatic login is off.
+- **Needs:** [Log in automatically](Settings-Connection-Login.md#log-in-automatically-isl2autologon) to be On — Automatic login is off.
 
 ### Character slot to enter (L2Slot)
 
@@ -55,4 +55,4 @@ Hidden here, but stored in plain text inside l2.ini.
 
 - **Default:** `0`
 - **Allowed:** 0 – 7
-- **Needs:** [Log in automatically](Settings-Connection-Login#log-in-automatically-isl2autologon) to be On — Automatic login is off.
+- **Needs:** [Log in automatically](Settings-Connection-Login.md#log-in-automatically-isl2autologon) to be On — Automatic login is off.

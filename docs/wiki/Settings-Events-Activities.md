@@ -2,7 +2,7 @@
 
 Seven Signs, Dimensional Rift, lottery, fishing, weddings and instances.
 
-**69 settings** in the **Events & Activities** category of the Server tab. [All categories](Settings-Reference) · [How to read this page](Settings-Reference#how-to-read-these-pages)
+**69 settings** in the **Events & Activities** category of the Server tab. [All categories](Settings-Reference.md) · [How to read this page](Settings-Reference.md#how-to-read-these-pages)
 
 ## Seven Signs & Festival of Darkness
 
@@ -338,8 +338,8 @@ Dimensional fragments per party member.
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Controls:** [Starting jackpot](Settings-Events-Activities#starting-jackpot-altlotteryprize) — it only works while this is On
-- **Controls:** [Ticket price](Settings-Events-Activities#ticket-price-altlotteryticketprice) — it only works while this is On
+- **Controls:** [Starting jackpot](Settings-Events-Activities.md#starting-jackpot-altlotteryprize) — it only works while this is On
+- **Controls:** [Ticket price](Settings-Events-Activities.md#ticket-price-altlotteryticketprice) — it only works while this is On
 
 ### Starting jackpot (AltLotteryPrize)
 
@@ -349,7 +349,7 @@ Initial Lottery prize.
 
 - **Default:** `50000`
 - **Allowed:** 0 – 2147483647 adena
-- **Needs:** [Enable the lottery](Settings-Events-Activities#enable-the-lottery-allowlottery) to be On — The lottery is off.
+- **Needs:** [Enable the lottery](Settings-Events-Activities.md#enable-the-lottery-allowlottery) to be On — The lottery is off.
 
 ### Ticket price (AltLotteryTicketPrice)
 
@@ -359,7 +359,7 @@ Lottery Ticket Price
 
 - **Default:** `2000`
 - **Allowed:** 0 – 2147483647 adena
-- **Needs:** [Enable the lottery](Settings-Events-Activities#enable-the-lottery-allowlottery) to be On — The lottery is off.
+- **Needs:** [Enable the lottery](Settings-Events-Activities.md#enable-the-lottery-allowlottery) to be On — The lottery is off.
 
 ### Share of jackpot for 5 numbers (AltLottery5NumberRate)
 
@@ -407,7 +407,7 @@ Enable or disable the Fishing Tournament system
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Controls:** [Prize item ID](Settings-Events-Activities#prize-item-id-altfishchampionshiprewarditemid) — it only works while this is On
+- **Controls:** [Prize item ID](Settings-Events-Activities.md#prize-item-id-altfishchampionshiprewarditemid) — it only works while this is On
 
 ### Prize item ID (AltFishChampionshipRewardItemId)
 
@@ -417,7 +417,7 @@ Enable or disable the Fishing Tournament system
 
 - **Default:** `57`
 - **Allowed:** 0 – 2147483647
-- **Needs:** [Enable the fishing championship](Settings-Events-Activities#enable-the-fishing-championship-altfishchampionshipenabled) to be On — The fishing championship is off.
+- **Needs:** [Enable the fishing championship](Settings-Events-Activities.md#enable-the-fishing-championship-altfishchampionshipenabled) to be On — The fishing championship is off.
 
 ### 1st place prize (AltFishChampionshipReward1)
 
@@ -464,8 +464,8 @@ Item count used as reward (for the 5 first winners)
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Controls:** [Delete finished auctions after](Settings-Events-Activities#delete-finished-auctions-after-altitemauctionexpiredafter) — it only works while this is On
-- **Controls:** [Extend an auction on each new bid by](Settings-Events-Activities#extend-an-auction-on-each-new-bid-by-altitemauctiontimeextendsonbid) — it only works while this is On
+- **Controls:** [Delete finished auctions after](Settings-Events-Activities.md#delete-finished-auctions-after-altitemauctionexpiredafter) — it only works while this is On
+- **Controls:** [Extend an auction on each new bid by](Settings-Events-Activities.md#extend-an-auction-on-each-new-bid-by-altitemauctiontimeextendsonbid) — it only works while this is On
 
 ### Delete finished auctions after (AltItemAuctionExpiredAfter)
 
@@ -475,7 +475,7 @@ Number of days before auction cleared from database with all bids.
 
 - **Default:** `14`
 - **Allowed:** 0 – 2147483647 days
-- **Needs:** [Enable the item auction](Settings-Events-Activities#enable-the-item-auction-altitemauctionenabled) to be On — The item auction is off.
+- **Needs:** [Enable the item auction](Settings-Events-Activities.md#enable-the-item-auction-altitemauctionenabled) to be On — The item auction is off.
 
 ### Extend an auction on each new bid by (AltItemAuctionTimeExtendsOnBid)
 
@@ -485,7 +485,7 @@ Auction extends to specified amount of seconds if one or more new bids added. By
 
 - **Default:** `0`
 - **Allowed:** 0 – 2147483647 seconds
-- **Needs:** [Enable the item auction](Settings-Events-Activities#enable-the-item-auction-altitemauctionenabled) to be On — The item auction is off.
+- **Needs:** [Enable the item auction](Settings-Events-Activities.md#enable-the-item-auction-altitemauctionenabled) to be On — The item auction is off.
 
 ## Weddings
 
@@ -497,12 +497,12 @@ Wedding System Wedding Manager ID: 50007 First part - "Engagement" 1) Target the
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Wedding price](Settings-Events-Activities#wedding-price-weddingprice) — it only works while this is On
-- **Controls:** [Punish cheating spouses](Settings-Events-Activities#punish-cheating-spouses-weddingpunishinfidelity) — it only works while this is On
-- **Controls:** [Spouses can teleport to each other](Settings-Events-Activities#spouses-can-teleport-to-each-other-weddingteleport) — it only works while this is On
-- **Controls:** [Allow same-sex weddings](Settings-Events-Activities#allow-same-sex-weddings-weddingallowsamesex) — it only works while this is On
-- **Controls:** [Formal wear required](Settings-Events-Activities#formal-wear-required-weddingformalwear) — it only works while this is On
-- **Controls:** [Divorce costs this share of the adena](Settings-Events-Activities#divorce-costs-this-share-of-the-adena-weddingdivorcecosts) — it only works while this is On
+- **Controls:** [Wedding price](Settings-Events-Activities.md#wedding-price-weddingprice) — it only works while this is On
+- **Controls:** [Punish cheating spouses](Settings-Events-Activities.md#punish-cheating-spouses-weddingpunishinfidelity) — it only works while this is On
+- **Controls:** [Spouses can teleport to each other](Settings-Events-Activities.md#spouses-can-teleport-to-each-other-weddingteleport) — it only works while this is On
+- **Controls:** [Allow same-sex weddings](Settings-Events-Activities.md#allow-same-sex-weddings-weddingallowsamesex) — it only works while this is On
+- **Controls:** [Formal wear required](Settings-Events-Activities.md#formal-wear-required-weddingformalwear) — it only works while this is On
+- **Controls:** [Divorce costs this share of the adena](Settings-Events-Activities.md#divorce-costs-this-share-of-the-adena-weddingdivorcecosts) — it only works while this is On
 
 ### Wedding price (WeddingPrice)
 
@@ -512,7 +512,7 @@ Amount of Adena required to get married
 
 - **Default:** `250000000`
 - **Allowed:** 0 – 2147483647 adena
-- **Needs:** [Enable weddings](Settings-Events-Activities#enable-weddings-allowwedding) to be On
+- **Needs:** [Enable weddings](Settings-Events-Activities.md#enable-weddings-allowwedding) to be On
 
 ### Punish cheating spouses (WeddingPunishInfidelity)
 
@@ -522,7 +522,7 @@ Enable/Disable punishing of players who attempt to be engaged to other players w
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Needs:** [Enable weddings](Settings-Events-Activities#enable-weddings-allowwedding) to be On
+- **Needs:** [Enable weddings](Settings-Events-Activities.md#enable-weddings-allowwedding) to be On
 
 ### Spouses can teleport to each other (WeddingTeleport)
 
@@ -532,9 +532,9 @@ Enable/Disable teleport function for married couples.
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Needs:** [Enable weddings](Settings-Events-Activities#enable-weddings-allowwedding) to be On
-- **Controls:** [Spouse teleport price](Settings-Events-Activities#spouse-teleport-price-weddingteleportprice) — it only works while this is On
-- **Controls:** [Spouse teleport casting time](Settings-Events-Activities#spouse-teleport-casting-time-weddingteleportduration) — it only works while this is On
+- **Needs:** [Enable weddings](Settings-Events-Activities.md#enable-weddings-allowwedding) to be On
+- **Controls:** [Spouse teleport price](Settings-Events-Activities.md#spouse-teleport-price-weddingteleportprice) — it only works while this is On
+- **Controls:** [Spouse teleport casting time](Settings-Events-Activities.md#spouse-teleport-casting-time-weddingteleportduration) — it only works while this is On
 
 ### Spouse teleport price (WeddingTeleportPrice)
 
@@ -544,7 +544,7 @@ Amount of Adena required to teleport to spouse.
 
 - **Default:** `50000`
 - **Allowed:** 0 – 2147483647 adena
-- **Needs:** [Spouses can teleport to each other](Settings-Events-Activities#spouses-can-teleport-to-each-other-weddingteleport) to be On — Spouse teleport is off.
+- **Needs:** [Spouses can teleport to each other](Settings-Events-Activities.md#spouses-can-teleport-to-each-other-weddingteleport) to be On — Spouse teleport is off.
 
 ### Spouse teleport casting time (WeddingTeleportDuration)
 
@@ -554,7 +554,7 @@ Time before character is teleported after using the skill.
 
 - **Default:** `60`
 - **Allowed:** 0 – 2147483647 seconds
-- **Needs:** [Spouses can teleport to each other](Settings-Events-Activities#spouses-can-teleport-to-each-other-weddingteleport) to be On — Spouse teleport is off.
+- **Needs:** [Spouses can teleport to each other](Settings-Events-Activities.md#spouses-can-teleport-to-each-other-weddingteleport) to be On — Spouse teleport is off.
 
 ### Allow same-sex weddings (WeddingAllowSameSex)
 
@@ -564,7 +564,7 @@ Enable/Disable same sex marriages.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Enable weddings](Settings-Events-Activities#enable-weddings-allowwedding) to be On
+- **Needs:** [Enable weddings](Settings-Events-Activities.md#enable-weddings-allowwedding) to be On
 
 ### Formal wear required (WeddingFormalWear)
 
@@ -574,7 +574,7 @@ Require players to wear formal wear to be married?
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Needs:** [Enable weddings](Settings-Events-Activities#enable-weddings-allowwedding) to be On
+- **Needs:** [Enable weddings](Settings-Events-Activities.md#enable-weddings-allowwedding) to be On
 
 ### Divorce costs this share of the adena (WeddingDivorceCosts)
 
@@ -584,7 +584,7 @@ Amount of Adena (%) a player must pay to the other to get divorced.
 
 - **Default:** `20`
 - **Allowed:** 0 – 100 %
-- **Needs:** [Enable weddings](Settings-Events-Activities#enable-weddings-allowwedding) to be On
+- **Needs:** [Enable weddings](Settings-Events-Activities.md#enable-weddings-allowwedding) to be On
 
 ## Instances
 

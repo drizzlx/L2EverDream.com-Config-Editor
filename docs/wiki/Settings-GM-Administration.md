@@ -2,7 +2,7 @@
 
 Game Master powers, punishments and logging.
 
-**33 settings** in the **GM & Administration** category of the Server tab. [All categories](Settings-Reference) · [How to read this page](Settings-Reference#how-to-read-these-pages)
+**33 settings** in the **GM & Administration** category of the Server tab. [All categories](Settings-Reference.md) · [How to read this page](Settings-Reference.md#how-to-read-these-pages)
 
 ## Game Masters
 
@@ -187,8 +187,8 @@ Player punishment for illegal actions: BROADCAST - broadcast warning to GMs only
 
 - **Default:** `KICK` (kick player (default))
 - **Allowed:** one of `BROADCAST` (broadcast warning to GMs only), `KICK` (kick player (default)), `KICKBAN` (kick and ban player), `JAIL` (jail player)
-- **Works with:** [Punishment length](Settings-GM-Administration#punishment-length-defaultpunishparam)
-- **Works with:** [Block chat in jail](Settings-GM-Administration#block-chat-in-jail-jaildisablechat)
+- **Works with:** [Punishment length](Settings-GM-Administration.md#punishment-length-defaultpunishparam)
+- **Works with:** [Block chat in jail](Settings-GM-Administration.md#block-chat-in-jail-jaildisablechat)
 
 ### Punishment length (DefaultPunishParam)
 
@@ -198,7 +198,7 @@ Player punishment for illegal actions: BROADCAST - broadcast warning to GMs only
 
 - **Default:** `0`
 - **Allowed:** 0 – 9223372036854775807
-- **Works with:** [Punishment for illegal actions](Settings-GM-Administration#punishment-for-illegal-actions-defaultpunish) — How long the chosen punishment lasts.
+- **Works with:** [Punishment for illegal actions](Settings-GM-Administration.md#punishment-for-illegal-actions-defaultpunish) — How long the chosen punishment lasts.
 
 ### Punish buying items for zero adena (OnlyGMItemsFree)
 
@@ -226,7 +226,7 @@ Disable all chat in jail (except normal one)
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Works with:** [Punishment for illegal actions](Settings-GM-Administration#punishment-for-illegal-actions-defaultpunish) — Applies to anyone jailed, including by the punishment for illegal actions.
+- **Works with:** [Punishment for illegal actions](Settings-GM-Administration.md#punishment-for-illegal-actions-defaultpunish) — Applies to anyone jailed, including by the punishment for illegal actions.
 
 ### Block trading in jail (JailDisableTransaction)
 
@@ -256,8 +256,8 @@ Enable logging of item transactions (e.g., pickups, trades, sales). This setting
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Item log: only adena and equipment](Settings-GM-Administration#item-log-only-adena-and-equipment-logitemssmalllog) — it only works while this is On
-- **Controls:** [Item log: only the listed items](Settings-GM-Administration#item-log-only-the-listed-items-logitemsidsonly) — it only works while this is On
+- **Controls:** [Item log: only adena and equipment](Settings-GM-Administration.md#item-log-only-adena-and-equipment-logitemssmalllog) — it only works while this is On
+- **Controls:** [Item log: only the listed items](Settings-GM-Administration.md#item-log-only-the-listed-items-logitemsidsonly) — it only works while this is On
 
 ### Item log: only adena and equipment (LogItemsSmallLog)
 
@@ -267,7 +267,7 @@ If LogItems is enabled, set this to True to only log important items, specifical
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Log item movement](Settings-GM-Administration#log-item-movement-logitems) to be On — Item logging is off.
+- **Needs:** [Log item movement](Settings-GM-Administration.md#log-item-movement-logitems) to be On — Item logging is off.
 
 ### Item log: only the listed items (LogItemsIdsOnly)
 
@@ -277,8 +277,8 @@ If LogItems is enabled, set this to True to log only specific item IDs rather th
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Log item movement](Settings-GM-Administration#log-item-movement-logitems) to be On — Item logging is off.
-- **Controls:** [Item log: item IDs to log](Settings-GM-Administration#item-log-item-ids-to-log-logitemsidslist) — it only works while this is On
+- **Needs:** [Log item movement](Settings-GM-Administration.md#log-item-movement-logitems) to be On — Item logging is off.
+- **Controls:** [Item log: item IDs to log](Settings-GM-Administration.md#item-log-item-ids-to-log-logitemsidslist) — it only works while this is On
 
 ### Item log: item IDs to log (LogItemsIdsList)
 
@@ -288,7 +288,7 @@ Specifies the item IDs to log when LogItemsIdsOnly is enabled. Enter item IDs se
 
 - **Default:** `0`
 - **Allowed:** numbers separated by commas, e.g. `57,4037`
-- **Needs:** [Item log: only the listed items](Settings-GM-Administration#item-log-only-the-listed-items-logitemsidsonly) to be On — The ID list is only used when logging only listed items.
+- **Needs:** [Item log: only the listed items](Settings-GM-Administration.md#item-log-only-the-listed-items-logitemsidsonly) to be On — The ID list is only used when logging only listed items.
 
 ### Log item enchanting (LogItemEnchants)
 

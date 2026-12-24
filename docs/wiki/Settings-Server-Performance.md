@@ -2,7 +2,7 @@
 
 Technical server settings. Most players never need these.
 
-**178 settings** in the **Server & Performance** category of the Server tab. [All categories](Settings-Reference) · [How to read this page](Settings-Reference#how-to-read-these-pages)
+**178 settings** in the **Server & Performance** category of the Server tab. [All categories](Settings-Reference.md) · [How to read this page](Settings-Reference.md#how-to-read-these-pages)
 
 ## Network & ports
 
@@ -180,8 +180,8 @@ Deadlock Watcher (separate thread for detecting deadlocks) For improved crash lo
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Controls:** [Check for freezes every](Settings-Server-Performance#check-for-freezes-every-deadlockcheckinterval) — it only works while this is On
-- **Controls:** [Restart the server after a freeze](Settings-Server-Performance#restart-the-server-after-a-freeze-restartondeadlock) — it only works while this is On
+- **Controls:** [Check for freezes every](Settings-Server-Performance.md#check-for-freezes-every-deadlockcheckinterval) — it only works while this is On
+- **Controls:** [Restart the server after a freeze](Settings-Server-Performance.md#restart-the-server-after-a-freeze-restartondeadlock) — it only works while this is On
 
 ### Check for freezes every (DeadlockCheckInterval)
 
@@ -189,7 +189,7 @@ Deadlock Watcher (separate thread for detecting deadlocks) For improved crash lo
 
 - **Default:** `20`
 - **Allowed:** 0 – 2147483647 seconds
-- **Needs:** [Watch for server freezes](Settings-Server-Performance#watch-for-server-freezes-deadlockwatcher) to be On — The freeze watcher is off.
+- **Needs:** [Watch for server freezes](Settings-Server-Performance.md#watch-for-server-freezes-deadlockwatcher) to be On — The freeze watcher is off.
 
 ### Restart the server after a freeze (RestartOnDeadlock)
 
@@ -197,7 +197,7 @@ Deadlock Watcher (separate thread for detecting deadlocks) For improved crash lo
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Watch for server freezes](Settings-Server-Performance#watch-for-server-freezes-deadlockwatcher) to be On — The freeze watcher is off.
+- **Needs:** [Watch for server freezes](Settings-Server-Performance.md#watch-for-server-freezes-deadlockwatcher) to be On — The freeze watcher is off.
 
 ### Restart when the computer is overloaded (PrecautionaryRestartEnabled)
 
@@ -207,11 +207,11 @@ Enable server restart when CPU or memory usage is too high.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Overload check: CPU](Settings-Server-Performance#overload-check-cpu-precautionaryrestartcpu) — it only works while this is On
-- **Controls:** [Overload check: memory](Settings-Server-Performance#overload-check-memory-precautionaryrestartmemory) — it only works while this is On
-- **Controls:** [Don't restart during sieges, Olympiad or raids](Settings-Server-Performance#don-t-restart-during-sieges-olympiad-or-raids-precautionaryrestartchecks) — it only works while this is On
-- **Controls:** [Overloaded above](Settings-Server-Performance#overloaded-above-precautionaryrestartpercentage) — it only works while this is On
-- **Controls:** [Overload check every](Settings-Server-Performance#overload-check-every-precautionaryrestartdelay) — it only works while this is On
+- **Controls:** [Overload check: CPU](Settings-Server-Performance.md#overload-check-cpu-precautionaryrestartcpu) — it only works while this is On
+- **Controls:** [Overload check: memory](Settings-Server-Performance.md#overload-check-memory-precautionaryrestartmemory) — it only works while this is On
+- **Controls:** [Don't restart during sieges, Olympiad or raids](Settings-Server-Performance.md#don-t-restart-during-sieges-olympiad-or-raids-precautionaryrestartchecks) — it only works while this is On
+- **Controls:** [Overloaded above](Settings-Server-Performance.md#overloaded-above-precautionaryrestartpercentage) — it only works while this is On
+- **Controls:** [Overload check every](Settings-Server-Performance.md#overload-check-every-precautionaryrestartdelay) — it only works while this is On
 
 ### Overload check: CPU (PrecautionaryRestartCpu)
 
@@ -221,7 +221,7 @@ Enable monitoring system CPU usage.
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Needs:** [Restart when the computer is overloaded](Settings-Server-Performance#restart-when-the-computer-is-overloaded-precautionaryrestartenabled) to be On — Overload restarts are off.
+- **Needs:** [Restart when the computer is overloaded](Settings-Server-Performance.md#restart-when-the-computer-is-overloaded-precautionaryrestartenabled) to be On — Overload restarts are off.
 
 ### Overload check: memory (PrecautionaryRestartMemory)
 
@@ -231,7 +231,7 @@ Enable monitoring process memory usage.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Restart when the computer is overloaded](Settings-Server-Performance#restart-when-the-computer-is-overloaded-precautionaryrestartenabled) to be On — Overload restarts are off.
+- **Needs:** [Restart when the computer is overloaded](Settings-Server-Performance.md#restart-when-the-computer-is-overloaded-precautionaryrestartenabled) to be On — Overload restarts are off.
 
 ### Don't restart during sieges, Olympiad or raids (PrecautionaryRestartChecks)
 
@@ -241,7 +241,7 @@ Check if sieges are in progress or players are in olympiad, events, instances or
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Needs:** [Restart when the computer is overloaded](Settings-Server-Performance#restart-when-the-computer-is-overloaded-precautionaryrestartenabled) to be On — Overload restarts are off.
+- **Needs:** [Restart when the computer is overloaded](Settings-Server-Performance.md#restart-when-the-computer-is-overloaded-precautionaryrestartenabled) to be On — Overload restarts are off.
 
 ### Overloaded above (PrecautionaryRestartPercentage)
 
@@ -251,7 +251,7 @@ Percentage of used resources.
 
 - **Default:** `95`
 - **Allowed:** 0 – 100 %
-- **Needs:** [Restart when the computer is overloaded](Settings-Server-Performance#restart-when-the-computer-is-overloaded-precautionaryrestartenabled) to be On — Overload restarts are off.
+- **Needs:** [Restart when the computer is overloaded](Settings-Server-Performance.md#restart-when-the-computer-is-overloaded-precautionaryrestartenabled) to be On — Overload restarts are off.
 
 ### Overload check every (PrecautionaryRestartDelay)
 
@@ -261,7 +261,7 @@ Delay in seconds between each check.
 
 - **Default:** `60`
 - **Allowed:** 0 – 2147483647 seconds
-- **Needs:** [Restart when the computer is overloaded](Settings-Server-Performance#restart-when-the-computer-is-overloaded-precautionaryrestartenabled) to be On — Overload restarts are off.
+- **Needs:** [Restart when the computer is overloaded](Settings-Server-Performance.md#restart-when-the-computer-is-overloaded-precautionaryrestartenabled) to be On — Overload restarts are off.
 
 ### Restart on a schedule (ServerRestartScheduleEnabled)
 
@@ -271,10 +271,10 @@ Enable scheduled server restart.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Tell players about the next restart when they log in](Settings-Server-Performance#tell-players-about-the-next-restart-when-they-log-in-serverrestartschedulemessage) — it only works while this is On
-- **Controls:** [Restart countdown](Settings-Server-Performance#restart-countdown-serverrestartschedulecountdown) — it only works while this is On
-- **Controls:** [Restart times](Settings-Server-Performance#restart-times-serverrestartschedule) — it only works while this is On
-- **Controls:** [Restart days](Settings-Server-Performance#restart-days-serverrestartdays) — it only works while this is On
+- **Controls:** [Tell players about the next restart when they log in](Settings-Server-Performance.md#tell-players-about-the-next-restart-when-they-log-in-serverrestartschedulemessage) — it only works while this is On
+- **Controls:** [Restart countdown](Settings-Server-Performance.md#restart-countdown-serverrestartschedulecountdown) — it only works while this is On
+- **Controls:** [Restart times](Settings-Server-Performance.md#restart-times-serverrestartschedule) — it only works while this is On
+- **Controls:** [Restart days](Settings-Server-Performance.md#restart-days-serverrestartdays) — it only works while this is On
 
 ### Tell players about the next restart when they log in (ServerRestartScheduleMessage)
 
@@ -284,7 +284,7 @@ Send a message when player enters the game.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Restart on a schedule](Settings-Server-Performance#restart-on-a-schedule-serverrestartscheduleenabled) to be On — Scheduled restarts are off.
+- **Needs:** [Restart on a schedule](Settings-Server-Performance.md#restart-on-a-schedule-serverrestartscheduleenabled) to be On — Scheduled restarts are off.
 
 ### Restart countdown (ServerRestartScheduleCountdown)
 
@@ -294,7 +294,7 @@ Restart time countdown (in seconds).
 
 - **Default:** `600`
 - **Allowed:** 0 – 2147483647 seconds
-- **Needs:** [Restart on a schedule](Settings-Server-Performance#restart-on-a-schedule-serverrestartscheduleenabled) to be On — Scheduled restarts are off.
+- **Needs:** [Restart on a schedule](Settings-Server-Performance.md#restart-on-a-schedule-serverrestartscheduleenabled) to be On — Scheduled restarts are off.
 
 ### Restart times (ServerRestartSchedule)
 
@@ -304,7 +304,7 @@ Example: 12:00, 00:00
 
 - **Default:** `08:00`
 - **Allowed:** times as `HH:MM` separated by commas
-- **Needs:** [Restart on a schedule](Settings-Server-Performance#restart-on-a-schedule-serverrestartscheduleenabled) to be On — Scheduled restarts are off.
+- **Needs:** [Restart on a schedule](Settings-Server-Performance.md#restart-on-a-schedule-serverrestartscheduleenabled) to be On — Scheduled restarts are off.
 
 ### Restart days (ServerRestartDays)
 
@@ -314,7 +314,7 @@ Example: 12:00, 00:00
 
 - **Default:** `4 (WEDNESDAY)`
 - **Allowed:** day numbers 1–7 separated by commas (1 = Sunday)
-- **Needs:** [Restart on a schedule](Settings-Server-Performance#restart-on-a-schedule-serverrestartscheduleenabled) to be On — Scheduled restarts are off.
+- **Needs:** [Restart on a schedule](Settings-Server-Performance.md#restart-on-a-schedule-serverrestartscheduleenabled) to be On — Scheduled restarts are off.
 
 ## Saving & memory
 
@@ -335,7 +335,7 @@ Faster, but items can be lost if the server crashes.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Always save items when saving the character](Settings-Server-Performance#always-save-items-when-saving-the-character-updateitemsoncharstore) — it only works while this is On
+- **Controls:** [Always save items when saving the character](Settings-Server-Performance.md#always-save-items-when-saving-the-character-updateitemsoncharstore) — it only works while this is On
 
 ### Always save items when saving the character (UpdateItemsOnCharStore)
 
@@ -345,7 +345,7 @@ When enabled, this forces (even if using lazy item updates) the items owned by t
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Save items only with the character](Settings-Server-Performance#save-items-only-with-the-character-lazyitemsupdate) to be On — Only matters when items are saved lazily.
+- **Needs:** [Save items only with the character](Settings-Server-Performance.md#save-items-only-with-the-character-lazyitemsupdate) to be On — Only matters when items are saved lazily.
 
 ### Delete broken quest data from characters (AutoDeleteInvalidQuestData)
 
@@ -382,8 +382,8 @@ Uses much more CPU. Not recommended.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Wake nearby regions after](Settings-Server-Performance#wake-nearby-regions-after-gridneighborturnontime) — it only works while this is Off
-- **Controls:** [Sleep empty regions after](Settings-Server-Performance#sleep-empty-regions-after-gridneighborturnofftime) — it only works while this is Off
+- **Controls:** [Wake nearby regions after](Settings-Server-Performance.md#wake-nearby-regions-after-gridneighborturnontime) — it only works while this is Off
+- **Controls:** [Sleep empty regions after](Settings-Server-Performance.md#sleep-empty-regions-after-gridneighborturnofftime) — it only works while this is Off
 
 ### Wake nearby regions after (GridNeighborTurnOnTime)
 
@@ -391,7 +391,7 @@ Uses much more CPU. Not recommended.
 
 - **Default:** `1`
 - **Allowed:** 0 – 2147483647 seconds
-- **Needs:** [Keep every world region active](Settings-Server-Performance#keep-every-world-region-active-gridsalwayson) to be Off — Regions never sleep while they are all kept active.
+- **Needs:** [Keep every world region active](Settings-Server-Performance.md#keep-every-world-region-active-gridsalwayson) to be Off — Regions never sleep while they are all kept active.
 
 ### Sleep empty regions after (GridNeighborTurnOffTime)
 
@@ -399,7 +399,7 @@ Uses much more CPU. Not recommended.
 
 - **Default:** `90`
 - **Allowed:** 0 – 2147483647 seconds
-- **Needs:** [Keep every world region active](Settings-Server-Performance#keep-every-world-region-active-gridsalwayson) to be Off — Regions never sleep while they are all kept active.
+- **Needs:** [Keep every world region active](Settings-Server-Performance.md#keep-every-world-region-active-gridsalwayson) to be Off — Regions never sleep while they are all kept active.
 
 ## Geodata & pathfinding
 
@@ -411,7 +411,7 @@ Pathfinding options: 0 = Disabled 1 = Enabled using path node files. 2 = Enabled
 
 - **Default:** `0` (Disabled)
 - **Allowed:** one of `0` (Disabled), `1` (Enabled using path node files.), `2` (Enabled using geodata cells at runtime (recommended).)
-- **Controls:** [Path find buffers](Settings-Server-Performance#path-find-buffers-pathfindbuffers) — it only works while this is `>0`
+- **Controls:** [Path find buffers](Settings-Server-Performance.md#path-find-buffers-pathfindbuffers) — it only works while this is `>0`
 
 ### Geo data path (GeoDataPath)
 
@@ -445,7 +445,7 @@ Pathfinding array buffers configuration.
 
 - **Default:** `100x6;128x6;192x6;256x4;320x4;384x4;500x2`
 - **Allowed:** `size x count` pairs separated by semicolons, e.g. `100x8;128x8`
-- **Needs:** [Path finding](Settings-Server-Performance#path-finding-pathfinding) to be `>0` — Pathfinding is off.
+- **Needs:** [Path finding](Settings-Server-Performance.md#path-finding-pathfinding) to be `>0` — Pathfinding is off.
 
 ### Low weight (LowWeight)
 
@@ -482,7 +482,7 @@ Angle paths will be more "smart", but in cost of higher CPU utilization.
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Controls:** [Diagonal weight](Settings-Server-Performance#diagonal-weight-diagonalweight) — it only works while this is On
+- **Controls:** [Diagonal weight](Settings-Server-Performance.md#diagonal-weight-diagonalweight) — it only works while this is On
 
 ### Avoid obstructed path nodes (AvoidObstructedPathNodes)
 
@@ -501,7 +501,7 @@ Weight for diagonal movement. Used only with AdvancedDiagonalStrategy = True
 
 - **Default:** `0.707`
 - **Allowed:** 0 or more
-- **Needs:** [Advanced diagonal strategy](Settings-Server-Performance#advanced-diagonal-strategy-advanceddiagonalstrategy) to be On — Only used with the advanced diagonal strategy.
+- **Needs:** [Advanced diagonal strategy](Settings-Server-Performance.md#advanced-diagonal-strategy-advanceddiagonalstrategy) to be On — Only used with the advanced diagonal strategy.
 
 ### Maximum postfilter passes (MaxPostfilterPasses)
 

@@ -2,7 +2,7 @@
 
 Make buffs, songs and dances (or any skill with a timed effect) last longer or shorter than normal, without editing the datapack.
 
-![The skill durations page](https://raw.githubusercontent.com/PlexXoniC/L2EverDream.com-Config-Editor/main/docs/images/skill-durations.png)
+![The skill durations page](https://raw.githubusercontent.com/drizzlx/L2EverDream.com-Config-Editor/main/docs/images/skill-durations.png)
 
 ## Turning it on
 

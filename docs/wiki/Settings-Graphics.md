@@ -2,7 +2,7 @@
 
 Resolution, detail, draw distance and effects in the game client.
 
-**40 settings** in the **Graphics** category of the Client tab. [All categories](Settings-Reference) · [How to read this page](Settings-Reference#how-to-read-these-pages)
+**40 settings** in the **Graphics** category of the Client tab. [All categories](Settings-Reference.md) · [How to read this page](Settings-Reference.md#how-to-read-these-pages)
 
 ## Display
 
@@ -14,7 +14,7 @@ Width of the game in pixels.
 
 - **Default:** `1024`
 - **Allowed:** 640 – 7680 px
-- **Needs:** [Start in full screen](Settings-Graphics#start-in-full-screen-startupfullscreen) to be On — Full-screen resolution; the windowed size is set by the windowed mode width and height.
+- **Needs:** [Start in full screen](Settings-Graphics.md#start-in-full-screen-startupfullscreen) to be On — Full-screen resolution; the windowed size is set by the windowed mode width and height.
 
 ### Resolution height (GamePlayViewportY)
 
@@ -24,7 +24,7 @@ Height of the game in pixels.
 
 - **Default:** `768`
 - **Allowed:** 480 – 4320 px
-- **Needs:** [Start in full screen](Settings-Graphics#start-in-full-screen-startupfullscreen) to be On — Full-screen resolution; the windowed size is set by the windowed mode width and height.
+- **Needs:** [Start in full screen](Settings-Graphics.md#start-in-full-screen-startupfullscreen) to be On — Full-screen resolution; the windowed size is set by the windowed mode width and height.
 
 ### Start in full screen (StartupFullScreen)
 
@@ -32,10 +32,10 @@ Height of the game in pixels.
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Controls:** [Resolution width](Settings-Graphics#resolution-width-gameplayviewportx) — it only works while this is On
-- **Controls:** [Resolution height](Settings-Graphics#resolution-height-gameplayviewporty) — it only works while this is On
-- **Controls:** [Windowed mode width](Settings-Graphics#windowed-mode-width-windowedviewportx) — it only works while this is Off
-- **Controls:** [Windowed mode height](Settings-Graphics#windowed-mode-height-windowedviewporty) — it only works while this is Off
+- **Controls:** [Resolution width](Settings-Graphics.md#resolution-width-gameplayviewportx) — it only works while this is On
+- **Controls:** [Resolution height](Settings-Graphics.md#resolution-height-gameplayviewporty) — it only works while this is On
+- **Controls:** [Windowed mode width](Settings-Graphics.md#windowed-mode-width-windowedviewportx) — it only works while this is Off
+- **Controls:** [Windowed mode height](Settings-Graphics.md#windowed-mode-height-windowedviewporty) — it only works while this is Off
 
 ### Refresh rate (RefreshRate)
 
@@ -66,7 +66,7 @@ Should match your monitor.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Aspect ratio](Settings-Graphics#aspect-ratio-aspectratio) — it only works while this is On
+- **Controls:** [Aspect ratio](Settings-Graphics.md#aspect-ratio-aspectratio) — it only works while this is On
 
 ### Aspect ratio (AspectRatio)
 
@@ -76,7 +76,7 @@ Should match your monitor.
 
 - **Default:** `1.334`
 - **Allowed:** 1 – 3
-- **Needs:** [Force aspect ratio](Settings-Graphics#force-aspect-ratio-forceaspectratio) to be On — The aspect ratio is not being forced.
+- **Needs:** [Force aspect ratio](Settings-Graphics.md#force-aspect-ratio-forceaspectratio) to be On — The aspect ratio is not being forced.
 
 ## Detail & effects
 
@@ -169,7 +169,7 @@ Lower-quality animations for more speed.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Water reflection quality](Settings-Graphics#water-reflection-quality-effecttype) — it only works while this is On
+- **Controls:** [Water reflection quality](Settings-Graphics.md#water-reflection-quality-effecttype) — it only works while this is On
 
 ### Water reflection quality (EffectType)
 
@@ -177,7 +177,7 @@ Lower-quality animations for more speed.
 
 - **Default:** `0` (0)
 - **Allowed:** one of `0` (0), `1` (1), `2` (2)
-- **Needs:** [Water reflections](Settings-Graphics#water-reflections-isuseeffect) to be On — Water reflections are off.
+- **Needs:** [Water reflections](Settings-Graphics.md#water-reflections-isuseeffect) to be On — Water reflections are off.
 
 ### Engine cache size (CacheSizeMegs)
 
@@ -296,7 +296,7 @@ Same as the in-game character limit option. Higher numbers draw more characters;
 
 - **Default:** `640`
 - **Allowed:** 640 – 7680 px
-- **Needs:** [Start in full screen](Settings-Graphics#start-in-full-screen-startupfullscreen) to be Off — Only used when the game starts in a window.
+- **Needs:** [Start in full screen](Settings-Graphics.md#start-in-full-screen-startupfullscreen) to be Off — Only used when the game starts in a window.
 
 ### Windowed mode height (WindowedViewportY)
 
@@ -304,7 +304,7 @@ Same as the in-game character limit option. Higher numbers draw more characters;
 
 - **Default:** `480`
 - **Allowed:** 480 – 4320 px
-- **Needs:** [Start in full screen](Settings-Graphics#start-in-full-screen-startupfullscreen) to be Off — Only used when the game starts in a window.
+- **Needs:** [Start in full screen](Settings-Graphics.md#start-in-full-screen-startupfullscreen) to be Off — Only used when the game starts in a window.
 
 ### Full screen width (engine) (FullscreenViewportX)
 

@@ -4,9 +4,9 @@
 change, every delivery queued or cancelled, and every restore, the program copies what it is about to replace.
 
 The **Backups** tab has two views. **Change backups** (this page) are the automatic ones. **Full backups** copy everything at once, for
-launcher updates; see [Full backups and launcher updates](Full-Backups-and-Launcher-Updates).
+launcher updates; see [Full backups and launcher updates](Full-Backups-and-Launcher-Updates.md).
 
-![The Backups tab](https://raw.githubusercontent.com/PlexXoniC/L2EverDream.com-Config-Editor/main/docs/images/backups.png)
+![The Backups tab](https://raw.githubusercontent.com/drizzlx/L2EverDream.com-Config-Editor/main/docs/images/backups.png)
 
 ## Where they are
 
