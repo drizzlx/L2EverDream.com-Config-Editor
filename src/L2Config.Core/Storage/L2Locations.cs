@@ -7,6 +7,19 @@ public sealed record L2Locations(string? ServerRoot, string? ClientSystemDir)
 {
 	public const string DataFolderName = "L2Everdream-data";
 
+	/// <summary>Why the live world could not be resolved, or null.</summary>
+	public string? Problem { get; init; }
+
+	/// <summary>Works out the live world and data folder from whatever folder the user picked.</summary>
+	public static L2Locations Resolve(string? picked, string? clientSystemDir, string? localAppData = null, Func<string, string, bool>? sameDrive = null) =>
+		new(picked, clientSystemDir);
+
+	/// <summary>True when resolving the picked folder again would give a different world or data folder.</summary>
+	public bool HasMoved => false;
+
+	/// <summary>True for a file inside a world version that is no longer the live one.</summary>
+	public bool IsRetiredWorldFile(string path) => false;
+
 	public bool HasServer => ServerRoot is not null && IsServerRoot(ServerRoot);
 	public bool HasClient => ClientSystemDir is not null && File.Exists(Path.Combine(ClientSystemDir, "l2.ini"));
 

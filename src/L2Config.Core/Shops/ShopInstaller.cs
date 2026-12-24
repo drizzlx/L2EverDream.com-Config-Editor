@@ -98,7 +98,7 @@ public static class ShopInstaller
 	}
 
 	/// <summary>Takes the shop out again: our files are backed up, then deleted, and our own folders tidied away.</summary>
-	public static void Remove(string serverRoot, ShopDefinition shop, BackupSession backup)
+	public static void Remove(string serverRoot, ShopDefinition shop, BackupSession backup, string? overrides = null)
 	{
 		var data = DataFolder(serverRoot);
 		foreach (var path in Ours(data, shop))
