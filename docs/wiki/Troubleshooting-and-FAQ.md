@@ -15,7 +15,7 @@ The folder was moved or the install was removed. Click **Change folder…**.
 **"This folder does not look like an L2Everdream world"** on the GM Shop tab
 The folder has a `game\config` but not the game data a shop is built from. The tab lists which part is missing — items, npcs,
 spawns or armour sets. A normal install has all of them, so check the folder on the **Server** tab rather than copying anything in.
-See [GM shop](GM-Shop#if-the-tab-says-it-cannot-find-your-world).
+See [GM shop](GM-Shop.md#if-the-tab-says-it-cannot-find-your-world).
 
 **"Check this value"** when saving
 One of your edits isn't allowed. You're taken to the setting, and the card explains the allowed values. Nothing was saved.
@@ -66,21 +66,21 @@ no mail window, so there is nothing to open. The item stays under *Waiting for t
 That setting is off as L2Everdream ships, and the launcher does not keep a protected copy of its file, so check it again after an update.
 
 **Can I make buffs last longer?**
-Yes. See [Custom skill durations](Custom-Skill-Durations).
+Yes. See [Custom skill durations](Custom-Skill-Durations.md).
 
 **Why can't I change the login port, the database address or the server address?**
 The launcher rewrites them every time it starts, so any change would be overwritten. They're shown locked with the reason.
 
 **Some of my values were different from the defaults before I ever used this.**
-L2Everdream ships its own tuned values. The [Custom Config](Custom-Config) tab shows which ones differ from stock L2J Mobius, and
+L2Everdream ships its own tuned values. The [Custom Config](Custom-Config.md) tab shows which ones differ from stock L2J Mobius, and
 **Changed only** shows everything that differs from its default.
 
 **Why does a setting say "Has no effect right now"?**
-It depends on another setting that is currently off. Click **Show →** to jump to it. See [How settings affect each other](How-Settings-Affect-Each-Other).
+It depends on another setting that is currently off. Click **Show →** to jump to it. See [How settings affect each other](How-Settings-Affect-Each-Other.md).
 
 **The launcher says an update is available. What should I do?**
 Take a full backup first: **Backups › Full backups › Back up everything**, then update and compare. See
-[Full backups and launcher updates](Full-Backups-and-Launcher-Updates).
+[Full backups and launcher updates](Full-Backups-and-Launcher-Updates.md).
 
 **Do my changes survive a launcher update?**
 The program writes both the install copy and the launcher's protected copy, which is what the launcher keeps through updates. In the
@@ -105,5 +105,4 @@ No, it's a Windows program, like L2Everdream.
 Yes. Free, open source (MIT), no adverts, no accounts.
 
 **Where do I report a problem?**
-[Open an issue](https://github.com/PlexXoniC/L2EverDream.com-Config-Editor/issues). Please don't send L2Everdream or L2J Mobius support
-requests about this program.
+Tell us in the L2Everdream Discord, and say it is about the config editor.

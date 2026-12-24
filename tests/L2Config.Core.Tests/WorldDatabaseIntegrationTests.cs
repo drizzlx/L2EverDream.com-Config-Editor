@@ -48,6 +48,21 @@ public class WorldDatabaseIntegrationTests
 	private static async Task<PlayerCharacter> TesterAsync(WorldDatabase db) =>
 		(await db.ListPlayerCharactersAsync()).Single(c => c.CharId == CharId);
 
+	[Theory]
+	[InlineData("Database", "l2nothere", "no database of that name")]
+	[InlineData("User ID", "l2nobody", "access was denied for user 'l2nobody'")]
+	public async Task SaysWhyTheDatabaseCouldNotBeOpened(string key, string value, string reason)
+	{
+		if (ConnectionString is null) return;
+		var broken = new MySqlConnectionStringBuilder(ConnectionString) { [key] = value };
+		if (key == "User ID") broken.Password = "s3cretpw";
+
+		var error = await Assert.ThrowsAsync<WorldDatabaseException>(() => new WorldDatabase(broken.ConnectionString).ListPlayerCharactersAsync());
+
+		Assert.Contains(reason, error.Message);
+		Assert.DoesNotContain("s3cretpw", error.Message);
+	}
+
 	[Fact]
 	public async Task ChangesAdenaAndBacksUpTheRowFirst()
 	{

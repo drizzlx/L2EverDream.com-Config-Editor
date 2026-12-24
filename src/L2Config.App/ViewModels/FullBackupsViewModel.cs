@@ -589,6 +589,15 @@ public sealed class ComparisonViewModel : ObservableObject
 				: RestoreLine.Fail($"{report.Restored} restored, {report.Refused} not restored." + (report.BeforeRestoreFolder is null ? "" : " What was replaced is in a new change backup.")));
 			OnPropertyChanged(nameof(HasResults));
 		}
+		catch (WorldMovedException)
+		{
+			Results.Clear();
+			Results.Add(RestoreLine.Fail("Nothing was restored: your world has moved (usually an update). Go back and compare again."));
+			OnPropertyChanged(nameof(HasResults));
+			_isBusy = false;
+			_owner.AfterRestore();
+			return;
+		}
 		catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or InvalidDataException)
 		{
 			Results.Clear();

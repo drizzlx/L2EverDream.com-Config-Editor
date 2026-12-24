@@ -263,6 +263,7 @@ public sealed class CharacterRowViewModel : ObservableObject
 		_isSaving = true;
 		try
 		{
+			_facts.Locations.EnsureCurrent();
 			var backup = new BackupSession(BackupSession.DefaultRoot, DateTime.Now, BackupKind.Characters, $"{Character.Name} adena");
 			var item = new InventoryItem(Character.AdenaObjectId!.Value, WorldDatabase.AdenaItemId, CurrentAdena, 0, false);
 			var outcome = await Database.SetItemCountAsync(Character, item, newCount, "Adena", backup);

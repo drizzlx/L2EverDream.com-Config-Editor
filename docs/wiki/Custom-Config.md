@@ -4,7 +4,7 @@ L2Everdream is built on [L2J Mobius](https://gitlab.com/MobiusDevelopment/L2J_Mo
 tab shows how the configuration L2Everdream **ships** differs from stock L2J Mobius. It's handy for seeing which of your world's
 defaults are L2Everdream's own choices.
 
-![The Custom Config tab](https://raw.githubusercontent.com/PlexXoniC/L2EverDream.com-Config-Editor/main/docs/images/custom-config.png)
+![The Custom Config tab](https://raw.githubusercontent.com/drizzlx/L2EverDream.com-Config-Editor/main/docs/images/custom-config.png)
 
 ## What's listed
 

@@ -135,7 +135,7 @@ public sealed class BackupsViewModel : ObservableObject
 		try
 		{
 			var report = await _library.RestoreAsync(row.Backup,
-				new RestoreContext(conditions.WorldRunning, conditions.ClientRunning, conditions.ClientSystemDir, database, limits, items));
+				new RestoreContext(conditions.WorldRunning, conditions.ClientRunning, conditions.ClientSystemDir, database, limits, items, conditions.Server?.Locations));
 			row.ShowResult(report);
 			Status = $"{report.Restored} restored, {report.Refused} not restored." + (report.BeforeRestoreFolder is null ? "" : " What was replaced is in a new backup.");
 		}

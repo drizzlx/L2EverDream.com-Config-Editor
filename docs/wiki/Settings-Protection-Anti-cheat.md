@@ -2,7 +2,7 @@
 
 Flood protection, captcha, dual-boxing and login security.
 
-**112 settings** in the **Protection & Anti-cheat** category of the Server tab. [All categories](Settings-Reference) · [How to read this page](Settings-Reference#how-to-read-these-pages)
+**112 settings** in the **Protection & Anti-cheat** category of the Server tab. [All categories](Settings-Reference.md) · [How to read this page](Settings-Reference.md#how-to-read-these-pages)
 
 ## Flood protection
 
@@ -529,15 +529,15 @@ Enable bot prevention system.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Monster kills before a captcha](Settings-Protection-Anti-cheat#monster-kills-before-a-captcha-killcounter) — it only works while this is On
-- **Controls:** [Random extra kills before a captcha](Settings-Protection-Anti-cheat#random-extra-kills-before-a-captcha-killcounterrandomization) — it only works while this is On
-- **Controls:** [Reset the kill count over time](Settings-Protection-Anti-cheat#reset-the-kill-count-over-time-killcounterreset) — it only works while this is On
-- **Controls:** [Reset the kill count after](Settings-Protection-Anti-cheat#reset-the-kill-count-after-killcounterresettime) — it only works while this is On
-- **Controls:** [Time to answer the captcha](Settings-Protection-Anti-cheat#time-to-answer-the-captcha-validationtime) — it only works while this is On
-- **Controls:** [Captcha attempts](Settings-Protection-Anti-cheat#captcha-attempts-captchaattempts) — it only works while this is On
-- **Controls:** [Captcha: punishment for failing](Settings-Protection-Anti-cheat#captcha-punishment-for-failing-punishment) — it only works while this is On
-- **Controls:** [Captcha: jail time](Settings-Protection-Anti-cheat#captcha-jail-time-jailtime) — it only works while this is On
-- **Controls:** [Captcha: double jail time for repeat offenders](Settings-Protection-Anti-cheat#captcha-double-jail-time-for-repeat-offenders-doublejailtime) — it only works while this is On
+- **Controls:** [Monster kills before a captcha](Settings-Protection-Anti-cheat.md#monster-kills-before-a-captcha-killcounter) — it only works while this is On
+- **Controls:** [Random extra kills before a captcha](Settings-Protection-Anti-cheat.md#random-extra-kills-before-a-captcha-killcounterrandomization) — it only works while this is On
+- **Controls:** [Reset the kill count over time](Settings-Protection-Anti-cheat.md#reset-the-kill-count-over-time-killcounterreset) — it only works while this is On
+- **Controls:** [Reset the kill count after](Settings-Protection-Anti-cheat.md#reset-the-kill-count-after-killcounterresettime) — it only works while this is On
+- **Controls:** [Time to answer the captcha](Settings-Protection-Anti-cheat.md#time-to-answer-the-captcha-validationtime) — it only works while this is On
+- **Controls:** [Captcha attempts](Settings-Protection-Anti-cheat.md#captcha-attempts-captchaattempts) — it only works while this is On
+- **Controls:** [Captcha: punishment for failing](Settings-Protection-Anti-cheat.md#captcha-punishment-for-failing-punishment) — it only works while this is On
+- **Controls:** [Captcha: jail time](Settings-Protection-Anti-cheat.md#captcha-jail-time-jailtime) — it only works while this is On
+- **Controls:** [Captcha: double jail time for repeat offenders](Settings-Protection-Anti-cheat.md#captcha-double-jail-time-for-repeat-offenders-doublejailtime) — it only works while this is On
 
 ### Monster kills before a captcha (KillCounter)
 
@@ -547,7 +547,7 @@ How many monsters have to be killed to run validation task?
 
 - **Default:** `100`
 - **Allowed:** 0 – 2147483647
-- **Needs:** [Ask farmers to solve a captcha](Settings-Protection-Anti-cheat#ask-farmers-to-solve-a-captcha-enablecaptcha) to be On
+- **Needs:** [Ask farmers to solve a captcha](Settings-Protection-Anti-cheat.md#ask-farmers-to-solve-a-captcha-enablecaptcha) to be On
 
 ### Random extra kills before a captcha (KillCounterRandomization)
 
@@ -557,7 +557,7 @@ Specify range of randomly taken values summed with main counter.
 
 - **Default:** `50`
 - **Allowed:** 0 – 2147483647
-- **Needs:** [Ask farmers to solve a captcha](Settings-Protection-Anti-cheat#ask-farmers-to-solve-a-captcha-enablecaptcha) to be On
+- **Needs:** [Ask farmers to solve a captcha](Settings-Protection-Anti-cheat.md#ask-farmers-to-solve-a-captcha-enablecaptcha) to be On
 
 ### Reset the kill count over time (KillCounterReset)
 
@@ -567,7 +567,7 @@ Reset the kills counter due to inactivity.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Ask farmers to solve a captcha](Settings-Protection-Anti-cheat#ask-farmers-to-solve-a-captcha-enablecaptcha) to be On
+- **Needs:** [Ask farmers to solve a captcha](Settings-Protection-Anti-cheat.md#ask-farmers-to-solve-a-captcha-enablecaptcha) to be On
 
 ### Reset the kill count after (KillCounterResetTime)
 
@@ -577,7 +577,7 @@ Reset the kills counter time after the last mob killed. (in minutes)
 
 - **Default:** `20`
 - **Allowed:** 0 – 2147483647 minutes
-- **Needs:** [Ask farmers to solve a captcha](Settings-Protection-Anti-cheat#ask-farmers-to-solve-a-captcha-enablecaptcha) to be On
+- **Needs:** [Ask farmers to solve a captcha](Settings-Protection-Anti-cheat.md#ask-farmers-to-solve-a-captcha-enablecaptcha) to be On
 
 ### Time to answer the captcha (ValidationTime)
 
@@ -587,7 +587,7 @@ How long validation window awaits an answer. (in seconds)
 
 - **Default:** `60`
 - **Allowed:** 0 – 2147483647 seconds
-- **Needs:** [Ask farmers to solve a captcha](Settings-Protection-Anti-cheat#ask-farmers-to-solve-a-captcha-enablecaptcha) to be On
+- **Needs:** [Ask farmers to solve a captcha](Settings-Protection-Anti-cheat.md#ask-farmers-to-solve-a-captcha-enablecaptcha) to be On
 
 ### Captcha attempts (CaptchaAttempts)
 
@@ -597,7 +597,7 @@ Number of retries the player has if they type incorrect code. 1 = disable.
 
 - **Default:** `2`
 - **Allowed:** 0 – 2147483647
-- **Needs:** [Ask farmers to solve a captcha](Settings-Protection-Anti-cheat#ask-farmers-to-solve-a-captcha-enablecaptcha) to be On
+- **Needs:** [Ask farmers to solve a captcha](Settings-Protection-Anti-cheat.md#ask-farmers-to-solve-a-captcha-enablecaptcha) to be On
 
 ### Captcha: punishment for failing (Punishment)
 
@@ -607,7 +607,7 @@ Punishments: 0 = move character to the closest village. 1 = kick characters from
 
 - **Default:** `0` (move character to the closest village.)
 - **Allowed:** one of `0` (move character to the closest village.), `1` (kick characters from the server.), `2` (put character to jail.), `3` (ban character from the server.)
-- **Needs:** [Ask farmers to solve a captcha](Settings-Protection-Anti-cheat#ask-farmers-to-solve-a-captcha-enablecaptcha) to be On
+- **Needs:** [Ask farmers to solve a captcha](Settings-Protection-Anti-cheat.md#ask-farmers-to-solve-a-captcha-enablecaptcha) to be On
 
 ### Captcha: jail time (JailTime)
 
@@ -617,7 +617,7 @@ How long character were suppose to stay in jail? (in minutes) 0 = forever in jai
 
 - **Default:** `2`
 - **Allowed:** 0 – 2147483647 minutes
-- **Needs:** [Ask farmers to solve a captcha](Settings-Protection-Anti-cheat#ask-farmers-to-solve-a-captcha-enablecaptcha) to be On
+- **Needs:** [Ask farmers to solve a captcha](Settings-Protection-Anti-cheat.md#ask-farmers-to-solve-a-captcha-enablecaptcha) to be On
 
 ### Captcha: double jail time for repeat offenders (DoubleJailTime)
 
@@ -627,7 +627,7 @@ Double the time on each entry in jail. After 24h the time will return from the i
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Ask farmers to solve a captcha](Settings-Protection-Anti-cheat#ask-farmers-to-solve-a-captcha-enablecaptcha) to be On
+- **Needs:** [Ask farmers to solve a captcha](Settings-Protection-Anti-cheat.md#ask-farmers-to-solve-a-captcha-enablecaptcha) to be On
 
 ## Dual-box limits
 
@@ -704,8 +704,8 @@ Needs a modified client.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Kick clients without a hardware ID](Settings-Protection-Anti-cheat#kick-clients-without-a-hardware-id-kickmissinghwid) — it only works while this is On
-- **Controls:** [Characters per computer](Settings-Protection-Anti-cheat#characters-per-computer-maxplayersperhwid) — it only works while this is On
+- **Controls:** [Kick clients without a hardware ID](Settings-Protection-Anti-cheat.md#kick-clients-without-a-hardware-id-kickmissinghwid) — it only works while this is On
+- **Controls:** [Characters per computer](Settings-Protection-Anti-cheat.md#characters-per-computer-maxplayersperhwid) — it only works while this is On
 
 ### Kick clients without a hardware ID (KickMissingHWID)
 
@@ -715,7 +715,7 @@ Players without hardware information are kicked from the game. Automatically set
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Read hardware ID from the client](Settings-Protection-Anti-cheat#read-hardware-id-from-the-client-enablehardwareinfo) to be On — Hardware IDs are not being read.
+- **Needs:** [Read hardware ID from the client](Settings-Protection-Anti-cheat.md#read-hardware-id-from-the-client-enablehardwareinfo) to be On — Hardware IDs are not being read.
 
 ### Characters per computer (MaxPlayersPerHWID)
 
@@ -725,7 +725,7 @@ Players without hardware information are kicked from the game. Automatically set
 
 - **Default:** `0`
 - **Allowed:** 0 – 100
-- **Needs:** [Read hardware ID from the client](Settings-Protection-Anti-cheat#read-hardware-id-from-the-client-enablehardwareinfo) to be On — Hardware IDs are not being read.
+- **Needs:** [Read hardware ID from the client](Settings-Protection-Anti-cheat.md#read-hardware-id-from-the-client-enablehardwareinfo) to be On — Hardware IDs are not being read.
 
 ## Login security
 
@@ -803,8 +803,8 @@ Check players for non-allowed skills
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Remove skills players should not have](Settings-Protection-Anti-cheat#remove-skills-players-should-not-have-skillcheckremove) — it only works while this is On
-- **Controls:** [Also check Game Masters' skills](Settings-Protection-Anti-cheat#also-check-game-masters-skills-skillcheckgm) — it only works while this is On
+- **Controls:** [Remove skills players should not have](Settings-Protection-Anti-cheat.md#remove-skills-players-should-not-have-skillcheckremove) — it only works while this is On
+- **Controls:** [Also check Game Masters' skills](Settings-Protection-Anti-cheat.md#also-check-game-masters-skills-skillcheckgm) — it only works while this is On
 
 ### Remove skills players should not have (SkillCheckRemove)
 
@@ -814,7 +814,7 @@ If true, remove invalid skills from player and database. Report only, if false.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Check players for skills they should not have](Settings-Protection-Anti-cheat#check-players-for-skills-they-should-not-have-skillcheckenable) to be On — Skill checking is off.
+- **Needs:** [Check players for skills they should not have](Settings-Protection-Anti-cheat.md#check-players-for-skills-they-should-not-have-skillcheckenable) to be On — Skill checking is off.
 
 ### Also check Game Masters' skills (SkillCheckGM)
 
@@ -824,7 +824,7 @@ Check also GM characters (only if SkillCheckEnable = True)
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Needs:** [Check players for skills they should not have](Settings-Protection-Anti-cheat#check-players-for-skills-they-should-not-have-skillcheckenable) to be On — Skill checking is off.
+- **Needs:** [Check players for skills they should not have](Settings-Protection-Anti-cheat.md#check-players-for-skills-they-should-not-have-skillcheckenable) to be On — Skill checking is off.
 
 ### Detect L2Walker bots (L2WalkerProtection)
 

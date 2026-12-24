@@ -121,7 +121,7 @@ public static class FullBackupLibrary
 	/// <summary>Why <paramref name="folder"/> can't hold full backups, or null when it can.</summary>
 	public static string? LocationProblem(string folder, L2Locations locations)
 	{
-		if (locations.ServerRoot is { } server && IsSameOrUnder(folder, server))
+		if (new[] { locations.ServerRoot, locations.ServerFolder, locations.InstallFolder }.Any(f => f is not null && IsSameOrUnder(folder, f)))
 		{
 			return "That folder is inside the L2Everdream install folder, which every launcher update replaces — the backups would be deleted by the very update they are meant to protect against. Choose a folder outside it.";
 		}

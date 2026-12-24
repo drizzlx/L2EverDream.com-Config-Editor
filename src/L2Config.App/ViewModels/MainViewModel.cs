@@ -75,6 +75,7 @@ public sealed class MainViewModel : ObservableObject
 		{
 			if (Set(ref _selectedTab, value))
 			{
+				FollowWorld();
 				OnPropertyChanged(nameof(IsServerTab));
 				OnPropertyChanged(nameof(IsClientTab));
 				OnPropertyChanged(nameof(IsRatesTab));
@@ -120,6 +121,20 @@ public sealed class MainViewModel : ObservableObject
 		_ => ServerTab,
 	};
 
+	/// <summary>An update moves the live world to another folder; read it again, keeping unsaved edits.</summary>
+	private bool FollowWorld()
+	{
+		if (_store?.Locations.HasMoved != true)
+		{
+			return false;
+		}
+		CharactersTab.CloseInventoryCommand.Execute(null);
+		Reload(ServerTab, ClientTab);
+		RefreshTabData(_selectedTab);
+		StatusMessage = "Your world has moved (usually an update). Reading it from its new folder.";
+		return true;
+	}
+
 	private void RefreshTabData(object tab)
 	{
 		if (tab == RatesTab)
@@ -147,6 +162,7 @@ public sealed class MainViewModel : ObservableObject
 	/// <summary>Everything the Characters tab needs from the chosen server's settings, or null without a server folder.</summary>
 	private ServerFacts? BuildServerFacts()
 	{
+		FollowWorld();
 		if (_store is not { Locations.HasServer: true } store)
 		{
 			return null;
@@ -264,9 +280,10 @@ public sealed class MainViewModel : ObservableObject
 		}
 		if (isServer)
 		{
-			if (!L2Locations.IsServerRoot(picked))
+			var found = L2Locations.Resolve(picked, null);
+			if (!found.HasServer)
 			{
-				_dialogs.Notice("That isn't a server folder", $"{picked}\n\nA server folder has game\\config\\Server.ini inside it. Choose the folder that contains the game and login folders.");
+				_dialogs.Notice("That isn't a server folder", $"{picked}\n\n{found.Problem ?? "No world was found from here. Choose your L2Everdream folder, or a server folder with game\\config\\Server.ini inside it."}");
 				return;
 			}
 			_appSettings.ServerFolder = picked;
@@ -281,23 +298,23 @@ public sealed class MainViewModel : ObservableObject
 			_appSettings.ClientFolder = picked;
 		}
 		_appSettings.Save();
-		Reload(keepPendingFor: isServer ? ClientTab : ServerTab);
+		Reload(isServer ? ClientTab : ServerTab);
 	}
 
 	/// <summary>Re-reads every file. Pending edits on <paramref name="keepPendingFor"/> are carried over.</summary>
-	private void Reload(TabViewModel? keepPendingFor = null)
+	private void Reload(params TabViewModel[] keepPendingFor)
 	{
-		var carried = keepPendingFor?.Settings.Where(s => s.IsDirty).ToDictionary(s => s.Definition.Id, s => s.Value) ?? [];
+		var carried = keepPendingFor.SelectMany(t => t.Settings).Where(s => s.IsDirty).ToDictionary(s => s.Definition.Id, s => s.Value);
 
-		var serverRoot = _appSettings.ServerFolder;
 		var clientSystem = _appSettings.ClientFolder is { } c ? L2Locations.ResolveClientSystemDir(c) : null;
-		var locations = new L2Locations(serverRoot, clientSystem);
+		var locations = L2Locations.Resolve(_appSettings.ServerFolder, clientSystem);
+		var serverRoot = locations.ServerRoot;
 		_store = new SettingsStore(_catalog, locations);
 		_store.Load();
 
 		ServerTab.FolderPath = serverRoot;
 		ServerTab.FolderProblem = serverRoot is null ? null
-			: !locations.HasServer ? "This folder no longer contains game\\config\\Server.ini." : null;
+			: !locations.HasServer ? locations.Problem ?? "This folder no longer contains game\\config\\Server.ini." : null;
 		ClientTab.FolderPath = _appSettings.ClientFolder;
 		ClientTab.FolderProblem = _appSettings.ClientFolder is null ? null
 			: !locations.HasClient ? "This folder no longer contains system\\l2.ini." : null;
@@ -454,6 +471,12 @@ public sealed class MainViewModel : ObservableObject
 					? " Your world is running — server changes take effect the next time it starts."
 					: "");
 		}
+		catch (WorldMovedException ex)
+		{
+			FollowWorld();
+			_dialogs.Notice("Nothing was saved", ex.Message);
+			return;
+		}
 		catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or InvalidDataException or InvalidOperationException or ArgumentException)
 		{
 			_dialogs.Notice("Nothing was saved", ex.Message);
@@ -478,6 +501,7 @@ public sealed class MainViewModel : ObservableObject
 
 	private async Task RefreshRuntimeStatusAsync()
 	{
+		FollowWorld();
 		_worldRunning = ServerTab.HasFolder && await RuntimeStatus.IsWorldRunningAsync(_gameServerPort);
 		_clientRunning = RuntimeStatus.IsClientRunning();
 		ServerTab.RuntimeNotice = _worldRunning

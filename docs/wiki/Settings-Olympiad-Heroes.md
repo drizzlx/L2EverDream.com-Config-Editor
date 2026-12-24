@@ -2,7 +2,7 @@
 
 The Grand Olympiad schedule, rules and rewards.
 
-**30 settings** in the **Olympiad & Heroes** category of the Server tab. [All categories](Settings-Reference) · [How to read this page](Settings-Reference#how-to-read-these-pages)
+**30 settings** in the **Olympiad & Heroes** category of the Server tab. [All categories](Settings-Reference.md) · [How to read this page](Settings-Reference.md#how-to-read-these-pages)
 
 ## Olympiad
 
@@ -244,9 +244,9 @@ Custom Olympiad period settings Example for Olympiad every 2 weeks: OlympiadUseC
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Custom period unit](Settings-Olympiad-Heroes#custom-period-unit-olympiadperiod) — it only works while this is On
-- **Controls:** [Custom period length](Settings-Olympiad-Heroes#custom-period-length-olympiadperiodmultiplier) — it only works while this is On
-- **Controls:** [Competition days](Settings-Olympiad-Heroes#competition-days-olympiadcompetitiondays) — it only works while this is On
+- **Controls:** [Custom period unit](Settings-Olympiad-Heroes.md#custom-period-unit-olympiadperiod) — it only works while this is On
+- **Controls:** [Custom period length](Settings-Olympiad-Heroes.md#custom-period-length-olympiadperiodmultiplier) — it only works while this is On
+- **Controls:** [Competition days](Settings-Olympiad-Heroes.md#competition-days-olympiadcompetitiondays) — it only works while this is On
 
 ### Custom period unit (OlympiadPeriod)
 
@@ -256,7 +256,7 @@ Change the type of delay between two Olympiads. Available values: MONTH, WEEK, D
 
 - **Default:** `MONTH` (Month)
 - **Allowed:** one of `MONTH` (Month), `WEEK` (Week), `DAY` (Day)
-- **Needs:** [Use a custom Olympiad period](Settings-Olympiad-Heroes#use-a-custom-olympiad-period-olympiadusecustomperiodsettings) to be On — The custom period is off.
+- **Needs:** [Use a custom Olympiad period](Settings-Olympiad-Heroes.md#use-a-custom-olympiad-period-olympiadusecustomperiodsettings) to be On — The custom period is off.
 
 ### Custom period length (OlympiadPeriodMultiplier)
 
@@ -266,7 +266,7 @@ Change the Olympiad frequency. The value is a multiplier of period type, i.e. if
 
 - **Default:** `1`
 - **Allowed:** 0 – 2147483647
-- **Needs:** [Use a custom Olympiad period](Settings-Olympiad-Heroes#use-a-custom-olympiad-period-olympiadusecustomperiodsettings) to be On — The custom period is off.
+- **Needs:** [Use a custom Olympiad period](Settings-Olympiad-Heroes.md#use-a-custom-olympiad-period-olympiadusecustomperiodsettings) to be On — The custom period is off.
 
 ### Competition days (OlympiadCompetitionDays)
 
@@ -276,4 +276,4 @@ Change the Olympiad frequency. The value is a multiplier of period type, i.e. if
 
 - **Default:** `1,2,3,4,5,6,7`
 - **Allowed:** day numbers 1–7 separated by commas (1 = Sunday)
-- **Needs:** [Use a custom Olympiad period](Settings-Olympiad-Heroes#use-a-custom-olympiad-period-olympiadusecustomperiodsettings) to be On — The custom period is off.
+- **Needs:** [Use a custom Olympiad period](Settings-Olympiad-Heroes.md#use-a-custom-olympiad-period-olympiadusecustomperiodsettings) to be On — The custom period is off.

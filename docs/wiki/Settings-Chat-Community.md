@@ -2,7 +2,7 @@
 
 Chat channels, filters, Community Board, languages and messages.
 
-**41 settings** in the **Chat & Community** category of the Server tab. [All categories](Settings-Reference) · [How to read this page](Settings-Reference#how-to-read-these-pages)
+**41 settings** in the **Chat & Community** category of the Server tab. [All categories](Settings-Reference.md) · [How to read this page](Settings-Reference.md#how-to-read-these-pages)
 
 ## Chat
 
@@ -41,7 +41,7 @@ Enable chat filter Default = False
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Replace filtered words with](Settings-Chat-Community#replace-filtered-words-with-chatfilterchars) — it only works while this is On
+- **Controls:** [Replace filtered words with](Settings-Chat-Community.md#replace-filtered-words-with-chatfilterchars) — it only works while this is On
 
 ### Replace filtered words with (ChatFilterChars)
 
@@ -50,7 +50,7 @@ Enable chat filter Default = False
 Replace filter words with following chars
 
 - **Default:** `^_^`
-- **Needs:** [Filter bad words in chat](Settings-Chat-Community#filter-bad-words-in-chat-usechatfilter) to be On — The chat filter is off.
+- **Needs:** [Filter bad words in chat](Settings-Chat-Community.md#filter-bad-words-in-chat-usechatfilter) to be On — The chat filter is off.
 
 ### Channels blocked by a chat ban (BanChatChannels)
 
@@ -80,7 +80,7 @@ Enable the Community Board.
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Controls:** [Community Board start page](Settings-Chat-Community#community-board-start-page-bbsdefault) — it only works while this is On
+- **Controls:** [Community Board start page](Settings-Chat-Community.md#community-board-start-page-bbsdefault) — it only works while this is On
 
 ### Community Board start page (BBSDefault)
 
@@ -89,7 +89,7 @@ Enable the Community Board.
 Default Community Board page.
 
 - **Default:** `_bbshome`
-- **Needs:** [Enable the Community Board (Alt+B)](Settings-Chat-Community#enable-the-community-board-alt-b-enablecommunityboard) to be On — The Community Board is off.
+- **Needs:** [Enable the Community Board (Alt+B)](Settings-Chat-Community.md#enable-the-community-board-alt-b-enablecommunityboard) to be On — The Community Board is off.
 
 ### Use the custom Community Board (CustomCommunityBoard)
 
@@ -277,9 +277,9 @@ Enable or disable multilingual support.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Default language](Settings-Chat-Community#default-language-multilangdefault) — it only works while this is On
-- **Controls:** [Available languages](Settings-Chat-Community#available-languages-multilangallowed) — it only works while this is On
-- **Controls:** [Let players pick a language with .lang](Settings-Chat-Community#let-players-pick-a-language-with-lang-multilangvoicecommand) — it only works while this is On
+- **Controls:** [Default language](Settings-Chat-Community.md#default-language-multilangdefault) — it only works while this is On
+- **Controls:** [Available languages](Settings-Chat-Community.md#available-languages-multilangallowed) — it only works while this is On
+- **Controls:** [Let players pick a language with .lang](Settings-Chat-Community.md#let-players-pick-a-language-with-lang-multilangvoicecommand) — it only works while this is On
 
 ### Default language (MultiLangDefault)
 
@@ -288,7 +288,7 @@ Enable or disable multilingual support.
 Default language, if not defined.
 
 - **Default:** `en`
-- **Needs:** [Multiple languages for NPC dialogs](Settings-Chat-Community#multiple-languages-for-npc-dialogs-multilangenable) to be On
+- **Needs:** [Multiple languages for NPC dialogs](Settings-Chat-Community.md#multiple-languages-for-npc-dialogs-multilangenable) to be On
 
 ### Available languages (MultiLangAllowed)
 
@@ -298,7 +298,7 @@ List of allowed languages, semicolon separated.
 
 - **Default:** `en;el`
 - **Allowed:** words separated by semicolons
-- **Needs:** [Multiple languages for NPC dialogs](Settings-Chat-Community#multiple-languages-for-npc-dialogs-multilangenable) to be On
+- **Needs:** [Multiple languages for NPC dialogs](Settings-Chat-Community.md#multiple-languages-for-npc-dialogs-multilangenable) to be On
 
 ### Let players pick a language with .lang (MultiLangVoiceCommand)
 
@@ -308,7 +308,7 @@ Enable or disable voice command .lang for changing languages on the fly.
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Needs:** [Multiple languages for NPC dialogs](Settings-Chat-Community#multiple-languages-for-npc-dialogs-multilangenable) to be On
+- **Needs:** [Multiple languages for NPC dialogs](Settings-Chat-Community.md#multiple-languages-for-npc-dialogs-multilangenable) to be On
 
 ## Welcome & info messages
 
@@ -338,8 +338,8 @@ Show screen welcome message on character login
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Welcome message text](Settings-Chat-Community#welcome-message-text-screenwelcomemessagetext) — it only works while this is On
-- **Controls:** [Welcome message stays for](Settings-Chat-Community#welcome-message-stays-for-screenwelcomemessagetime) — it only works while this is On
+- **Controls:** [Welcome message text](Settings-Chat-Community.md#welcome-message-text-screenwelcomemessagetext) — it only works while this is On
+- **Controls:** [Welcome message stays for](Settings-Chat-Community.md#welcome-message-stays-for-screenwelcomemessagetime) — it only works while this is On
 
 ### Welcome message text (ScreenWelcomeMessageText)
 
@@ -348,7 +348,7 @@ Show screen welcome message on character login
 Screen welcome message text to show on character login if enabled ('#' for a new line, but message can have max 2 lines)
 
 - **Default:** `Welcome to our server!`
-- **Needs:** [Show a welcome message on screen](Settings-Chat-Community#show-a-welcome-message-on-screen-screenwelcomemessageenable) to be On
+- **Needs:** [Show a welcome message on screen](Settings-Chat-Community.md#show-a-welcome-message-on-screen-screenwelcomemessageenable) to be On
 
 ### Welcome message stays for (ScreenWelcomeMessageTime)
 
@@ -358,7 +358,7 @@ Show screen welcome message for x seconds when character log in to game if enabl
 
 - **Default:** `10`
 - **Allowed:** 0 – 2147483647 seconds
-- **Needs:** [Show a welcome message on screen](Settings-Chat-Community#show-a-welcome-message-on-screen-screenwelcomemessageenable) to be On
+- **Needs:** [Show a welcome message on screen](Settings-Chat-Community.md#show-a-welcome-message-on-screen-screenwelcomemessageenable) to be On
 
 ### Show server time on login (DisplayServerTime)
 
@@ -379,7 +379,7 @@ Needed for adding new items in the Characters tab: the server checks for queued 
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Check for new mail every](Settings-Chat-Community#check-for-new-mail-every-databasequerydelay) — it only works while this is On
+- **Controls:** [Check for new mail every](Settings-Chat-Community.md#check-for-new-mail-every-databasequerydelay) — it only works while this is On
 
 ### Check for new mail every (DatabaseQueryDelay)
 
@@ -389,4 +389,4 @@ Database query delay in seconds.
 
 - **Default:** `30`
 - **Allowed:** 0 – 2147483647 seconds
-- **Needs:** [Deliver items queued from the database](Settings-Chat-Community#deliver-items-queued-from-the-database-custommailmanagerenabled) to be On
+- **Needs:** [Deliver items queued from the database](Settings-Chat-Community.md#deliver-items-queued-from-the-database-custommailmanagerenabled) to be On

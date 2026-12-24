@@ -4,7 +4,7 @@ When the L2Everdream launcher updates, it replaces the whole install folder and 
 changes, but it warns that hand-edited files are "not yet guaranteed to survive every update". **Full backups** let you check what an
 update did, and put back anything you want.
 
-![Comparing a full backup with the files after an update](https://raw.githubusercontent.com/PlexXoniC/L2EverDream.com-Config-Editor/main/docs/images/full-backup-compare.png)
+![Comparing a full backup with the files after an update](https://raw.githubusercontent.com/drizzlx/L2EverDream.com-Config-Editor/main/docs/images/full-backup-compare.png)
 
 ## The routine
 

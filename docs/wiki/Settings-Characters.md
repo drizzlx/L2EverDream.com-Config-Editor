@@ -2,7 +2,7 @@
 
 Creating characters, levels, stats, limits and everyday rules.
 
-**118 settings** in the **Characters** category of the Server tab. [All categories](Settings-Reference) · [How to read this page](Settings-Reference#how-to-read-these-pages)
+**118 settings** in the **Characters** category of the Server tab. [All categories](Settings-Reference.md) · [How to read this page](Settings-Reference.md#how-to-read-these-pages)
 
 ## New characters
 
@@ -32,7 +32,7 @@ This is the starting level of the new character.
 
 - **Default:** `1`
 - **Allowed:** 1 – 80
-- **Works with:** [Maximum character level](Settings-Characters#maximum-character-level-maximumplayerlevel) — Must not be above the maximum character level.
+- **Works with:** [Maximum character level](Settings-Characters.md#maximum-character-level-maximumplayerlevel) — Must not be above the maximum character level.
 
 ### Starting skill points (StartingSP)
 
@@ -51,10 +51,10 @@ Allowing specific races to be created.
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Controls:** [Elves can be created](Settings-Characters#elves-can-be-created-allowelf) — it only works while this is On
-- **Controls:** [Dark Elves can be created](Settings-Characters#dark-elves-can-be-created-allowdarkelf) — it only works while this is On
-- **Controls:** [Orcs can be created](Settings-Characters#orcs-can-be-created-alloworc) — it only works while this is On
-- **Controls:** [Dwarves can be created](Settings-Characters#dwarves-can-be-created-allowdwarf) — it only works while this is On
+- **Controls:** [Elves can be created](Settings-Characters.md#elves-can-be-created-allowelf) — it only works while this is On
+- **Controls:** [Dark Elves can be created](Settings-Characters.md#dark-elves-can-be-created-allowdarkelf) — it only works while this is On
+- **Controls:** [Orcs can be created](Settings-Characters.md#orcs-can-be-created-alloworc) — it only works while this is On
+- **Controls:** [Dwarves can be created](Settings-Characters.md#dwarves-can-be-created-allowdwarf) — it only works while this is On
 
 ### Elves can be created (AllowElf)
 
@@ -62,7 +62,7 @@ Allowing specific races to be created.
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Needs:** [Humans can be created](Settings-Characters#humans-can-be-created-allowhuman) to be On
+- **Needs:** [Humans can be created](Settings-Characters.md#humans-can-be-created-allowhuman) to be On
 
 ### Dark Elves can be created (AllowDarkElf)
 
@@ -70,7 +70,7 @@ Allowing specific races to be created.
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Needs:** [Humans can be created](Settings-Characters#humans-can-be-created-allowhuman) to be On
+- **Needs:** [Humans can be created](Settings-Characters.md#humans-can-be-created-allowhuman) to be On
 
 ### Orcs can be created (AllowOrc)
 
@@ -78,7 +78,7 @@ Allowing specific races to be created.
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Needs:** [Humans can be created](Settings-Characters#humans-can-be-created-allowhuman) to be On
+- **Needs:** [Humans can be created](Settings-Characters.md#humans-can-be-created-allowhuman) to be On
 
 ### Dwarves can be created (AllowDwarf)
 
@@ -86,7 +86,7 @@ Allowing specific races to be created.
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Needs:** [Humans can be created](Settings-Characters#humans-can-be-created-allowhuman) to be On
+- **Needs:** [Humans can be created](Settings-Characters.md#humans-can-be-created-allowhuman) to be On
 
 ### Start new characters at a custom location (CustomStartingLocation)
 
@@ -96,9 +96,9 @@ Enable custom starting location.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Custom start: X](Settings-Characters#custom-start-x-customstartinglocx) — it only works while this is On
-- **Controls:** [Custom start: Y](Settings-Characters#custom-start-y-customstartinglocy) — it only works while this is On
-- **Controls:** [Custom start: Z](Settings-Characters#custom-start-z-customstartinglocz) — it only works while this is On
+- **Controls:** [Custom start: X](Settings-Characters.md#custom-start-x-customstartinglocx) — it only works while this is On
+- **Controls:** [Custom start: Y](Settings-Characters.md#custom-start-y-customstartinglocy) — it only works while this is On
+- **Controls:** [Custom start: Z](Settings-Characters.md#custom-start-z-customstartinglocz) — it only works while this is On
 
 ### Custom start: X (CustomStartingLocX)
 
@@ -108,7 +108,7 @@ Coords for custom starting location
 
 - **Default:** `50821`
 - **Allowed:** 0 – 2147483647
-- **Needs:** [Start new characters at a custom location](Settings-Characters#start-new-characters-at-a-custom-location-customstartinglocation) to be On — The custom starting location is off.
+- **Needs:** [Start new characters at a custom location](Settings-Characters.md#start-new-characters-at-a-custom-location-customstartinglocation) to be On — The custom starting location is off.
 
 ### Custom start: Y (CustomStartingLocY)
 
@@ -116,7 +116,7 @@ Coords for custom starting location
 
 - **Default:** `186527`
 - **Allowed:** 0 – 2147483647
-- **Needs:** [Start new characters at a custom location](Settings-Characters#start-new-characters-at-a-custom-location-customstartinglocation) to be On — The custom starting location is off.
+- **Needs:** [Start new characters at a custom location](Settings-Characters.md#start-new-characters-at-a-custom-location-customstartinglocation) to be On — The custom starting location is off.
 
 ### Custom start: Z (CustomStartingLocZ)
 
@@ -124,7 +124,7 @@ Coords for custom starting location
 
 - **Default:** `-3625`
 - **Allowed:** -2147483648 – 2147483647
-- **Needs:** [Start new characters at a custom location](Settings-Characters#start-new-characters-at-a-custom-location-customstartinglocation) to be On — The custom starting location is off.
+- **Needs:** [Start new characters at a custom location](Settings-Characters.md#start-new-characters-at-a-custom-location-customstartinglocation) to be On — The custom starting location is off.
 
 ### Give new characters a title (EnableStartingTitle)
 
@@ -134,7 +134,7 @@ Enable starting title.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Starting title](Settings-Characters#starting-title-startingtitle) — it only works while this is On
+- **Controls:** [Starting title](Settings-Characters.md#starting-title-startingtitle) — it only works while this is On
 
 ### Starting title (StartingTitle)
 
@@ -143,7 +143,7 @@ Enable starting title.
 Starting title for new players.
 
 - **Default:** `Newbie`
-- **Needs:** [Give new characters a title](Settings-Characters#give-new-characters-a-title-enablestartingtitle) to be On
+- **Needs:** [Give new characters a title](Settings-Characters.md#give-new-characters-a-title-enablestartingtitle) to be On
 
 ## Names & character slots
 
@@ -155,8 +155,8 @@ A regular expression. .* allows anything.
 
 - **Default:** `.*`
 - **Allowed:** a regular expression
-- **Works with:** [Allowed pet names (pattern)](Settings-Characters#allowed-pet-names-pattern-petnametemplate)
-- **Works with:** [Allowed clan names (pattern)](Settings-Characters#allowed-clan-names-pattern-clannametemplate)
+- **Works with:** [Allowed pet names (pattern)](Settings-Characters.md#allowed-pet-names-pattern-petnametemplate)
+- **Works with:** [Allowed clan names (pattern)](Settings-Characters.md#allowed-clan-names-pattern-clannametemplate)
 
 ### Allowed pet names (pattern) (PetNameTemplate)
 
@@ -166,7 +166,7 @@ This setting restricts names players can give to their pets. See CnameTemplate f
 
 - **Default:** `.*`
 - **Allowed:** a regular expression
-- **Works with:** [Allowed character names (pattern)](Settings-Characters#allowed-character-names-pattern-cnametemplate) — Uses the same kind of pattern as character names.
+- **Works with:** [Allowed character names (pattern)](Settings-Characters.md#allowed-character-names-pattern-cnametemplate) — Uses the same kind of pattern as character names.
 
 ### Allowed clan names (pattern) (ClanNameTemplate)
 
@@ -176,7 +176,7 @@ This setting restricts clan/subpledge names players can set. See CnameTemplate f
 
 - **Default:** `.*`
 - **Allowed:** a regular expression
-- **Works with:** [Allowed character names (pattern)](Settings-Characters#allowed-character-names-pattern-cnametemplate) — Uses the same kind of pattern as character names.
+- **Works with:** [Allowed character names (pattern)](Settings-Characters.md#allowed-character-names-pattern-cnametemplate) — Uses the same kind of pattern as character names.
 
 ### Characters per account (CharMaxNumber)
 
@@ -279,8 +279,8 @@ Cannot be higher than the experience table allows (80 in Interlude).
 
 - **Default:** `80`
 - **Allowed:** 1 – 80
-- **Works with:** [Maximum subclass level](Settings-Characters#maximum-subclass-level-maxsubclasslevel) — Subclasses cannot go above this level either.
-- **Works with:** [Starting level](Settings-Characters#starting-level-startinglevel)
+- **Works with:** [Maximum subclass level](Settings-Characters.md#maximum-subclass-level-maxsubclasslevel) — Subclasses cannot go above this level either.
+- **Works with:** [Starting level](Settings-Characters.md#starting-level-startinglevel)
 
 ### Can't move for this long after talking to an NPC (NpcTalkBlockingTime)
 
@@ -355,7 +355,7 @@ Starting level for subclasses.
 
 - **Default:** `40`
 - **Allowed:** 1 – 80
-- **Works with:** [Maximum subclass level](Settings-Characters#maximum-subclass-level-maxsubclasslevel) — New subclasses start at this level; it must be below the maximum subclass level.
+- **Works with:** [Maximum subclass level](Settings-Characters.md#maximum-subclass-level-maxsubclasslevel) — New subclasses start at this level; it must be below the maximum subclass level.
 
 ### Maximum subclass level (MaxSubclassLevel)
 
@@ -365,8 +365,8 @@ Maximum subclass level.
 
 - **Default:** `80`
 - **Allowed:** 1 – 80
-- **Works with:** [Maximum character level](Settings-Characters#maximum-character-level-maximumplayerlevel)
-- **Works with:** [Level a new subclass starts at](Settings-Characters#level-a-new-subclass-starts-at-basesubclasslevel)
+- **Works with:** [Maximum character level](Settings-Characters.md#maximum-character-level-maximumplayerlevel)
+- **Works with:** [Level a new subclass starts at](Settings-Characters.md#level-a-new-subclass-starts-at-basesubclasslevel)
 
 ## Stat limits
 
@@ -545,8 +545,8 @@ This will control the inventory space limit (NOT WEIGHT LIMIT).
 
 - **Default:** `80`
 - **Allowed:** 0 – 2147483647
-- **Works with:** [Inventory slots (dwarves)](Settings-Characters#inventory-slots-dwarves-maximumslotsfordwarf)
-- **Works with:** [Inventory slots (Game Masters)](Settings-Characters#inventory-slots-game-masters-maximumslotsforgmplayer)
+- **Works with:** [Inventory slots (dwarves)](Settings-Characters.md#inventory-slots-dwarves-maximumslotsfordwarf)
+- **Works with:** [Inventory slots (Game Masters)](Settings-Characters.md#inventory-slots-game-masters-maximumslotsforgmplayer)
 
 ### Inventory slots (dwarves) (MaximumSlotsForDwarf)
 
@@ -554,7 +554,7 @@ This will control the inventory space limit (NOT WEIGHT LIMIT).
 
 - **Default:** `100`
 - **Allowed:** 0 – 2147483647
-- **Works with:** [Inventory slots (other races)](Settings-Characters#inventory-slots-other-races-maximumslotsfornodwarf) — Dwarves use this limit instead; the Characters tab uses it when adding items to dwarves.
+- **Works with:** [Inventory slots (other races)](Settings-Characters.md#inventory-slots-other-races-maximumslotsfornodwarf) — Dwarves use this limit instead; the Characters tab uses it when adding items to dwarves.
 
 ### Inventory slots (Game Masters) (MaximumSlotsForGMPlayer)
 
@@ -562,7 +562,7 @@ This will control the inventory space limit (NOT WEIGHT LIMIT).
 
 - **Default:** `250`
 - **Allowed:** 0 – 2147483647
-- **Works with:** [Inventory slots (other races)](Settings-Characters#inventory-slots-other-races-maximumslotsfornodwarf) — Game Masters use this limit instead; the Characters tab uses it when adding items to them.
+- **Works with:** [Inventory slots (other races)](Settings-Characters.md#inventory-slots-other-races-maximumslotsfornodwarf) — Game Masters use this limit instead; the Characters tab uses it when adding items to them.
 
 ### Warehouse slots (dwarves) (MaximumWarehouseSlotsForDwarf)
 
@@ -615,7 +615,7 @@ The price for each item that's deposited
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Sorting buttons in the private warehouse](Settings-Characters#sorting-buttons-in-the-private-warehouse-enablewarehousesortingprivate) — it only works while this is On
+- **Controls:** [Sorting buttons in the private warehouse](Settings-Characters.md#sorting-buttons-in-the-private-warehouse-enablewarehousesortingprivate) — it only works while this is On
 
 ### Sorting buttons in the private warehouse (EnableWarehouseSortingPrivate)
 
@@ -623,7 +623,7 @@ The price for each item that's deposited
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Sorting buttons in the clan warehouse](Settings-Characters#sorting-buttons-in-the-clan-warehouse-enablewarehousesortingclan) to be On
+- **Needs:** [Sorting buttons in the clan warehouse](Settings-Characters.md#sorting-buttons-in-the-clan-warehouse-enablewarehousesortingclan) to be On
 
 ## Looting
 
@@ -644,8 +644,8 @@ This option, when set to True, will enable automatically picking up items. If se
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Drop to the ground when the inventory is full](Settings-Characters#drop-to-the-ground-when-the-inventory-is-full-autolootslotlimit) — it only works while this is On
-- **Works with:** [Always auto-pick these items](Settings-Characters#always-auto-pick-these-items-autolootitemids)
+- **Controls:** [Drop to the ground when the inventory is full](Settings-Characters.md#drop-to-the-ground-when-the-inventory-is-full-autolootslotlimit) — it only works while this is On
+- **Works with:** [Always auto-pick these items](Settings-Characters.md#always-auto-pick-these-items-autolootitemids)
 
 ### Pick up raid boss drops automatically (AutoLootRaids)
 
@@ -664,7 +664,7 @@ Prevent auto loot when inventory slot limit is reached. The items will be droppe
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Pick up monster drops automatically](Settings-Characters#pick-up-monster-drops-automatically-autoloot) to be On — Only matters while drops are picked up automatically.
+- **Needs:** [Pick up monster drops automatically](Settings-Characters.md#pick-up-monster-drops-automatically-autoloot) to be On — Only matters while drops are picked up automatically.
 
 ### Raid loot priority time for command channels (RaidLootRightsInterval)
 
@@ -674,7 +674,7 @@ Delay for raid drop items loot privilege Require Command Channel , check next op
 
 - **Default:** `900`
 - **Allowed:** 0 – 2147483647 seconds
-- **Works with:** [Command channel size needed for raid loot priority](Settings-Characters#command-channel-size-needed-for-raid-loot-priority-raidlootrightsccsize)
+- **Works with:** [Command channel size needed for raid loot priority](Settings-Characters.md#command-channel-size-needed-for-raid-loot-priority-raidlootrightsccsize)
 
 ### Command channel size needed for raid loot priority (RaidLootRightsCCSize)
 
@@ -684,7 +684,7 @@ Minimum size of Command Channel for apply raid loot privilege
 
 - **Default:** `45`
 - **Allowed:** 0 – 2147483647
-- **Works with:** [Raid loot priority time for command channels](Settings-Characters#raid-loot-priority-time-for-command-channels-raidlootrightsinterval) — A command channel this big gets raid loot priority for the time set there.
+- **Works with:** [Raid loot priority time for command channels](Settings-Characters.md#raid-loot-priority-time-for-command-channels-raidlootrightsinterval) — A command channel this big gets raid loot priority for the time set there.
 
 ### Always auto-pick these items (AutoLootItemIds)
 
@@ -694,7 +694,7 @@ Comma-separated item IDs. 0 = none.
 
 - **Default:** `0`
 - **Allowed:** numbers separated by commas, e.g. `57,4037`
-- **Works with:** [Pick up monster drops automatically](Settings-Characters#pick-up-monster-drops-automatically-autoloot) — Items listed here are always picked up automatically, even when auto loot is off.
+- **Works with:** [Pick up monster drops automatically](Settings-Characters.md#pick-up-monster-drops-automatically-autoloot) — Items listed here are always picked up automatically, even when auto loot is off.
 
 ## Parties
 
@@ -724,10 +724,10 @@ PARTY XP DISTRIBUTION With "auto method" member is cut from Exp/SP distribution 
 
 - **Default:** `LEVEL`
 - **Allowed:** one of `highfive`, `auto`, `level`, `percentage`, `none`
-- **Controls:** [Sharing rule "percentage": cutoff](Settings-Characters#sharing-rule-percentage-cutoff-partyxpcutoffpercent) — it only works while this is `percentage`
-- **Controls:** [Sharing rule "level": level gap cutoff](Settings-Characters#sharing-rule-level-level-gap-cutoff-partyxpcutofflevel) — it only works while this is `level`
-- **Controls:** [Sharing rule "highfive": level gap ranges](Settings-Characters#sharing-rule-highfive-level-gap-ranges-partyxpcutoffgaps) — it only works while this is `highfive`
-- **Controls:** [Sharing rule "highfive": XP percent per range](Settings-Characters#sharing-rule-highfive-xp-percent-per-range-partyxpcutoffgappercent) — it only works while this is `highfive`
+- **Controls:** [Sharing rule "percentage": cutoff](Settings-Characters.md#sharing-rule-percentage-cutoff-partyxpcutoffpercent) — it only works while this is `percentage`
+- **Controls:** [Sharing rule "level": level gap cutoff](Settings-Characters.md#sharing-rule-level-level-gap-cutoff-partyxpcutofflevel) — it only works while this is `level`
+- **Controls:** [Sharing rule "highfive": level gap ranges](Settings-Characters.md#sharing-rule-highfive-level-gap-ranges-partyxpcutoffgaps) — it only works while this is `highfive`
+- **Controls:** [Sharing rule "highfive": XP percent per range](Settings-Characters.md#sharing-rule-highfive-xp-percent-per-range-partyxpcutoffgappercent) — it only works while this is `highfive`
 
 ### Sharing rule "percentage": cutoff (PartyXpCutoffPercent)
 
@@ -737,7 +737,7 @@ This option takes effect when "percentage" method is chosen. Don't use high valu
 
 - **Default:** `3.0`
 - **Allowed:** 0 – 100 %
-- **Needs:** [Party experience sharing rule](Settings-Characters#party-experience-sharing-rule-partyxpcutoffmethod) to be `percentage` — Only used when the sharing rule is "percentage".
+- **Needs:** [Party experience sharing rule](Settings-Characters.md#party-experience-sharing-rule-partyxpcutoffmethod) to be `percentage` — Only used when the sharing rule is "percentage".
 
 ### Sharing rule "level": level gap cutoff (PartyXpCutoffLevel)
 
@@ -747,7 +747,7 @@ This option takes effect when "level" method is chosen. Don't use low values for
 
 - **Default:** `20`
 - **Allowed:** 0 – 2147483647 levels
-- **Needs:** [Party experience sharing rule](Settings-Characters#party-experience-sharing-rule-partyxpcutoffmethod) to be `level` — Only used when the sharing rule is "level".
+- **Needs:** [Party experience sharing rule](Settings-Characters.md#party-experience-sharing-rule-partyxpcutoffmethod) to be `level` — Only used when the sharing rule is "level".
 
 ### Sharing rule "highfive": level gap ranges (PartyXpCutoffGaps)
 
@@ -757,7 +757,7 @@ This option takes effect when "highfive" method is chosen. Each pair of numbers 
 
 - **Default:** `0,9;10,14;15,99`
 - **Allowed:** `from,to` level ranges separated by semicolons, e.g. `0,9;10,14`
-- **Needs:** [Party experience sharing rule](Settings-Characters#party-experience-sharing-rule-partyxpcutoffmethod) to be `highfive` — Only used when the sharing rule is "highfive".
+- **Needs:** [Party experience sharing rule](Settings-Characters.md#party-experience-sharing-rule-partyxpcutoffmethod) to be `highfive` — Only used when the sharing rule is "highfive".
 
 ### Sharing rule "highfive": XP percent per range (PartyXpCutoffGapPercent)
 
@@ -767,7 +767,7 @@ This option takes effect when "highfive" method is chosen. Each number represent
 
 - **Default:** `100;30;0`
 - **Allowed:** numbers separated by semicolons, e.g. `100;30;0`
-- **Needs:** [Party experience sharing rule](Settings-Characters#party-experience-sharing-rule-partyxpcutoffmethod) to be `highfive` — Only used when the sharing rule is "highfive".
+- **Needs:** [Party experience sharing rule](Settings-Characters.md#party-experience-sharing-rule-partyxpcutoffmethod) to be `highfive` — Only used when the sharing rule is "highfive".
 
 ## Travel & teleports
 
@@ -815,7 +815,7 @@ This will allow a random offset from the base teleport location coordinates base
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Controls:** [Teleport scatter distance](Settings-Characters#teleport-scatter-distance-maxoffsetonteleport) — it only works while this is On
+- **Controls:** [Teleport scatter distance](Settings-Characters.md#teleport-scatter-distance-maxoffsetonteleport) — it only works while this is On
 
 ### Teleport scatter distance (MaxOffsetOnTeleport)
 
@@ -825,7 +825,7 @@ Maximum offset for base teleport location when OffsetOnTeleportEnabled is enable
 
 - **Default:** `50`
 - **Allowed:** 0 – 2147483647
-- **Needs:** [Scatter teleport arrival points slightly](Settings-Characters#scatter-teleport-arrival-points-slightly-offsetonteleportenabled) to be On — Teleport scatter is off.
+- **Needs:** [Scatter teleport arrival points slightly](Settings-Characters.md#scatter-teleport-arrival-points-slightly-offsetonteleportenabled) to be On — Teleport scatter is off.
 
 ### Allow teleporting into a siege (TeleportWhileSiegeInProgress)
 
@@ -844,8 +844,8 @@ Enable teleporting while siege in progress.
 
 - **Default:** `40`
 - **Allowed:** 0 – 2147483647
-- **Works with:** [Gatekeeper teleport price](Settings-Characters#gatekeeper-teleport-price-rateteleportfee) — Above this level, teleports cost the gatekeeper price times the teleport price rate.
-- **Works with:** [Gatekeeper teleport price](Settings-Characters#gatekeeper-teleport-price-rateteleportfee)
+- **Works with:** [Gatekeeper teleport price](Settings-Characters.md#gatekeeper-teleport-price-rateteleportfee) — Above this level, teleports cost the gatekeeper price times the teleport price rate.
+- **Works with:** [Gatekeeper teleport price](Settings-Characters.md#gatekeeper-teleport-price-rateteleportfee)
 
 ### Gatekeeper teleport price (RateTeleportFee)
 
@@ -855,8 +855,8 @@ Scales the adena price of normal town gatekeeper teleports. 1 = retail prices, 0
 
 - **Default:** `1`
 - **Allowed:** 0.01 – 100 times
-- **Works with:** [Teleports are free up to level](Settings-Characters#teleports-are-free-up-to-level-maxfreeteleportlevel) — Characters at or below the free teleport level pay nothing, whatever the teleport price is.
-- **Works with:** [Teleports are free up to level](Settings-Characters#teleports-are-free-up-to-level-maxfreeteleportlevel)
+- **Works with:** [Teleports are free up to level](Settings-Characters.md#teleports-are-free-up-to-level-maxfreeteleportlevel) — Characters at or below the free teleport level pay nothing, whatever the teleport price is.
+- **Works with:** [Teleports are free up to level](Settings-Characters.md#teleports-are-free-up-to-level-maxfreeteleportlevel)
 
 ## Vitality system
 
@@ -868,17 +868,17 @@ Enables vitality system
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Recover vitality while offline](Settings-Characters#recover-vitality-while-offline-recovervitalityonreconnect) — it only works while this is On
-- **Controls:** [Vitality points for new characters](Settings-Characters#vitality-points-for-new-characters-startingvitalitypoints) — it only works while this is On
-- **Controls:** [Raid boss kills use vitality](Settings-Characters#raid-boss-kills-use-vitality-raidbossusevitality) — it only works while this is On
-- **Controls:** [Vitality level 1: XP multiplier](Settings-Rates-Rewards#vitality-level-1-xp-multiplier-ratevitalitylevel1) — it only works while this is On
-- **Controls:** [Vitality level 2: XP multiplier](Settings-Rates-Rewards#vitality-level-2-xp-multiplier-ratevitalitylevel2) — it only works while this is On
-- **Controls:** [Vitality level 3: XP multiplier](Settings-Rates-Rewards#vitality-level-3-xp-multiplier-ratevitalitylevel3) — it only works while this is On
-- **Controls:** [Vitality level 4: XP multiplier](Settings-Rates-Rewards#vitality-level-4-xp-multiplier-ratevitalitylevel4) — it only works while this is On
-- **Controls:** [Vitality gained](Settings-Rates-Rewards#vitality-gained-ratevitalitygain) — it only works while this is On
-- **Controls:** [Vitality used up per kill](Settings-Rates-Rewards#vitality-used-up-per-kill-ratevitalitylost) — it only works while this is On
-- **Controls:** [Vitality recovery speed in towns](Settings-Rates-Rewards#vitality-recovery-speed-in-towns-raterecoverypeacezone) — it only works while this is On
-- **Controls:** [Champion kills use vitality](Settings-Monsters-Bosses#champion-kills-use-vitality-championenablevitality) — it only works while this is On
+- **Controls:** [Recover vitality while offline](Settings-Characters.md#recover-vitality-while-offline-recovervitalityonreconnect) — it only works while this is On
+- **Controls:** [Vitality points for new characters](Settings-Characters.md#vitality-points-for-new-characters-startingvitalitypoints) — it only works while this is On
+- **Controls:** [Raid boss kills use vitality](Settings-Characters.md#raid-boss-kills-use-vitality-raidbossusevitality) — it only works while this is On
+- **Controls:** [Vitality level 1: XP multiplier](Settings-Rates-Rewards.md#vitality-level-1-xp-multiplier-ratevitalitylevel1) — it only works while this is On
+- **Controls:** [Vitality level 2: XP multiplier](Settings-Rates-Rewards.md#vitality-level-2-xp-multiplier-ratevitalitylevel2) — it only works while this is On
+- **Controls:** [Vitality level 3: XP multiplier](Settings-Rates-Rewards.md#vitality-level-3-xp-multiplier-ratevitalitylevel3) — it only works while this is On
+- **Controls:** [Vitality level 4: XP multiplier](Settings-Rates-Rewards.md#vitality-level-4-xp-multiplier-ratevitalitylevel4) — it only works while this is On
+- **Controls:** [Vitality gained](Settings-Rates-Rewards.md#vitality-gained-ratevitalitygain) — it only works while this is On
+- **Controls:** [Vitality used up per kill](Settings-Rates-Rewards.md#vitality-used-up-per-kill-ratevitalitylost) — it only works while this is On
+- **Controls:** [Vitality recovery speed in towns](Settings-Rates-Rewards.md#vitality-recovery-speed-in-towns-raterecoverypeacezone) — it only works while this is On
+- **Controls:** [Champion kills use vitality](Settings-Monsters-Bosses.md#champion-kills-use-vitality-championenablevitality) — it only works while this is On
 
 ### Recover vitality while offline (RecoverVitalityOnReconnect)
 
@@ -888,8 +888,8 @@ Do you want players to recover their vitality when they reconnect? This is calcu
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Needs:** [Enable the vitality system](Settings-Characters#enable-the-vitality-system-enablevitality) to be On — The vitality system is off.
-- **Controls:** [Vitality recovery speed while offline](Settings-Rates-Rewards#vitality-recovery-speed-while-offline-raterecoveryonreconnect) — it only works while this is On
+- **Needs:** [Enable the vitality system](Settings-Characters.md#enable-the-vitality-system-enablevitality) to be On — The vitality system is off.
+- **Controls:** [Vitality recovery speed while offline](Settings-Rates-Rewards.md#vitality-recovery-speed-while-offline-raterecoveryonreconnect) — it only works while this is On
 
 ### Vitality points for new characters (StartingVitalityPoints)
 
@@ -899,7 +899,7 @@ Option to set a lower vitality at character creation. Vitality needs to be enabl
 
 - **Default:** `20000`
 - **Allowed:** 0 – 2147483647
-- **Needs:** [Enable the vitality system](Settings-Characters#enable-the-vitality-system-enablevitality) to be On — The vitality system is off.
+- **Needs:** [Enable the vitality system](Settings-Characters.md#enable-the-vitality-system-enablevitality) to be On — The vitality system is off.
 
 ### Raid boss kills use vitality (RaidbossUseVitality)
 
@@ -909,7 +909,7 @@ Calculate vitality bonus for raidboss kills.
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Needs:** [Enable the vitality system](Settings-Characters#enable-the-vitality-system-enablevitality) to be On — The vitality system is off.
+- **Needs:** [Enable the vitality system](Settings-Characters.md#enable-the-vitality-system-enablevitality) to be On — The vitality system is off.
 
 ## Pets & summons
 
@@ -1048,8 +1048,8 @@ This option is to enable or disable the use of in game petitions. The MaxPetitio
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Controls:** [Petitions per player](Settings-Characters#petitions-per-player-maxpetitionsperplayer) — it only works while this is On
-- **Controls:** [Petitions waiting in total](Settings-Characters#petitions-waiting-in-total-maxpetitionspending) — it only works while this is On
+- **Controls:** [Petitions per player](Settings-Characters.md#petitions-per-player-maxpetitionsperplayer) — it only works while this is On
+- **Controls:** [Petitions waiting in total](Settings-Characters.md#petitions-waiting-in-total-maxpetitionspending) — it only works while this is On
 
 ### Petitions per player (MaxPetitionsPerPlayer)
 
@@ -1057,8 +1057,8 @@ This option is to enable or disable the use of in game petitions. The MaxPetitio
 
 - **Default:** `5`
 - **Allowed:** 0 – 2147483647
-- **Needs:** [Allow petitions to GMs](Settings-Characters#allow-petitions-to-gms-petitioningallowed) to be On — Petitions are turned off.
-- **Works with:** [Petitions waiting in total](Settings-Characters#petitions-waiting-in-total-maxpetitionspending)
+- **Needs:** [Allow petitions to GMs](Settings-Characters.md#allow-petitions-to-gms-petitioningallowed) to be On — Petitions are turned off.
+- **Works with:** [Petitions waiting in total](Settings-Characters.md#petitions-waiting-in-total-maxpetitionspending)
 
 ### Petitions waiting in total (MaxPetitionsPending)
 
@@ -1066,8 +1066,8 @@ This option is to enable or disable the use of in game petitions. The MaxPetitio
 
 - **Default:** `25`
 - **Allowed:** 0 – 2147483647
-- **Needs:** [Allow petitions to GMs](Settings-Characters#allow-petitions-to-gms-petitioningallowed) to be On — Petitions are turned off.
-- **Works with:** [Petitions per player](Settings-Characters#petitions-per-player-maxpetitionsperplayer) — The total waiting must be higher than the number one player may send.
+- **Needs:** [Allow petitions to GMs](Settings-Characters.md#allow-petitions-to-gms-petitioningallowed) to be On — Petitions are turned off.
+- **Works with:** [Petitions per player](Settings-Characters.md#petitions-per-player-maxpetitionsperplayer) — The total waiting must be higher than the number one player may send.
 
 ### Recommend the same player more than once a day (AltRecommend)
 

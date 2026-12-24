@@ -67,7 +67,11 @@ public static class ShopInstaller
 	}
 
 	/// <summary>Writes the shop. Anything it replaces goes into the backup first.</summary>
-	public static void Install(string serverRoot, ShopDefinition shop, BackupSession backup)
+	/// <param name="overrides">
+	/// The launcher's datapack overrides folder. A launcher update copies files we added there and lays them over every
+	/// later world version, so a file we delete has to be deleted there too.
+	/// </param>
+	public static void Install(string serverRoot, ShopDefinition shop, BackupSession backup, string? overrides = null)
 	{
 		var data = DataFolder(serverRoot);
 		var wanted = ShopFiles.Build(shop);
@@ -77,7 +81,7 @@ public static class ShopInstaller
 		// wanted goes first.
 		foreach (var stale in Ours(data, shop).Where(path => !keep.Contains(path)))
 		{
-			Delete(data, stale, backup);
+			Delete(data, stale, backup, overrides);
 		}
 
 		foreach (var file in wanted)
@@ -92,18 +96,21 @@ public static class ShopInstaller
 				backup.PreserveFile(path, "shop", file.RelativePath);
 			}
 			Directory.CreateDirectory(Path.GetDirectoryName(path)!);
-			File.WriteAllText(path, file.Content);
+			// Temp file and move: a file in a downloaded pack may be a hard link into the launcher's store.
+			var temp = path + ".l2config.tmp";
+			File.WriteAllText(temp, file.Content);
+			File.Move(temp, path, overwrite: true);
 		}
 		backup.NoteChange($"GM shop in {shop.Towns.Count()} town(s)", null, shop.Enabled ? "on" : "written but switched off");
 	}
 
 	/// <summary>Takes the shop out again: our files are backed up, then deleted, and our own folders tidied away.</summary>
-	public static void Remove(string serverRoot, ShopDefinition shop, BackupSession backup)
+	public static void Remove(string serverRoot, ShopDefinition shop, BackupSession backup, string? overrides = null)
 	{
 		var data = DataFolder(serverRoot);
 		foreach (var path in Ours(data, shop))
 		{
-			Delete(data, path, backup);
+			Delete(data, path, backup, overrides);
 		}
 		foreach (var folder in new[] { $"stats/npcs/custom/{ShopFiles.Folder}", $"spawns/{ShopFiles.Folder}" })
 		{
@@ -157,8 +164,12 @@ public static class ShopInstaller
 		}
 	}
 
-	private static void Delete(string data, string relative, BackupSession backup)
+	private static void Delete(string data, string relative, BackupSession backup, string? overrides)
 	{
+		if (overrides is not null)
+		{
+			Delete(overrides, relative, backup, null);
+		}
 		var path = Path.Combine(data, relative.Replace('/', Path.DirectorySeparatorChar));
 		if (!File.Exists(path))
 		{

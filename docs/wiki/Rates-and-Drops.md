@@ -8,7 +8,7 @@ Two tabs work as a pair:
 - **Rates** — pick the number and apply it. It writes the settings.
 - **Drops** — pick a monster and see what it really gives. It never writes anything.
 
-![The Rates tab](https://raw.githubusercontent.com/PlexXoniC/L2EverDream.com-Config-Editor/main/docs/images/rates.png)
+![The Rates tab](https://raw.githubusercontent.com/drizzlx/L2EverDream.com-Config-Editor/main/docs/images/rates.png)
 
 ## The short version
 
@@ -58,7 +58,7 @@ Every monster in your world, searchable by name or id. Pick one and you get:
   bosses) however high the rates go.
 - Drop groups holding the same item added into one row: a grand boss can have seven that all give adena.
 
-![The Drops tab](https://raw.githubusercontent.com/PlexXoniC/L2EverDream.com-Config-Editor/main/docs/images/drops.png)
+![The Drops tab](https://raw.githubusercontent.com/drizzlx/L2EverDream.com-Config-Editor/main/docs/images/drops.png)
 
 ### Which two sets of rates you are comparing
 
@@ -155,6 +155,6 @@ files, so that could follow.
 
 ## See also
 
-- [Server settings](Server-Settings) — finding, changing and saving any setting by hand
-- [Rates & Rewards reference](Settings-Rates-Rewards) — every rate setting, one by one
-- [Backups and restore](Backups-and-Restore) — putting the old rates back
+- [Server settings](Server-Settings.md) — finding, changing and saving any setting by hand
+- [Rates & Rewards reference](Settings-Rates-Rewards.md) — every rate setting, one by one
+- [Backups and restore](Backups-and-Restore.md) — putting the old rates back

@@ -367,6 +367,7 @@ public sealed class InventoryViewModel : ObservableObject
 		IsBusy = true;
 		try
 		{
+			_facts.Locations.EnsureCurrent();
 			var backup = new BackupSession(BackupSession.DefaultRoot, DateTime.Now, BackupKind.Characters, backupTitle);
 			var outcome = await action(backup);
 			MessageIsError = !outcome.Ok;

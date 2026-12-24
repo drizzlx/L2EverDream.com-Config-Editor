@@ -2,7 +2,7 @@
 
 Clans, alliances, castles, fortresses, clan halls and sieges.
 
-**223 settings** in the **Clans & Sieges** category of the Server tab. [All categories](Settings-Reference) · [How to read this page](Settings-Reference#how-to-read-these-pages)
+**223 settings** in the **Clans & Sieges** category of the Server tab. [All categories](Settings-Reference.md) · [How to read this page](Settings-Reference.md#how-to-read-these-pages)
 
 ## Clans & alliances
 

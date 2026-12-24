@@ -2,9 +2,9 @@
 
 How fast characters level and how much monsters and quests give.
 
-**50 settings** in the **Rates & Rewards** category of the Server tab. [All categories](Settings-Reference) · [How to read this page](Settings-Reference#how-to-read-these-pages)
+**50 settings** in the **Rates & Rewards** category of the Server tab. [All categories](Settings-Reference.md) · [How to read this page](Settings-Reference.md#how-to-read-these-pages)
 
-> **Setting these by hand is easy to get wrong.** The [Rates](Rates-and-Drops) tab turns one number into all of them and splits it between drop chance and drop amount so none of it is wasted, and the [Drops](Rates-and-Drops#the-drops-tab) tab shows what your world really gives, monster by monster.
+> **Setting these by hand is easy to get wrong.** The [Rates](Rates-and-Drops.md) tab turns one number into all of them and splits it between drop chance and drop amount so none of it is wasted, and the [Drops](Rates-and-Drops.md#the-drops-tab) tab shows what your world really gives, monster by monster.
 
 ## Experience & skill points
 
@@ -16,8 +16,8 @@ How fast characters gain experience from monsters. 1 = retail.
 
 - **Default:** `1`
 - **Allowed:** 0 or more times
-- **Works with:** [Extra experience for being in a party](Settings-Rates-Rewards#extra-experience-for-being-in-a-party-ratepartyxp)
-- **Works with:** [Karma lost per death or kill](Settings-PvP-Karma#karma-lost-per-death-or-kill-ratekarmalost)
+- **Works with:** [Extra experience for being in a party](Settings-Rates-Rewards.md#extra-experience-for-being-in-a-party-ratepartyxp)
+- **Works with:** [Karma lost per death or kill](Settings-PvP-Karma.md#karma-lost-per-death-or-kill-ratekarmalost)
 
 ### Skill point (SP) rate (RateSp)
 
@@ -27,7 +27,7 @@ How fast characters gain skill points from monsters. 1 = retail.
 
 - **Default:** `1`
 - **Allowed:** 0 or more times
-- **Works with:** [Extra skill points for being in a party](Settings-Rates-Rewards#extra-skill-points-for-being-in-a-party-ratepartysp)
+- **Works with:** [Extra skill points for being in a party](Settings-Rates-Rewards.md#extra-skill-points-for-being-in-a-party-ratepartysp)
 
 ### Extra experience for being in a party (RatePartyXp)
 
@@ -37,7 +37,7 @@ Multiplies only the size bonus a party gets, not the experience itself. The expe
 
 - **Default:** `1`
 - **Allowed:** 0 or more times
-- **Works with:** [Experience (XP) rate](Settings-Rates-Rewards#experience-xp-rate-ratexp) — The experience rate multiplies the experience itself; this one only multiplies the extra a party gets for its size.
+- **Works with:** [Experience (XP) rate](Settings-Rates-Rewards.md#experience-xp-rate-ratexp) — The experience rate multiplies the experience itself; this one only multiplies the extra a party gets for its size.
 
 ### Extra skill points for being in a party (RatePartySp)
 
@@ -47,7 +47,7 @@ Multiplies only the size bonus a party gets, not the skill points themselves. Th
 
 - **Default:** `1`
 - **Allowed:** 0 or more times
-- **Works with:** [Skill point (SP) rate](Settings-Rates-Rewards#skill-point-sp-rate-ratesp) — The skill point rate multiplies the skill points themselves; this one only multiplies the extra a party gets for its size.
+- **Works with:** [Skill point (SP) rate](Settings-Rates-Rewards.md#skill-point-sp-rate-ratesp) — The skill point rate multiplies the skill points themselves; this one only multiplies the extra a party gets for its size.
 
 ### No experience from monsters more than this many levels below you (MonsterExpMaxLevelDifference)
 
@@ -102,10 +102,10 @@ Use additional item multipliers?
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Quest reward potions](Settings-Rates-Rewards#quest-reward-potions-ratequestrewardpotion) — it only works while this is On
-- **Controls:** [Quest reward scrolls](Settings-Rates-Rewards#quest-reward-scrolls-ratequestrewardscroll) — it only works while this is On
-- **Controls:** [Quest reward recipes](Settings-Rates-Rewards#quest-reward-recipes-ratequestrewardrecipe) — it only works while this is On
-- **Controls:** [Quest reward materials](Settings-Rates-Rewards#quest-reward-materials-ratequestrewardmaterial) — it only works while this is On
+- **Controls:** [Quest reward potions](Settings-Rates-Rewards.md#quest-reward-potions-ratequestrewardpotion) — it only works while this is On
+- **Controls:** [Quest reward scrolls](Settings-Rates-Rewards.md#quest-reward-scrolls-ratequestrewardscroll) — it only works while this is On
+- **Controls:** [Quest reward recipes](Settings-Rates-Rewards.md#quest-reward-recipes-ratequestrewardrecipe) — it only works while this is On
+- **Controls:** [Quest reward materials](Settings-Rates-Rewards.md#quest-reward-materials-ratequestrewardmaterial) — it only works while this is On
 
 ### Quest reward items (general) (RateQuestReward)
 
@@ -124,7 +124,7 @@ Additional quest-reward multipliers based on item type
 
 - **Default:** `1`
 - **Allowed:** 0 or more times
-- **Needs:** [Use separate quest reward multipliers per item type](Settings-Rates-Rewards#use-separate-quest-reward-multipliers-per-item-type-usequestrewardmultipliers) to be On — Per-type quest multipliers are only used when they are switched on; otherwise the general quest reward rate applies.
+- **Needs:** [Use separate quest reward multipliers per item type](Settings-Rates-Rewards.md#use-separate-quest-reward-multipliers-per-item-type-usequestrewardmultipliers) to be On — Per-type quest multipliers are only used when they are switched on; otherwise the general quest reward rate applies.
 
 ### Quest reward scrolls (RateQuestRewardScroll)
 
@@ -132,7 +132,7 @@ Additional quest-reward multipliers based on item type
 
 - **Default:** `1`
 - **Allowed:** 0 or more times
-- **Needs:** [Use separate quest reward multipliers per item type](Settings-Rates-Rewards#use-separate-quest-reward-multipliers-per-item-type-usequestrewardmultipliers) to be On — Per-type quest multipliers are only used when they are switched on; otherwise the general quest reward rate applies.
+- **Needs:** [Use separate quest reward multipliers per item type](Settings-Rates-Rewards.md#use-separate-quest-reward-multipliers-per-item-type-usequestrewardmultipliers) to be On — Per-type quest multipliers are only used when they are switched on; otherwise the general quest reward rate applies.
 
 ### Quest reward recipes (RateQuestRewardRecipe)
 
@@ -140,7 +140,7 @@ Additional quest-reward multipliers based on item type
 
 - **Default:** `1`
 - **Allowed:** 0 or more times
-- **Needs:** [Use separate quest reward multipliers per item type](Settings-Rates-Rewards#use-separate-quest-reward-multipliers-per-item-type-usequestrewardmultipliers) to be On — Per-type quest multipliers are only used when they are switched on; otherwise the general quest reward rate applies.
+- **Needs:** [Use separate quest reward multipliers per item type](Settings-Rates-Rewards.md#use-separate-quest-reward-multipliers-per-item-type-usequestrewardmultipliers) to be On — Per-type quest multipliers are only used when they are switched on; otherwise the general quest reward rate applies.
 
 ### Quest reward materials (RateQuestRewardMaterial)
 
@@ -148,7 +148,7 @@ Additional quest-reward multipliers based on item type
 
 - **Default:** `1`
 - **Allowed:** 0 or more times
-- **Needs:** [Use separate quest reward multipliers per item type](Settings-Rates-Rewards#use-separate-quest-reward-multipliers-per-item-type-usequestrewardmultipliers) to be On — Per-type quest multipliers are only used when they are switched on; otherwise the general quest reward rate applies.
+- **Needs:** [Use separate quest reward multipliers per item type](Settings-Rates-Rewards.md#use-separate-quest-reward-multipliers-per-item-type-usequestrewardmultipliers) to be On — Per-type quest multipliers are only used when they are switched on; otherwise the general quest reward rate applies.
 
 ## Monster drops
 
@@ -169,9 +169,9 @@ Multiplies the size of each drop. This keeps working however high you set it, so
 
 - **Default:** `1`
 - **Allowed:** 0 or more times
-- **Works with:** [Most different items a normal monster can drop at once](Settings-Rates-Rewards#most-different-items-a-normal-monster-can-drop-at-once-dropmaxoccurrencesnormal) — Past the limit on different items, bigger amounts are what raised rates still give you.
-- **Works with:** [Drop chance (how often something drops)](Settings-Rates-Rewards#drop-chance-how-often-something-drops-deathdropchancemultiplier)
-- **Works with:** [Drop amount for specific items (adena is item 57)](Settings-Rates-Rewards#drop-amount-for-specific-items-adena-is-item-57-dropamountmultiplierbyitemid)
+- **Works with:** [Most different items a normal monster can drop at once](Settings-Rates-Rewards.md#most-different-items-a-normal-monster-can-drop-at-once-dropmaxoccurrencesnormal) — Past the limit on different items, bigger amounts are what raised rates still give you.
+- **Works with:** [Drop chance (how often something drops)](Settings-Rates-Rewards.md#drop-chance-how-often-something-drops-deathdropchancemultiplier)
+- **Works with:** [Drop amount for specific items (adena is item 57)](Settings-Rates-Rewards.md#drop-amount-for-specific-items-adena-is-item-57-dropamountmultiplierbyitemid)
 
 ### Spoil amount (SpoilDropAmountMultiplier)
 
@@ -181,7 +181,7 @@ Multiplies the amount of items rewarded from monsters when a Spoil skill is used
 
 - **Default:** `1`
 - **Allowed:** 0 or more times
-- **Works with:** [Spoil chance](Settings-Rates-Rewards#spoil-chance-spoildropchancemultiplier)
+- **Works with:** [Spoil chance](Settings-Rates-Rewards.md#spoil-chance-spoildropchancemultiplier)
 
 ### Herb drop amount (HerbDropAmountMultiplier)
 
@@ -207,9 +207,9 @@ Multiplies how often a drop happens. Each drop is rolled once, so anything above
 
 - **Default:** `1`
 - **Allowed:** 0 or more times
-- **Works with:** [Drop amount (how much per drop)](Settings-Rates-Rewards#drop-amount-how-much-per-drop-deathdropamountmultiplier) — Chance and amount multiply together, so 5 and 5 is 25 times the drops — but chance stops helping once a drop is certain, while amount never does.
-- **Works with:** [Most different items a normal monster can drop at once](Settings-Rates-Rewards#most-different-items-a-normal-monster-can-drop-at-once-dropmaxoccurrencesnormal) — However often drops happen, one kill still gives at most this many different items.
-- **Works with:** [Drop chance for specific items (adena is item 57)](Settings-Rates-Rewards#drop-chance-for-specific-items-adena-is-item-57-dropchancemultiplierbyitemid)
+- **Works with:** [Drop amount (how much per drop)](Settings-Rates-Rewards.md#drop-amount-how-much-per-drop-deathdropamountmultiplier) — Chance and amount multiply together, so 5 and 5 is 25 times the drops — but chance stops helping once a drop is certain, while amount never does.
+- **Works with:** [Most different items a normal monster can drop at once](Settings-Rates-Rewards.md#most-different-items-a-normal-monster-can-drop-at-once-dropmaxoccurrencesnormal) — However often drops happen, one kill still gives at most this many different items.
+- **Works with:** [Drop chance for specific items (adena is item 57)](Settings-Rates-Rewards.md#drop-chance-for-specific-items-adena-is-item-57-dropchancemultiplierbyitemid)
 
 ### Spoil chance (SpoilDropChanceMultiplier)
 
@@ -219,7 +219,7 @@ Multiplies the chance of items that can be rewarded from monsters when a Spoil s
 
 - **Default:** `1`
 - **Allowed:** 0 or more times
-- **Works with:** [Spoil amount](Settings-Rates-Rewards#spoil-amount-spoildropamountmultiplier) — Chance and amount multiply: 5 × 5 means about 25 times the spoils.
+- **Works with:** [Spoil amount](Settings-Rates-Rewards.md#spoil-amount-spoildropamountmultiplier) — Chance and amount multiply: 5 × 5 means about 25 times the spoils.
 
 ### Herb drop chance (HerbDropChanceMultiplier)
 
@@ -245,7 +245,7 @@ Format: itemId,multiplier;itemId,multiplier. Items listed here use this instead 
 
 - **Default:** `57,1`
 - **Allowed:** `id,value` pairs separated by semicolons, e.g. `57,2;4037,1.5`
-- **Works with:** [Drop amount (how much per drop)](Settings-Rates-Rewards#drop-amount-how-much-per-drop-deathdropamountmultiplier) — Items listed here (adena is 57) use their own amount instead of the general drop amount, so adena needs raising here too.
+- **Works with:** [Drop amount (how much per drop)](Settings-Rates-Rewards.md#drop-amount-how-much-per-drop-deathdropamountmultiplier) — Items listed here (adena is 57) use their own amount instead of the general drop amount, so adena needs raising here too.
 
 ### Drop chance for specific items (adena is item 57) (DropChanceMultiplierByItemId)
 
@@ -254,7 +254,7 @@ Format: itemId,multiplier;itemId,multiplier. Items listed here use this instead 
 Format: itemId,multiplier;itemId,multiplier. Items listed here use this instead of the general drop chance, not as well as it.
 
 - **Allowed:** `id,value` pairs separated by semicolons, e.g. `57,2;4037,1.5`
-- **Works with:** [Drop chance (how often something drops)](Settings-Rates-Rewards#drop-chance-how-often-something-drops-deathdropchancemultiplier) — Items listed here use their own chance instead of the general drop chance.
+- **Works with:** [Drop chance (how often something drops)](Settings-Rates-Rewards.md#drop-chance-how-often-something-drops-deathdropchancemultiplier) — Items listed here use their own chance instead of the general drop chance.
 
 ### Most different items a normal monster can drop at once (DropMaxOccurrencesNormal)
 
@@ -264,8 +264,8 @@ A kill stops here however high the rates go, so raising the drop amount gives bi
 
 - **Default:** `2`
 - **Allowed:** 0 – 100 %
-- **Works with:** [Drop amount (how much per drop)](Settings-Rates-Rewards#drop-amount-how-much-per-drop-deathdropamountmultiplier)
-- **Works with:** [Drop chance (how often something drops)](Settings-Rates-Rewards#drop-chance-how-often-something-drops-deathdropchancemultiplier)
+- **Works with:** [Drop amount (how much per drop)](Settings-Rates-Rewards.md#drop-amount-how-much-per-drop-deathdropamountmultiplier)
+- **Works with:** [Drop chance (how often something drops)](Settings-Rates-Rewards.md#drop-chance-how-often-something-drops-deathdropchancemultiplier)
 
 ### Most different items a raid boss can drop at once (DropMaxOccurrencesRaidboss)
 
@@ -345,7 +345,7 @@ The following configures the XP multiplier of each vitality level. Basically, yo
 
 - **Default:** `1.5`
 - **Allowed:** 0 or more times
-- **Needs:** [Enable the vitality system](Settings-Characters#enable-the-vitality-system-enablevitality) to be On — Vitality rates do nothing while the vitality system is off.
+- **Needs:** [Enable the vitality system](Settings-Characters.md#enable-the-vitality-system-enablevitality) to be On — Vitality rates do nothing while the vitality system is off.
 
 ### Vitality level 2: XP multiplier (RateVitalityLevel2)
 
@@ -353,7 +353,7 @@ The following configures the XP multiplier of each vitality level. Basically, yo
 
 - **Default:** `2`
 - **Allowed:** 0 or more times
-- **Needs:** [Enable the vitality system](Settings-Characters#enable-the-vitality-system-enablevitality) to be On — Vitality rates do nothing while the vitality system is off.
+- **Needs:** [Enable the vitality system](Settings-Characters.md#enable-the-vitality-system-enablevitality) to be On — Vitality rates do nothing while the vitality system is off.
 
 ### Vitality level 3: XP multiplier (RateVitalityLevel3)
 
@@ -361,7 +361,7 @@ The following configures the XP multiplier of each vitality level. Basically, yo
 
 - **Default:** `2.5`
 - **Allowed:** 0 or more times
-- **Needs:** [Enable the vitality system](Settings-Characters#enable-the-vitality-system-enablevitality) to be On — Vitality rates do nothing while the vitality system is off.
+- **Needs:** [Enable the vitality system](Settings-Characters.md#enable-the-vitality-system-enablevitality) to be On — Vitality rates do nothing while the vitality system is off.
 
 ### Vitality level 4: XP multiplier (RateVitalityLevel4)
 
@@ -369,7 +369,7 @@ The following configures the XP multiplier of each vitality level. Basically, yo
 
 - **Default:** `3.0`
 - **Allowed:** 0 or more times
-- **Needs:** [Enable the vitality system](Settings-Characters#enable-the-vitality-system-enablevitality) to be On — Vitality rates do nothing while the vitality system is off.
+- **Needs:** [Enable the vitality system](Settings-Characters.md#enable-the-vitality-system-enablevitality) to be On — Vitality rates do nothing while the vitality system is off.
 
 ### Vitality gained (RateVitalityGain)
 
@@ -379,7 +379,7 @@ These options are to be used if you want to increase the vitality gain/lost for 
 
 - **Default:** `1`
 - **Allowed:** 0 or more times
-- **Needs:** [Enable the vitality system](Settings-Characters#enable-the-vitality-system-enablevitality) to be On — Vitality rates do nothing while the vitality system is off.
+- **Needs:** [Enable the vitality system](Settings-Characters.md#enable-the-vitality-system-enablevitality) to be On — Vitality rates do nothing while the vitality system is off.
 
 ### Vitality used up per kill (RateVitalityLost)
 
@@ -387,7 +387,7 @@ These options are to be used if you want to increase the vitality gain/lost for 
 
 - **Default:** `1`
 - **Allowed:** 0 or more times
-- **Needs:** [Enable the vitality system](Settings-Characters#enable-the-vitality-system-enablevitality) to be On — Vitality rates do nothing while the vitality system is off.
+- **Needs:** [Enable the vitality system](Settings-Characters.md#enable-the-vitality-system-enablevitality) to be On — Vitality rates do nothing while the vitality system is off.
 
 ### Vitality recovery speed in towns (RateRecoveryPeaceZone)
 
@@ -397,7 +397,7 @@ This defines how many times faster do the players regain their vitality when in 
 
 - **Default:** `1`
 - **Allowed:** 0 or more times
-- **Needs:** [Enable the vitality system](Settings-Characters#enable-the-vitality-system-enablevitality) to be On — Vitality rates do nothing while the vitality system is off.
+- **Needs:** [Enable the vitality system](Settings-Characters.md#enable-the-vitality-system-enablevitality) to be On — Vitality rates do nothing while the vitality system is off.
 
 ### Vitality recovery speed while offline (RateRecoveryOnReconnect)
 
@@ -407,7 +407,7 @@ This defines how many times faster do the players regain their vitality when off
 
 - **Default:** `4.0`
 - **Allowed:** 0 or more times
-- **Needs:** [Recover vitality while offline](Settings-Characters#recover-vitality-while-offline-recovervitalityonreconnect) to be On — Offline recovery speed only matters while offline recovery is on.
+- **Needs:** [Recover vitality while offline](Settings-Characters.md#recover-vitality-while-offline-recovervitalityonreconnect) to be On — Offline recovery speed only matters while offline recovery is on.
 
 ## Pets
 
@@ -440,9 +440,9 @@ This defines how many times faster do the players regain their vitality when off
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Extra drops: lowest raid boss level](Settings-Rates-Rewards#extra-drops-lowest-raid-boss-level-bossdropminlevel) — it only works while this is On
-- **Controls:** [Extra drops: highest raid boss level](Settings-Rates-Rewards#extra-drops-highest-raid-boss-level-bossdropmaxlevel) — it only works while this is On
-- **Controls:** [Extra drops: item list](Settings-Rates-Rewards#extra-drops-item-list-bossdroplist) — it only works while this is On
+- **Controls:** [Extra drops: lowest raid boss level](Settings-Rates-Rewards.md#extra-drops-lowest-raid-boss-level-bossdropminlevel) — it only works while this is On
+- **Controls:** [Extra drops: highest raid boss level](Settings-Rates-Rewards.md#extra-drops-highest-raid-boss-level-bossdropmaxlevel) — it only works while this is On
+- **Controls:** [Extra drops: item list](Settings-Rates-Rewards.md#extra-drops-item-list-bossdroplist) — it only works while this is On
 
 ### Extra drops: lowest raid boss level (BossDropMinLevel)
 
@@ -450,7 +450,7 @@ This defines how many times faster do the players regain their vitality when off
 
 - **Default:** `40`
 - **Allowed:** 0 – 2147483647
-- **Needs:** [Give extra drops from raid bosses](Settings-Rates-Rewards#give-extra-drops-from-raid-bosses-bossdropenable) to be On — Extra raid boss drops are off.
+- **Needs:** [Give extra drops from raid bosses](Settings-Rates-Rewards.md#give-extra-drops-from-raid-bosses-bossdropenable) to be On — Extra raid boss drops are off.
 
 ### Extra drops: highest raid boss level (BossDropMaxLevel)
 
@@ -458,7 +458,7 @@ This defines how many times faster do the players regain their vitality when off
 
 - **Default:** `999`
 - **Allowed:** 0 – 2147483647
-- **Needs:** [Give extra drops from raid bosses](Settings-Rates-Rewards#give-extra-drops-from-raid-bosses-bossdropenable) to be On — Extra raid boss drops are off.
+- **Needs:** [Give extra drops from raid bosses](Settings-Rates-Rewards.md#give-extra-drops-from-raid-bosses-bossdropenable) to be On — Extra raid boss drops are off.
 
 ### Extra drops: item list (BossDropList)
 
@@ -468,4 +468,4 @@ Format: itemId,minAmount,maxAmount,chance;itemId,...
 
 - **Default:** `Gold Einhasad, min: 1x, max: 2x, 100% chance of drop`
 - **Allowed:** `itemId,min,max,chance` groups separated by semicolons
-- **Needs:** [Give extra drops from raid bosses](Settings-Rates-Rewards#give-extra-drops-from-raid-bosses-bossdropenable) to be On — Extra raid boss drops are off.
+- **Needs:** [Give extra drops from raid bosses](Settings-Rates-Rewards.md#give-extra-drops-from-raid-bosses-bossdropenable) to be On — Extra raid boss drops are off.

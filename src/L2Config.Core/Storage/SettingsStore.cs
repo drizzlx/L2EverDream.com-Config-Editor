@@ -46,6 +46,8 @@ public sealed class SettingsStore
 	/// <summary>Writes the changed values. Files are backed up before their first write.</summary>
 	public SaveResult Save(IReadOnlyCollection<(SettingDefinition Setting, string Value)> changes, string backupsRoot)
 	{
+		Locations.EnsureCurrent();
+
 		// Check everything before touching anything, so a bad value never leaves half a save behind.
 		foreach (var (setting, value) in changes)
 		{

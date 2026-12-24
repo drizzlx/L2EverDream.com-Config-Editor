@@ -2,7 +2,7 @@
 
 Names above heads, chat, camera and interface options.
 
-**31 settings** in the **Gameplay & Interface** category of the Client tab. [All categories](Settings-Reference) · [How to read this page](Settings-Reference#how-to-read-these-pages)
+**31 settings** in the **Gameplay & Interface** category of the Client tab. [All categories](Settings-Reference.md) · [How to read this page](Settings-Reference.md#how-to-read-these-pages)
 
 ## Names shown
 
@@ -26,7 +26,7 @@ Names above heads, chat, camera and interface options.
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Works with:** [Name display distance](Settings-Gameplay-Interface#name-display-distance-dist) — Names only show within the name display distance.
+- **Works with:** [Name display distance](Settings-Gameplay-Interface.md#name-display-distance-dist) — Names only show within the name display distance.
 
 ### Show party members' names (PartyMemberName)
 
@@ -55,7 +55,7 @@ Names above heads, chat, camera and interface options.
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Controls:** [Name display distance](Settings-Gameplay-Interface#name-display-distance-dist) — it only works while this is On
+- **Controls:** [Name display distance](Settings-Gameplay-Interface.md#name-display-distance-dist) — it only works while this is On
 
 ### Name display distance (Dist)
 
@@ -63,8 +63,8 @@ Names above heads, chat, camera and interface options.
 
 - **Default:** `1000`
 - **Allowed:** 0 – 10000
-- **Needs:** [Show names above characters (engine)](Settings-Gameplay-Interface#show-names-above-characters-engine-name) to be On — Names above characters are hidden.
-- **Works with:** [Show other players' names](Settings-Gameplay-Interface#show-other-players-names-otherpcname)
+- **Needs:** [Show names above characters (engine)](Settings-Gameplay-Interface.md#show-names-above-characters-engine-name) to be On — Names above characters are hidden.
+- **Works with:** [Show other players' names](Settings-Gameplay-Interface.md#show-other-players-names-otherpcname)
 
 ## Chat & messages
 
@@ -88,8 +88,8 @@ Names above heads, chat, camera and interface options.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** […show damage messages there](Settings-Gameplay-Interface#show-damage-messages-there-systemmsgwnddamage) — it only works while this is On
-- **Controls:** […show item use messages there](Settings-Gameplay-Interface#show-item-use-messages-there-systemmsgwndexpendableitem) — it only works while this is On
+- **Controls:** […show damage messages there](Settings-Gameplay-Interface.md#show-damage-messages-there-systemmsgwnddamage) — it only works while this is On
+- **Controls:** […show item use messages there](Settings-Gameplay-Interface.md#show-item-use-messages-there-systemmsgwndexpendableitem) — it only works while this is On
 
 ### …show damage messages there (SystemMsgWndDamage)
 
@@ -97,7 +97,7 @@ Names above heads, chat, camera and interface options.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Separate system message window](Settings-Gameplay-Interface#separate-system-message-window-systemmsgwnd) to be On — There is no separate system message window.
+- **Needs:** [Separate system message window](Settings-Gameplay-Interface.md#separate-system-message-window-systemmsgwnd) to be On — There is no separate system message window.
 
 ### …show item use messages there (SystemMsgWndExpendableItem)
 
@@ -105,7 +105,7 @@ Names above heads, chat, camera and interface options.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Separate system message window](Settings-Gameplay-Interface#separate-system-message-window-systemmsgwnd) to be On — There is no separate system message window.
+- **Needs:** [Separate system message window](Settings-Gameplay-Interface.md#separate-system-message-window-systemmsgwnd) to be On — There is no separate system message window.
 
 ### Show game tips (ShowGameTipMsg)
 

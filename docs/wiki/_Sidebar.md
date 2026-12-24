@@ -1,49 +1,49 @@
-**[Home](Home)**
+**[Home](Home.md)**
 
 **Getting started**
-- [Installation and first run](Installation-and-First-Run)
+- [Installation and first run](Installation-and-First-Run.md)
 
 **Settings**
-- [Server settings](Server-Settings)
-- [Rates and drops](Rates-and-Drops)
-- [Custom skill durations](Custom-Skill-Durations)
-- [Client settings](Client-Settings)
-- [How settings affect each other](How-Settings-Affect-Each-Other)
-- [Custom Config](Custom-Config)
+- [Server settings](Server-Settings.md)
+- [Rates and drops](Rates-and-Drops.md)
+- [Custom skill durations](Custom-Skill-Durations.md)
+- [Client settings](Client-Settings.md)
+- [How settings affect each other](How-Settings-Affect-Each-Other.md)
+- [Custom Config](Custom-Config.md)
 
 **Settings reference**
-- [All categories](Settings-Reference)
-- [Your World](Settings-Your-World)
-- [Rates & Rewards](Settings-Rates-Rewards)
-- [Characters](Settings-Characters)
-- [Skills & Combat](Settings-Skills-Combat)
-- [Items & Enchanting](Settings-Items-Enchanting)
-- [Economy & Trade](Settings-Economy-Trade)
-- [PvP & Karma](Settings-PvP-Karma)
-- [Clans & Sieges](Settings-Clans-Sieges)
-- [Olympiad & Heroes](Settings-Olympiad-Heroes)
-- [Events & Activities](Settings-Events-Activities)
-- [Monsters & Bosses](Settings-Monsters-Bosses)
-- [Chat & Community](Settings-Chat-Community)
-- [Convenience Features](Settings-Convenience-Features)
-- [GM & Administration](Settings-GM-Administration)
-- [Protection & Anti-cheat](Settings-Protection-Anti-cheat)
-- [Server & Performance](Settings-Server-Performance)
-- [Graphics](Settings-Graphics) *(client)*
-- [Sound](Settings-Sound) *(client)*
-- [Gameplay & Interface](Settings-Gameplay-Interface) *(client)*
-- [Connection & Login](Settings-Connection-Login) *(client)*
+- [All categories](Settings-Reference.md)
+- [Your World](Settings-Your-World.md)
+- [Rates & Rewards](Settings-Rates-Rewards.md)
+- [Characters](Settings-Characters.md)
+- [Skills & Combat](Settings-Skills-Combat.md)
+- [Items & Enchanting](Settings-Items-Enchanting.md)
+- [Economy & Trade](Settings-Economy-Trade.md)
+- [PvP & Karma](Settings-PvP-Karma.md)
+- [Clans & Sieges](Settings-Clans-Sieges.md)
+- [Olympiad & Heroes](Settings-Olympiad-Heroes.md)
+- [Events & Activities](Settings-Events-Activities.md)
+- [Monsters & Bosses](Settings-Monsters-Bosses.md)
+- [Chat & Community](Settings-Chat-Community.md)
+- [Convenience Features](Settings-Convenience-Features.md)
+- [GM & Administration](Settings-GM-Administration.md)
+- [Protection & Anti-cheat](Settings-Protection-Anti-cheat.md)
+- [Server & Performance](Settings-Server-Performance.md)
+- [Graphics](Settings-Graphics.md) *(client)*
+- [Sound](Settings-Sound.md) *(client)*
+- [Gameplay & Interface](Settings-Gameplay-Interface.md) *(client)*
+- [Connection & Login](Settings-Connection-Login.md) *(client)*
 
 **Your world**
-- [Characters and inventories](Characters-and-Inventories)
-- [GM shop](GM-Shop)
+- [Characters and inventories](Characters-and-Inventories.md)
+- [GM shop](GM-Shop.md)
 
 **Safety**
-- [Backups and restore](Backups-and-Restore)
-- [Full backups and launcher updates](Full-Backups-and-Launcher-Updates)
-- [Where your files are](Where-Your-Files-Are)
-- [Privacy and safety](Privacy-and-Safety)
+- [Backups and restore](Backups-and-Restore.md)
+- [Full backups and launcher updates](Full-Backups-and-Launcher-Updates.md)
+- [Where your files are](Where-Your-Files-Are.md)
+- [Privacy and safety](Privacy-and-Safety.md)
 
 **Help**
-- [Troubleshooting and FAQ](Troubleshooting-and-FAQ)
-- [For developers](For-Developers)
+- [Troubleshooting and FAQ](Troubleshooting-and-FAQ.md)
+- [For developers](For-Developers.md)

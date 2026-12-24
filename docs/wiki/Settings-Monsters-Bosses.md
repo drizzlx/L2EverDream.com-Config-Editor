@@ -2,7 +2,7 @@
 
 Monster behaviour, champions, stat multipliers and boss spawns.
 
-**127 settings** in the **Monsters & Bosses** category of the Server tab. [All categories](Settings-Reference) · [How to read this page](Settings-Reference#how-to-read-these-pages)
+**127 settings** in the **Monsters & Bosses** category of the Server tab. [All categories](Settings-Reference.md) · [How to read this page](Settings-Reference.md#how-to-read-these-pages)
 
 ## NPCs
 
@@ -14,7 +14,7 @@ Minimum and maximum variables in seconds for NPC animation delay. You must keep 
 
 - **Default:** `5`
 - **Allowed:** 0 – 2147483647 seconds
-- **Works with:** [NPC idle animation: longest delay](Settings-Monsters-Bosses#npc-idle-animation-longest-delay-maxnpcanimation) — The shortest delay must not be longer than the longest.
+- **Works with:** [NPC idle animation: longest delay](Settings-Monsters-Bosses.md#npc-idle-animation-longest-delay-maxnpcanimation) — The shortest delay must not be longer than the longest.
 
 ### NPC idle animation: longest delay (MaxNpcAnimation)
 
@@ -22,7 +22,7 @@ Minimum and maximum variables in seconds for NPC animation delay. You must keep 
 
 - **Default:** `60`
 - **Allowed:** 0 – 2147483647 seconds
-- **Works with:** [NPC idle animation: shortest delay](Settings-Monsters-Bosses#npc-idle-animation-shortest-delay-minnpcanimation)
+- **Works with:** [NPC idle animation: shortest delay](Settings-Monsters-Bosses.md#npc-idle-animation-shortest-delay-minnpcanimation)
 
 ### Monster idle animation: shortest delay (MinMonsterAnimation)
 
@@ -30,7 +30,7 @@ Minimum and maximum variables in seconds for NPC animation delay. You must keep 
 
 - **Default:** `5`
 - **Allowed:** 0 – 2147483647 seconds
-- **Works with:** [Monster idle animation: longest delay](Settings-Monsters-Bosses#monster-idle-animation-longest-delay-maxmonsteranimation) — The shortest delay must not be longer than the longest.
+- **Works with:** [Monster idle animation: longest delay](Settings-Monsters-Bosses.md#monster-idle-animation-longest-delay-maxmonsteranimation) — The shortest delay must not be longer than the longest.
 
 ### Monster idle animation: longest delay (MaxMonsterAnimation)
 
@@ -38,7 +38,7 @@ Minimum and maximum variables in seconds for NPC animation delay. You must keep 
 
 - **Default:** `60`
 - **Allowed:** 0 – 2147483647 seconds
-- **Works with:** [Monster idle animation: shortest delay](Settings-Monsters-Bosses#monster-idle-animation-shortest-delay-minmonsteranimation)
+- **Works with:** [Monster idle animation: shortest delay](Settings-Monsters-Bosses.md#monster-idle-animation-shortest-delay-minmonsteranimation)
 
 ### Announce where Mammon's merchants appear (AnnounceMammonSpawn)
 
@@ -181,10 +181,10 @@ Enable monster aggro distance check. When enabled monsters will lose aggro if pu
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Controls:** […give-up distance](Settings-Monsters-Bosses#give-up-distance-aggrodistancecheckrange) — it only works while this is On
-- **Controls:** […also applies to raid bosses](Settings-Monsters-Bosses#also-applies-to-raid-bosses-aggrodistancecheckraids) — it only works while this is On
-- **Controls:** […also applies inside instances](Settings-Monsters-Bosses#also-applies-inside-instances-aggrodistancecheckinstances) — it only works while this is On
-- **Controls:** […monsters heal fully when they give up](Settings-Monsters-Bosses#monsters-heal-fully-when-they-give-up-aggrodistancecheckrestorelife) — it only works while this is On
+- **Controls:** […give-up distance](Settings-Monsters-Bosses.md#give-up-distance-aggrodistancecheckrange) — it only works while this is On
+- **Controls:** […also applies to raid bosses](Settings-Monsters-Bosses.md#also-applies-to-raid-bosses-aggrodistancecheckraids) — it only works while this is On
+- **Controls:** […also applies inside instances](Settings-Monsters-Bosses.md#also-applies-inside-instances-aggrodistancecheckinstances) — it only works while this is On
+- **Controls:** […monsters heal fully when they give up](Settings-Monsters-Bosses.md#monsters-heal-fully-when-they-give-up-aggrodistancecheckrestorelife) — it only works while this is On
 
 ### …give-up distance (AggroDistanceCheckRange)
 
@@ -194,7 +194,7 @@ Maximum distance monsters can be pulled away from spawn. Overridden by Spawn cha
 
 - **Default:** `1500`
 - **Allowed:** 0 – 2147483647
-- **Needs:** [Monsters give up when pulled too far](Settings-Monsters-Bosses#monsters-give-up-when-pulled-too-far-aggrodistancecheckenabled) to be On — Monsters never give up while the distance check is off.
+- **Needs:** [Monsters give up when pulled too far](Settings-Monsters-Bosses.md#monsters-give-up-when-pulled-too-far-aggrodistancecheckenabled) to be On — Monsters never give up while the distance check is off.
 
 ### …also applies to raid bosses (AggroDistanceCheckRaids)
 
@@ -204,8 +204,8 @@ Use maximum aggro distance check for raids. Grandbosses are excluded.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Monsters give up when pulled too far](Settings-Monsters-Bosses#monsters-give-up-when-pulled-too-far-aggrodistancecheckenabled) to be On — Monsters never give up while the distance check is off.
-- **Controls:** […raid boss give-up distance](Settings-Monsters-Bosses#raid-boss-give-up-distance-aggrodistancecheckraidrange) — it only works while this is On
+- **Needs:** [Monsters give up when pulled too far](Settings-Monsters-Bosses.md#monsters-give-up-when-pulled-too-far-aggrodistancecheckenabled) to be On — Monsters never give up while the distance check is off.
+- **Controls:** […raid boss give-up distance](Settings-Monsters-Bosses.md#raid-boss-give-up-distance-aggrodistancecheckraidrange) — it only works while this is On
 
 ### …raid boss give-up distance (AggroDistanceCheckRaidRange)
 
@@ -215,7 +215,7 @@ Maximum distance raids can be pulled away from spawn. Overridden by Spawn chaseR
 
 - **Default:** `3000`
 - **Allowed:** 0 – 2147483647
-- **Needs:** […also applies to raid bosses](Settings-Monsters-Bosses#also-applies-to-raid-bosses-aggrodistancecheckraids) to be On — Raid bosses are not included in the distance check.
+- **Needs:** […also applies to raid bosses](Settings-Monsters-Bosses.md#also-applies-to-raid-bosses-aggrodistancecheckraids) to be On — Raid bosses are not included in the distance check.
 
 ### …also applies inside instances (AggroDistanceCheckInstances)
 
@@ -225,7 +225,7 @@ Use maximum aggro distance check in instances.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Monsters give up when pulled too far](Settings-Monsters-Bosses#monsters-give-up-when-pulled-too-far-aggrodistancecheckenabled) to be On — Monsters never give up while the distance check is off.
+- **Needs:** [Monsters give up when pulled too far](Settings-Monsters-Bosses.md#monsters-give-up-when-pulled-too-far-aggrodistancecheckenabled) to be On — Monsters never give up while the distance check is off.
 
 ### …monsters heal fully when they give up (AggroDistanceCheckRestoreLife)
 
@@ -235,7 +235,7 @@ Restore monster HP and MP when aggro is reset by distance.
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Needs:** [Monsters give up when pulled too far](Settings-Monsters-Bosses#monsters-give-up-when-pulled-too-far-aggrodistancecheckenabled) to be On — Monsters never give up while the distance check is off.
+- **Needs:** [Monsters give up when pulled too far](Settings-Monsters-Bosses.md#monsters-give-up-when-pulled-too-far-aggrodistancecheckenabled) to be On — Monsters never give up while the distance check is off.
 
 ## Champion monsters
 
@@ -247,25 +247,25 @@ Enable/Disable Champion Mob System.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Champions can be passive monsters](Settings-Monsters-Bosses#champions-can-be-passive-monsters-championpassive) — it only works while this is On
-- **Controls:** [Chance a monster is a champion](Settings-Monsters-Bosses#chance-a-monster-is-a-champion-championfrequency) — it only works while this is On
-- **Controls:** [Champion title](Settings-Monsters-Bosses#champion-title-championtitle) — it only works while this is On
-- **Controls:** [Champions glow](Settings-Monsters-Bosses#champions-glow-championaura) — it only works while this is On
-- **Controls:** [Lowest champion level](Settings-Monsters-Bosses#lowest-champion-level-championminlevel) — it only works while this is On
-- **Controls:** [Highest champion level](Settings-Monsters-Bosses#highest-champion-level-championmaxlevel) — it only works while this is On
-- **Controls:** [Champion HP](Settings-Monsters-Bosses#champion-hp-championhp) — it only works while this is On
-- **Controls:** [Champion HP regeneration](Settings-Monsters-Bosses#champion-hp-regeneration-championhpregen) — it only works while this is On
-- **Controls:** [Champion experience and SP](Settings-Monsters-Bosses#champion-experience-and-sp-championrewardsexpsp) — it only works while this is On
-- **Controls:** [Champion drop chance](Settings-Monsters-Bosses#champion-drop-chance-championrewardschance) — it only works while this is On
-- **Controls:** [Champion drop amount](Settings-Monsters-Bosses#champion-drop-amount-championrewardsamount) — it only works while this is On
-- **Controls:** [Champion adena chance](Settings-Monsters-Bosses#champion-adena-chance-championadenasrewardschance) — it only works while this is On
-- **Controls:** [Champion adena amount](Settings-Monsters-Bosses#champion-adena-amount-championadenasrewardsamount) — it only works while this is On
-- **Controls:** [Champion attack](Settings-Monsters-Bosses#champion-attack-championatk) — it only works while this is On
-- **Controls:** [Champion attack speed](Settings-Monsters-Bosses#champion-attack-speed-championspdatk) — it only works while this is On
-- **Controls:** [Champion bonus items](Settings-Monsters-Bosses#champion-bonus-items-championrewarditems) — it only works while this is On
-- **Controls:** [Bonus item chance when the player is lower level](Settings-Monsters-Bosses#bonus-item-chance-when-the-player-is-lower-level-championrewardlowerlvlitemchance) — it only works while this is On
-- **Controls:** [Bonus item chance when the player is higher level](Settings-Monsters-Bosses#bonus-item-chance-when-the-player-is-higher-level-championrewardhigherlvlitemchance) — it only works while this is On
-- **Controls:** [Champions inside instances](Settings-Monsters-Bosses#champions-inside-instances-championenableininstances) — it only works while this is On
+- **Controls:** [Champions can be passive monsters](Settings-Monsters-Bosses.md#champions-can-be-passive-monsters-championpassive) — it only works while this is On
+- **Controls:** [Chance a monster is a champion](Settings-Monsters-Bosses.md#chance-a-monster-is-a-champion-championfrequency) — it only works while this is On
+- **Controls:** [Champion title](Settings-Monsters-Bosses.md#champion-title-championtitle) — it only works while this is On
+- **Controls:** [Champions glow](Settings-Monsters-Bosses.md#champions-glow-championaura) — it only works while this is On
+- **Controls:** [Lowest champion level](Settings-Monsters-Bosses.md#lowest-champion-level-championminlevel) — it only works while this is On
+- **Controls:** [Highest champion level](Settings-Monsters-Bosses.md#highest-champion-level-championmaxlevel) — it only works while this is On
+- **Controls:** [Champion HP](Settings-Monsters-Bosses.md#champion-hp-championhp) — it only works while this is On
+- **Controls:** [Champion HP regeneration](Settings-Monsters-Bosses.md#champion-hp-regeneration-championhpregen) — it only works while this is On
+- **Controls:** [Champion experience and SP](Settings-Monsters-Bosses.md#champion-experience-and-sp-championrewardsexpsp) — it only works while this is On
+- **Controls:** [Champion drop chance](Settings-Monsters-Bosses.md#champion-drop-chance-championrewardschance) — it only works while this is On
+- **Controls:** [Champion drop amount](Settings-Monsters-Bosses.md#champion-drop-amount-championrewardsamount) — it only works while this is On
+- **Controls:** [Champion adena chance](Settings-Monsters-Bosses.md#champion-adena-chance-championadenasrewardschance) — it only works while this is On
+- **Controls:** [Champion adena amount](Settings-Monsters-Bosses.md#champion-adena-amount-championadenasrewardsamount) — it only works while this is On
+- **Controls:** [Champion attack](Settings-Monsters-Bosses.md#champion-attack-championatk) — it only works while this is On
+- **Controls:** [Champion attack speed](Settings-Monsters-Bosses.md#champion-attack-speed-championspdatk) — it only works while this is On
+- **Controls:** [Champion bonus items](Settings-Monsters-Bosses.md#champion-bonus-items-championrewarditems) — it only works while this is On
+- **Controls:** [Bonus item chance when the player is lower level](Settings-Monsters-Bosses.md#bonus-item-chance-when-the-player-is-lower-level-championrewardlowerlvlitemchance) — it only works while this is On
+- **Controls:** [Bonus item chance when the player is higher level](Settings-Monsters-Bosses.md#bonus-item-chance-when-the-player-is-higher-level-championrewardhigherlvlitemchance) — it only works while this is On
+- **Controls:** [Champions inside instances](Settings-Monsters-Bosses.md#champions-inside-instances-championenableininstances) — it only works while this is On
 
 ### Champions can be passive monsters (ChampionPassive)
 
@@ -275,7 +275,7 @@ Force Champion mobs to be passive? To leave champion mobs to default/Aggressive,
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses#enable-champion-monsters-championenable) to be On
+- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses.md#enable-champion-monsters-championenable) to be On
 
 ### Chance a monster is a champion (ChampionFrequency)
 
@@ -285,7 +285,7 @@ Force Champion mobs to be passive? To leave champion mobs to default/Aggressive,
 
 - **Default:** `0`
 - **Allowed:** 0 – 100 %
-- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses#enable-champion-monsters-championenable) to be On
+- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses.md#enable-champion-monsters-championenable) to be On
 
 ### Champion title (ChampionTitle)
 
@@ -294,7 +294,7 @@ Force Champion mobs to be passive? To leave champion mobs to default/Aggressive,
 Title of all Champion Mobs.
 
 - **Default:** `Champion`
-- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses#enable-champion-monsters-championenable) to be On
+- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses.md#enable-champion-monsters-championenable) to be On
 
 ### Champions glow (ChampionAura)
 
@@ -304,7 +304,7 @@ Red aura for Champion Mobs.
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses#enable-champion-monsters-championenable) to be On
+- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses.md#enable-champion-monsters-championenable) to be On
 
 ### Lowest champion level (ChampionMinLevel)
 
@@ -314,7 +314,7 @@ Min and max levels allowed for a mob to be a Champion mob.
 
 - **Default:** `20`
 - **Allowed:** 1 – 99
-- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses#enable-champion-monsters-championenable) to be On
+- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses.md#enable-champion-monsters-championenable) to be On
 
 ### Highest champion level (ChampionMaxLevel)
 
@@ -322,7 +322,7 @@ Min and max levels allowed for a mob to be a Champion mob.
 
 - **Default:** `60`
 - **Allowed:** 1 – 99
-- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses#enable-champion-monsters-championenable) to be On
+- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses.md#enable-champion-monsters-championenable) to be On
 
 ### Champion HP (ChampionHp)
 
@@ -332,7 +332,7 @@ Hp multiplier for Champion mobs.
 
 - **Default:** `7`
 - **Allowed:** 0 – 2147483647 times
-- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses#enable-champion-monsters-championenable) to be On
+- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses.md#enable-champion-monsters-championenable) to be On
 
 ### Champion HP regeneration (ChampionHpRegen)
 
@@ -342,7 +342,7 @@ Hp Regen Multiplier for Champion mobs.
 
 - **Default:** `1`
 - **Allowed:** 0 or more times
-- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses#enable-champion-monsters-championenable) to be On
+- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses.md#enable-champion-monsters-championenable) to be On
 
 ### Champion experience and SP (ChampionRewardsExpSp)
 
@@ -352,7 +352,7 @@ Exp/Sp rewards multiplier for Champion mobs.
 
 - **Default:** `8.0`
 - **Allowed:** 0 or more times
-- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses#enable-champion-monsters-championenable) to be On
+- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses.md#enable-champion-monsters-championenable) to be On
 
 ### Champion drop chance (ChampionRewardsChance)
 
@@ -362,7 +362,7 @@ Standard rewards chance multiplier for Champion mobs.
 
 - **Default:** `8.0`
 - **Allowed:** 0 or more times
-- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses#enable-champion-monsters-championenable) to be On
+- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses.md#enable-champion-monsters-championenable) to be On
 
 ### Champion drop amount (ChampionRewardsAmount)
 
@@ -372,7 +372,7 @@ Standard rewards amount multiplier for Champion mobs.
 
 - **Default:** `1`
 - **Allowed:** 0 or more times
-- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses#enable-champion-monsters-championenable) to be On
+- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses.md#enable-champion-monsters-championenable) to be On
 
 ### Champion adena chance (ChampionAdenasRewardsChance)
 
@@ -382,7 +382,7 @@ Adena & Seal Stone rewards chance multiplier for Champion mobs.
 
 - **Default:** `1`
 - **Allowed:** 0 or more times
-- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses#enable-champion-monsters-championenable) to be On
+- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses.md#enable-champion-monsters-championenable) to be On
 
 ### Champion adena amount (ChampionAdenasRewardsAmount)
 
@@ -392,7 +392,7 @@ Adena & Seal Stone rewards amount multiplier for Champion mobs.
 
 - **Default:** `1`
 - **Allowed:** 0 or more times
-- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses#enable-champion-monsters-championenable) to be On
+- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses.md#enable-champion-monsters-championenable) to be On
 
 ### Champion attack (ChampionAtk)
 
@@ -402,7 +402,7 @@ P. Attack and M. Attack bonus for Champion mobs.
 
 - **Default:** `1`
 - **Allowed:** 0 or more times
-- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses#enable-champion-monsters-championenable) to be On
+- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses.md#enable-champion-monsters-championenable) to be On
 
 ### Champion attack speed (ChampionSpdAtk)
 
@@ -412,7 +412,7 @@ Physical/Magical Attack Speed bonus for Champion mobs.
 
 - **Default:** `1`
 - **Allowed:** 0 or more times
-- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses#enable-champion-monsters-championenable) to be On
+- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses.md#enable-champion-monsters-championenable) to be On
 
 ### Champion bonus items (ChampionRewardItems)
 
@@ -422,7 +422,7 @@ Specified id and amount of reward a player will receive if they are awarded the 
 
 - **Default:** `4356,10`
 - **Allowed:** numbers separated by commas, e.g. `57,4037`
-- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses#enable-champion-monsters-championenable) to be On
+- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses.md#enable-champion-monsters-championenable) to be On
 
 ### Bonus item chance when the player is lower level (ChampionRewardLowerLvlItemChance)
 
@@ -432,7 +432,7 @@ Specified id and amount of reward a player will receive if they are awarded the 
 
 - **Default:** `0`
 - **Allowed:** 0 – 100 %
-- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses#enable-champion-monsters-championenable) to be On
+- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses.md#enable-champion-monsters-championenable) to be On
 
 ### Bonus item chance when the player is higher level (ChampionRewardHigherLvlItemChance)
 
@@ -442,7 +442,7 @@ Specified id and amount of reward a player will receive if they are awarded the 
 
 - **Default:** `0`
 - **Allowed:** 0 – 100 %
-- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses#enable-champion-monsters-championenable) to be On
+- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses.md#enable-champion-monsters-championenable) to be On
 
 ### Champion kills use vitality (ChampionEnableVitality)
 
@@ -452,7 +452,7 @@ Do you want to enable the vitality calculation when killing champion mobs? Be aw
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Enable the vitality system](Settings-Characters#enable-the-vitality-system-enablevitality) to be On — The vitality system is off.
+- **Needs:** [Enable the vitality system](Settings-Characters.md#enable-the-vitality-system-enablevitality) to be On — The vitality system is off.
 
 ### Champions inside instances (ChampionEnableInInstances)
 
@@ -462,7 +462,7 @@ Enable spawning of the champions in instances Default = False
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses#enable-champion-monsters-championenable) to be On
+- **Needs:** [Enable champion monsters](Settings-Monsters-Bosses.md#enable-champion-monsters-championenable) to be On
 
 ## NPC stat multipliers
 
@@ -474,38 +474,38 @@ Enable/Disable NPC stat multipliers.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Monsters: HP multiplier](Settings-Monsters-Bosses#monsters-hp-multiplier-monsterhp) — it only works while this is On
-- **Controls:** [Monsters: MP multiplier](Settings-Monsters-Bosses#monsters-mp-multiplier-monstermp) — it only works while this is On
-- **Controls:** [Monsters: P. Atk. multiplier](Settings-Monsters-Bosses#monsters-p-atk-multiplier-monsterpatk) — it only works while this is On
-- **Controls:** [Monsters: M. Atk. multiplier](Settings-Monsters-Bosses#monsters-m-atk-multiplier-monstermatk) — it only works while this is On
-- **Controls:** [Monsters: P. Def. multiplier](Settings-Monsters-Bosses#monsters-p-def-multiplier-monsterpdef) — it only works while this is On
-- **Controls:** [Monsters: M. Def. multiplier](Settings-Monsters-Bosses#monsters-m-def-multiplier-monstermdef) — it only works while this is On
-- **Controls:** [Monsters: aggro range multiplier](Settings-Monsters-Bosses#monsters-aggro-range-multiplier-monsteraggrorange) — it only works while this is On
-- **Controls:** [Monsters: help-call range multiplier](Settings-Monsters-Bosses#monsters-help-call-range-multiplier-monsterclanhelprange) — it only works while this is On
-- **Controls:** [Raid bosses: HP multiplier](Settings-Monsters-Bosses#raid-bosses-hp-multiplier-raidbosshp) — it only works while this is On
-- **Controls:** [Raid bosses: MP multiplier](Settings-Monsters-Bosses#raid-bosses-mp-multiplier-raidbossmp) — it only works while this is On
-- **Controls:** [Raid bosses: P. Atk. multiplier](Settings-Monsters-Bosses#raid-bosses-p-atk-multiplier-raidbosspatk) — it only works while this is On
-- **Controls:** [Raid bosses: M. Atk. multiplier](Settings-Monsters-Bosses#raid-bosses-m-atk-multiplier-raidbossmatk) — it only works while this is On
-- **Controls:** [Raid bosses: P. Def. multiplier](Settings-Monsters-Bosses#raid-bosses-p-def-multiplier-raidbosspdef) — it only works while this is On
-- **Controls:** [Raid bosses: M. Def. multiplier](Settings-Monsters-Bosses#raid-bosses-m-def-multiplier-raidbossmdef) — it only works while this is On
-- **Controls:** [Raid bosses: aggro range multiplier](Settings-Monsters-Bosses#raid-bosses-aggro-range-multiplier-raidbossaggrorange) — it only works while this is On
-- **Controls:** [Raid bosses: help-call range multiplier](Settings-Monsters-Bosses#raid-bosses-help-call-range-multiplier-raidbossclanhelprange) — it only works while this is On
-- **Controls:** [Guards: HP multiplier](Settings-Monsters-Bosses#guards-hp-multiplier-guardhp) — it only works while this is On
-- **Controls:** [Guards: MP multiplier](Settings-Monsters-Bosses#guards-mp-multiplier-guardmp) — it only works while this is On
-- **Controls:** [Guards: P. Atk. multiplier](Settings-Monsters-Bosses#guards-p-atk-multiplier-guardpatk) — it only works while this is On
-- **Controls:** [Guards: M. Atk. multiplier](Settings-Monsters-Bosses#guards-m-atk-multiplier-guardmatk) — it only works while this is On
-- **Controls:** [Guards: P. Def. multiplier](Settings-Monsters-Bosses#guards-p-def-multiplier-guardpdef) — it only works while this is On
-- **Controls:** [Guards: M. Def. multiplier](Settings-Monsters-Bosses#guards-m-def-multiplier-guardmdef) — it only works while this is On
-- **Controls:** [Guards: aggro range multiplier](Settings-Monsters-Bosses#guards-aggro-range-multiplier-guardaggrorange) — it only works while this is On
-- **Controls:** [Guards: help-call range multiplier](Settings-Monsters-Bosses#guards-help-call-range-multiplier-guardclanhelprange) — it only works while this is On
-- **Controls:** [Siege defenders: HP multiplier](Settings-Monsters-Bosses#siege-defenders-hp-multiplier-defenderhp) — it only works while this is On
-- **Controls:** [Siege defenders: MP multiplier](Settings-Monsters-Bosses#siege-defenders-mp-multiplier-defendermp) — it only works while this is On
-- **Controls:** [Siege defenders: P. Atk. multiplier](Settings-Monsters-Bosses#siege-defenders-p-atk-multiplier-defenderpatk) — it only works while this is On
-- **Controls:** [Siege defenders: M. Atk. multiplier](Settings-Monsters-Bosses#siege-defenders-m-atk-multiplier-defendermatk) — it only works while this is On
-- **Controls:** [Siege defenders: P. Def. multiplier](Settings-Monsters-Bosses#siege-defenders-p-def-multiplier-defenderpdef) — it only works while this is On
-- **Controls:** [Siege defenders: M. Def. multiplier](Settings-Monsters-Bosses#siege-defenders-m-def-multiplier-defendermdef) — it only works while this is On
-- **Controls:** [Siege defenders: aggro range multiplier](Settings-Monsters-Bosses#siege-defenders-aggro-range-multiplier-defenderaggrorange) — it only works while this is On
-- **Controls:** [Siege defenders: help-call range multiplier](Settings-Monsters-Bosses#siege-defenders-help-call-range-multiplier-defenderclanhelprange) — it only works while this is On
+- **Controls:** [Monsters: HP multiplier](Settings-Monsters-Bosses.md#monsters-hp-multiplier-monsterhp) — it only works while this is On
+- **Controls:** [Monsters: MP multiplier](Settings-Monsters-Bosses.md#monsters-mp-multiplier-monstermp) — it only works while this is On
+- **Controls:** [Monsters: P. Atk. multiplier](Settings-Monsters-Bosses.md#monsters-p-atk-multiplier-monsterpatk) — it only works while this is On
+- **Controls:** [Monsters: M. Atk. multiplier](Settings-Monsters-Bosses.md#monsters-m-atk-multiplier-monstermatk) — it only works while this is On
+- **Controls:** [Monsters: P. Def. multiplier](Settings-Monsters-Bosses.md#monsters-p-def-multiplier-monsterpdef) — it only works while this is On
+- **Controls:** [Monsters: M. Def. multiplier](Settings-Monsters-Bosses.md#monsters-m-def-multiplier-monstermdef) — it only works while this is On
+- **Controls:** [Monsters: aggro range multiplier](Settings-Monsters-Bosses.md#monsters-aggro-range-multiplier-monsteraggrorange) — it only works while this is On
+- **Controls:** [Monsters: help-call range multiplier](Settings-Monsters-Bosses.md#monsters-help-call-range-multiplier-monsterclanhelprange) — it only works while this is On
+- **Controls:** [Raid bosses: HP multiplier](Settings-Monsters-Bosses.md#raid-bosses-hp-multiplier-raidbosshp) — it only works while this is On
+- **Controls:** [Raid bosses: MP multiplier](Settings-Monsters-Bosses.md#raid-bosses-mp-multiplier-raidbossmp) — it only works while this is On
+- **Controls:** [Raid bosses: P. Atk. multiplier](Settings-Monsters-Bosses.md#raid-bosses-p-atk-multiplier-raidbosspatk) — it only works while this is On
+- **Controls:** [Raid bosses: M. Atk. multiplier](Settings-Monsters-Bosses.md#raid-bosses-m-atk-multiplier-raidbossmatk) — it only works while this is On
+- **Controls:** [Raid bosses: P. Def. multiplier](Settings-Monsters-Bosses.md#raid-bosses-p-def-multiplier-raidbosspdef) — it only works while this is On
+- **Controls:** [Raid bosses: M. Def. multiplier](Settings-Monsters-Bosses.md#raid-bosses-m-def-multiplier-raidbossmdef) — it only works while this is On
+- **Controls:** [Raid bosses: aggro range multiplier](Settings-Monsters-Bosses.md#raid-bosses-aggro-range-multiplier-raidbossaggrorange) — it only works while this is On
+- **Controls:** [Raid bosses: help-call range multiplier](Settings-Monsters-Bosses.md#raid-bosses-help-call-range-multiplier-raidbossclanhelprange) — it only works while this is On
+- **Controls:** [Guards: HP multiplier](Settings-Monsters-Bosses.md#guards-hp-multiplier-guardhp) — it only works while this is On
+- **Controls:** [Guards: MP multiplier](Settings-Monsters-Bosses.md#guards-mp-multiplier-guardmp) — it only works while this is On
+- **Controls:** [Guards: P. Atk. multiplier](Settings-Monsters-Bosses.md#guards-p-atk-multiplier-guardpatk) — it only works while this is On
+- **Controls:** [Guards: M. Atk. multiplier](Settings-Monsters-Bosses.md#guards-m-atk-multiplier-guardmatk) — it only works while this is On
+- **Controls:** [Guards: P. Def. multiplier](Settings-Monsters-Bosses.md#guards-p-def-multiplier-guardpdef) — it only works while this is On
+- **Controls:** [Guards: M. Def. multiplier](Settings-Monsters-Bosses.md#guards-m-def-multiplier-guardmdef) — it only works while this is On
+- **Controls:** [Guards: aggro range multiplier](Settings-Monsters-Bosses.md#guards-aggro-range-multiplier-guardaggrorange) — it only works while this is On
+- **Controls:** [Guards: help-call range multiplier](Settings-Monsters-Bosses.md#guards-help-call-range-multiplier-guardclanhelprange) — it only works while this is On
+- **Controls:** [Siege defenders: HP multiplier](Settings-Monsters-Bosses.md#siege-defenders-hp-multiplier-defenderhp) — it only works while this is On
+- **Controls:** [Siege defenders: MP multiplier](Settings-Monsters-Bosses.md#siege-defenders-mp-multiplier-defendermp) — it only works while this is On
+- **Controls:** [Siege defenders: P. Atk. multiplier](Settings-Monsters-Bosses.md#siege-defenders-p-atk-multiplier-defenderpatk) — it only works while this is On
+- **Controls:** [Siege defenders: M. Atk. multiplier](Settings-Monsters-Bosses.md#siege-defenders-m-atk-multiplier-defendermatk) — it only works while this is On
+- **Controls:** [Siege defenders: P. Def. multiplier](Settings-Monsters-Bosses.md#siege-defenders-p-def-multiplier-defenderpdef) — it only works while this is On
+- **Controls:** [Siege defenders: M. Def. multiplier](Settings-Monsters-Bosses.md#siege-defenders-m-def-multiplier-defendermdef) — it only works while this is On
+- **Controls:** [Siege defenders: aggro range multiplier](Settings-Monsters-Bosses.md#siege-defenders-aggro-range-multiplier-defenderaggrorange) — it only works while this is On
+- **Controls:** [Siege defenders: help-call range multiplier](Settings-Monsters-Bosses.md#siege-defenders-help-call-range-multiplier-defenderclanhelprange) — it only works while this is On
 
 ### Monsters: HP multiplier (MonsterHP)
 
@@ -515,7 +515,7 @@ Monsters
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Monsters: MP multiplier (MonsterMP)
 
@@ -523,7 +523,7 @@ Monsters
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Monsters: P. Atk. multiplier (MonsterPAtk)
 
@@ -531,7 +531,7 @@ Monsters
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Monsters: M. Atk. multiplier (MonsterMAtk)
 
@@ -539,7 +539,7 @@ Monsters
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Monsters: P. Def. multiplier (MonsterPDef)
 
@@ -547,7 +547,7 @@ Monsters
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Monsters: M. Def. multiplier (MonsterMDef)
 
@@ -555,7 +555,7 @@ Monsters
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Monsters: aggro range multiplier (MonsterAggroRange)
 
@@ -563,7 +563,7 @@ Monsters
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Monsters: help-call range multiplier (MonsterClanHelpRange)
 
@@ -571,7 +571,7 @@ Monsters
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Raid bosses: HP multiplier (RaidbossHP)
 
@@ -581,7 +581,7 @@ Raidbosses
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Raid bosses: MP multiplier (RaidbossMP)
 
@@ -589,7 +589,7 @@ Raidbosses
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Raid bosses: P. Atk. multiplier (RaidbossPAtk)
 
@@ -597,7 +597,7 @@ Raidbosses
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Raid bosses: M. Atk. multiplier (RaidbossMAtk)
 
@@ -605,7 +605,7 @@ Raidbosses
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Raid bosses: P. Def. multiplier (RaidbossPDef)
 
@@ -613,7 +613,7 @@ Raidbosses
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Raid bosses: M. Def. multiplier (RaidbossMDef)
 
@@ -621,7 +621,7 @@ Raidbosses
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Raid bosses: aggro range multiplier (RaidbossAggroRange)
 
@@ -629,7 +629,7 @@ Raidbosses
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Raid bosses: help-call range multiplier (RaidbossClanHelpRange)
 
@@ -637,7 +637,7 @@ Raidbosses
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Guards: HP multiplier (GuardHP)
 
@@ -647,7 +647,7 @@ Guards
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Guards: MP multiplier (GuardMP)
 
@@ -655,7 +655,7 @@ Guards
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Guards: P. Atk. multiplier (GuardPAtk)
 
@@ -663,7 +663,7 @@ Guards
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Guards: M. Atk. multiplier (GuardMAtk)
 
@@ -671,7 +671,7 @@ Guards
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Guards: P. Def. multiplier (GuardPDef)
 
@@ -679,7 +679,7 @@ Guards
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Guards: M. Def. multiplier (GuardMDef)
 
@@ -687,7 +687,7 @@ Guards
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Guards: aggro range multiplier (GuardAggroRange)
 
@@ -695,7 +695,7 @@ Guards
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Guards: help-call range multiplier (GuardClanHelpRange)
 
@@ -703,7 +703,7 @@ Guards
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Siege defenders: HP multiplier (DefenderHP)
 
@@ -713,7 +713,7 @@ Defenders
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Siege defenders: MP multiplier (DefenderMP)
 
@@ -721,7 +721,7 @@ Defenders
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Siege defenders: P. Atk. multiplier (DefenderPAtk)
 
@@ -729,7 +729,7 @@ Defenders
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Siege defenders: M. Atk. multiplier (DefenderMAtk)
 
@@ -737,7 +737,7 @@ Defenders
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Siege defenders: P. Def. multiplier (DefenderPDef)
 
@@ -745,7 +745,7 @@ Defenders
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Siege defenders: M. Def. multiplier (DefenderMDef)
 
@@ -753,7 +753,7 @@ Defenders
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Siege defenders: aggro range multiplier (DefenderAggroRange)
 
@@ -761,7 +761,7 @@ Defenders
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ### Siege defenders: help-call range multiplier (DefenderClanHelpRange)
 
@@ -769,7 +769,7 @@ Defenders
 
 - **Default:** `1`
 - **Allowed:** 0 or more
-- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
+- **Needs:** [Enable NPC stat multipliers](Settings-Monsters-Bosses.md#enable-npc-stat-multipliers-enablenpcstatmultipliers) to be On
 
 ## Raid bosses
 
@@ -829,7 +829,7 @@ Configure Minimum and Maximum time multiplier between raid boss re-spawn. By def
 
 - **Default:** `1`
 - **Allowed:** 0 or more times
-- **Works with:** [Raid boss longest respawn](Settings-Monsters-Bosses#raid-boss-longest-respawn-raidmaxrespawnmultiplier) — Raid respawn falls between these two; keep the shortest below the longest.
+- **Works with:** [Raid boss longest respawn](Settings-Monsters-Bosses.md#raid-boss-longest-respawn-raidmaxrespawnmultiplier) — Raid respawn falls between these two; keep the shortest below the longest.
 
 ### Raid boss longest respawn (RaidMaxRespawnMultiplier)
 
@@ -837,7 +837,7 @@ Configure Minimum and Maximum time multiplier between raid boss re-spawn. By def
 
 - **Default:** `1`
 - **Allowed:** 0 or more times
-- **Works with:** [Raid boss shortest respawn](Settings-Monsters-Bosses#raid-boss-shortest-respawn-raidminrespawnmultiplier)
+- **Works with:** [Raid boss shortest respawn](Settings-Monsters-Bosses.md#raid-boss-shortest-respawn-raidminrespawnmultiplier)
 
 ### Raid minions respawn after (RaidMinionRespawnTime)
 
@@ -1168,8 +1168,8 @@ Enable random monster spawns.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Random spawn distance](Settings-Monsters-Bosses#random-spawn-distance-maxspawnmobrange) — it only works while this is On
-- **Controls:** [Monsters that always use their exact spot](Settings-Monsters-Bosses#monsters-that-always-use-their-exact-spot-mobsspawnnotrandom) — it only works while this is On
+- **Controls:** [Random spawn distance](Settings-Monsters-Bosses.md#random-spawn-distance-maxspawnmobrange) — it only works while this is On
+- **Controls:** [Monsters that always use their exact spot](Settings-Monsters-Bosses.md#monsters-that-always-use-their-exact-spot-mobsspawnnotrandom) — it only works while this is On
 
 ### Random spawn distance (MaxSpawnMobRange)
 
@@ -1179,7 +1179,7 @@ Max range for X and Y coords.
 
 - **Default:** `150`
 - **Allowed:** 0 – 2147483647
-- **Needs:** [Monsters spawn at random spots nearby](Settings-Monsters-Bosses#monsters-spawn-at-random-spots-nearby-enablerandommonsterspawns) to be On
+- **Needs:** [Monsters spawn at random spots nearby](Settings-Monsters-Bosses.md#monsters-spawn-at-random-spots-nearby-enablerandommonsterspawns) to be On
 
 ### Monsters that always use their exact spot (MobsSpawnNotRandom)
 
@@ -1188,7 +1188,7 @@ Max range for X and Y coords.
 Examples: No random spawns for Kasha's Eye, Pagan Guards, Sel Mahums, Four Sepulchers MobsSpawnNotRandom = 18812,18813,18814
 
 - **Default:** `18812,18813,18814,22138`
-- **Needs:** [Monsters spawn at random spots nearby](Settings-Monsters-Bosses#monsters-spawn-at-random-spots-nearby-enablerandommonsterspawns) to be On
+- **Needs:** [Monsters spawn at random spots nearby](Settings-Monsters-Bosses.md#monsters-spawn-at-random-spots-nearby-enablerandommonsterspawns) to be On
 
 ## Guards
 

@@ -2,7 +2,7 @@
 
 Enchanting, augmenting, crafting and items on the ground.
 
-**50 settings** in the **Items & Enchanting** category of the Server tab. [All categories](Settings-Reference) · [How to read this page](Settings-Reference#how-to-read-these-pages)
+**50 settings** in the **Items & Enchanting** category of the Server tab. [All categories](Settings-Reference.md) · [How to read this page](Settings-Reference.md#how-to-read-these-pages)
 
 ## Enchanting
 
@@ -23,7 +23,7 @@ If enabled, enchanting over the maximum enchant limit will not be possible; inst
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Works with:** [Punish players found with over-enchanted items](Settings-Items-Enchanting#punish-players-found-with-over-enchanted-items-overenchantprotection) — With over-enchanting blocked, the protection only catches items that were already over the limit.
+- **Works with:** [Punish players found with over-enchanted items](Settings-Items-Enchanting.md#punish-players-found-with-over-enchanted-items-overenchantprotection) — With over-enchanting blocked, the protection only catches items that were already over the limit.
 
 ### Punish players found with over-enchanted items (OverEnchantProtection)
 
@@ -33,8 +33,8 @@ Over-enchant protection. If player is found with an over-enchanted item, he will
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Works with:** [Stop enchanting at the maximum instead of breaking rules](Settings-Items-Enchanting#stop-enchanting-at-the-maximum-instead-of-breaking-rules-disableoverenchanting)
-- **Controls:** [Punishment for over-enchanted items](Settings-Items-Enchanting#punishment-for-over-enchanted-items-overenchantpunishment) — it only works while this is On
+- **Works with:** [Stop enchanting at the maximum instead of breaking rules](Settings-Items-Enchanting.md#stop-enchanting-at-the-maximum-instead-of-breaking-rules-disableoverenchanting)
+- **Controls:** [Punishment for over-enchanted items](Settings-Items-Enchanting.md#punishment-for-over-enchanted-items-overenchantpunishment) — it only works while this is On
 
 ### Punishment for over-enchanted items (OverEnchantPunishment)
 
@@ -44,7 +44,7 @@ The punishment for over-enchanting. NONE - Disabled (items will still be deleted
 
 - **Default:** `JAIL` (jail player)
 - **Allowed:** one of `NONE` (Disabled (items will still be deleted)), `BROADCAST` (broadcast warning to GMs only), `KICK` (kick player), `KICKBAN` (kick and ban player), `JAIL` (jail player)
-- **Needs:** [Punish players found with over-enchanted items](Settings-Items-Enchanting#punish-players-found-with-over-enchanted-items-overenchantprotection) to be On — Punishment only applies while over-enchant protection is on.
+- **Needs:** [Punish players found with over-enchanted items](Settings-Items-Enchanting.md#punish-players-found-with-over-enchanted-items-overenchantprotection) to be On — Punishment only applies while over-enchant protection is on.
 
 ## Augmentation
 
@@ -86,7 +86,7 @@ This controls the chance to get a base stat modifier in the augmentation process
 
 - **Default:** `1`
 - **Allowed:** 0 – 100 %
-- **Needs:** [Retail-like augmentation colors](Settings-Items-Enchanting#retail-like-augmentation-colors-retaillikeaugmentation) to be Off — Glow and skill chances are ignored while retail-like augmentation is on.
+- **Needs:** [Retail-like augmentation colors](Settings-Items-Enchanting.md#retail-like-augmentation-colors-retaillikeaugmentation) to be Off — Glow and skill chances are ignored while retail-like augmentation is on.
 
 ### Glow chance: no-grade life stone (AugmentationNGGlowChance)
 
@@ -96,7 +96,7 @@ These control the chance to get a glow effect in the augmentation process. No/Mi
 
 - **Default:** `0`
 - **Allowed:** 0 – 100 %
-- **Needs:** [Retail-like augmentation colors](Settings-Items-Enchanting#retail-like-augmentation-colors-retaillikeaugmentation) to be Off — Glow and skill chances are ignored while retail-like augmentation is on.
+- **Needs:** [Retail-like augmentation colors](Settings-Items-Enchanting.md#retail-like-augmentation-colors-retaillikeaugmentation) to be Off — Glow and skill chances are ignored while retail-like augmentation is on.
 
 ### Glow chance: mid-grade life stone (AugmentationMidGlowChance)
 
@@ -104,7 +104,7 @@ These control the chance to get a glow effect in the augmentation process. No/Mi
 
 - **Default:** `40`
 - **Allowed:** 0 – 100 %
-- **Needs:** [Retail-like augmentation colors](Settings-Items-Enchanting#retail-like-augmentation-colors-retaillikeaugmentation) to be Off — Glow and skill chances are ignored while retail-like augmentation is on.
+- **Needs:** [Retail-like augmentation colors](Settings-Items-Enchanting.md#retail-like-augmentation-colors-retaillikeaugmentation) to be Off — Glow and skill chances are ignored while retail-like augmentation is on.
 
 ### Glow chance: high-grade life stone (AugmentationHighGlowChance)
 
@@ -112,7 +112,7 @@ These control the chance to get a glow effect in the augmentation process. No/Mi
 
 - **Default:** `70`
 - **Allowed:** 0 – 100 %
-- **Needs:** [Retail-like augmentation colors](Settings-Items-Enchanting#retail-like-augmentation-colors-retaillikeaugmentation) to be Off — Glow and skill chances are ignored while retail-like augmentation is on.
+- **Needs:** [Retail-like augmentation colors](Settings-Items-Enchanting.md#retail-like-augmentation-colors-retaillikeaugmentation) to be Off — Glow and skill chances are ignored while retail-like augmentation is on.
 
 ### Glow chance: top-grade life stone (AugmentationTopGlowChance)
 
@@ -120,7 +120,7 @@ These control the chance to get a glow effect in the augmentation process. No/Mi
 
 - **Default:** `100`
 - **Allowed:** 0 – 100 %
-- **Needs:** [Retail-like augmentation colors](Settings-Items-Enchanting#retail-like-augmentation-colors-retaillikeaugmentation) to be Off — Glow and skill chances are ignored while retail-like augmentation is on.
+- **Needs:** [Retail-like augmentation colors](Settings-Items-Enchanting.md#retail-like-augmentation-colors-retaillikeaugmentation) to be Off — Glow and skill chances are ignored while retail-like augmentation is on.
 
 ### Retail-like augmentation colors (RetailLikeAugmentation)
 
@@ -130,15 +130,15 @@ This will enable retail like weapon augmentation, but then you cant change weapo
 
 - **Default:** On
 - **Allowed:** On or Off
-- **Controls:** [Chance of a base stat bonus](Settings-Items-Enchanting#chance-of-a-base-stat-bonus-augmentationbasestatchance) — it only works while this is Off
-- **Controls:** [Glow chance: no-grade life stone](Settings-Items-Enchanting#glow-chance-no-grade-life-stone-augmentationngglowchance) — it only works while this is Off
-- **Controls:** [Glow chance: mid-grade life stone](Settings-Items-Enchanting#glow-chance-mid-grade-life-stone-augmentationmidglowchance) — it only works while this is Off
-- **Controls:** [Glow chance: high-grade life stone](Settings-Items-Enchanting#glow-chance-high-grade-life-stone-augmentationhighglowchance) — it only works while this is Off
-- **Controls:** [Glow chance: top-grade life stone](Settings-Items-Enchanting#glow-chance-top-grade-life-stone-augmentationtopglowchance) — it only works while this is Off
-- **Controls:** [Color odds: no-grade life stone](Settings-Items-Enchanting#color-odds-no-grade-life-stone-retaillikeaugmentationnogradechance) — it only works while this is On
-- **Controls:** [Color odds: mid-grade life stone](Settings-Items-Enchanting#color-odds-mid-grade-life-stone-retaillikeaugmentationmidgradechance) — it only works while this is On
-- **Controls:** [Color odds: high-grade life stone](Settings-Items-Enchanting#color-odds-high-grade-life-stone-retaillikeaugmentationhighgradechance) — it only works while this is On
-- **Controls:** [Color odds: top-grade life stone](Settings-Items-Enchanting#color-odds-top-grade-life-stone-retaillikeaugmentationtopgradechance) — it only works while this is On
+- **Controls:** [Chance of a base stat bonus](Settings-Items-Enchanting.md#chance-of-a-base-stat-bonus-augmentationbasestatchance) — it only works while this is Off
+- **Controls:** [Glow chance: no-grade life stone](Settings-Items-Enchanting.md#glow-chance-no-grade-life-stone-augmentationngglowchance) — it only works while this is Off
+- **Controls:** [Glow chance: mid-grade life stone](Settings-Items-Enchanting.md#glow-chance-mid-grade-life-stone-augmentationmidglowchance) — it only works while this is Off
+- **Controls:** [Glow chance: high-grade life stone](Settings-Items-Enchanting.md#glow-chance-high-grade-life-stone-augmentationhighglowchance) — it only works while this is Off
+- **Controls:** [Glow chance: top-grade life stone](Settings-Items-Enchanting.md#glow-chance-top-grade-life-stone-augmentationtopglowchance) — it only works while this is Off
+- **Controls:** [Color odds: no-grade life stone](Settings-Items-Enchanting.md#color-odds-no-grade-life-stone-retaillikeaugmentationnogradechance) — it only works while this is On
+- **Controls:** [Color odds: mid-grade life stone](Settings-Items-Enchanting.md#color-odds-mid-grade-life-stone-retaillikeaugmentationmidgradechance) — it only works while this is On
+- **Controls:** [Color odds: high-grade life stone](Settings-Items-Enchanting.md#color-odds-high-grade-life-stone-retaillikeaugmentationhighgradechance) — it only works while this is On
+- **Controls:** [Color odds: top-grade life stone](Settings-Items-Enchanting.md#color-odds-top-grade-life-stone-retaillikeaugmentationtopgradechance) — it only works while this is On
 
 ### Color odds: no-grade life stone (RetailLikeAugmentationNoGradeChance)
 
@@ -148,7 +148,7 @@ Yellow, blue, purple, red — must add up to 100.
 
 - **Default:** `55,35,7,3`
 - **Allowed:** four percentages that add up to 100
-- **Needs:** [Retail-like augmentation colors](Settings-Items-Enchanting#retail-like-augmentation-colors-retaillikeaugmentation) to be On — Color odds are only used with retail-like augmentation.
+- **Needs:** [Retail-like augmentation colors](Settings-Items-Enchanting.md#retail-like-augmentation-colors-retaillikeaugmentation) to be On — Color odds are only used with retail-like augmentation.
 
 ### Color odds: mid-grade life stone (RetailLikeAugmentationMidGradeChance)
 
@@ -158,7 +158,7 @@ Yellow, blue, purple, red — must add up to 100.
 
 - **Default:** `55,35,7,3`
 - **Allowed:** four percentages that add up to 100
-- **Needs:** [Retail-like augmentation colors](Settings-Items-Enchanting#retail-like-augmentation-colors-retaillikeaugmentation) to be On — Color odds are only used with retail-like augmentation.
+- **Needs:** [Retail-like augmentation colors](Settings-Items-Enchanting.md#retail-like-augmentation-colors-retaillikeaugmentation) to be On — Color odds are only used with retail-like augmentation.
 
 ### Color odds: high-grade life stone (RetailLikeAugmentationHighGradeChance)
 
@@ -168,7 +168,7 @@ Yellow, blue, purple, red — must add up to 100.
 
 - **Default:** `55,35,7,3`
 - **Allowed:** four percentages that add up to 100
-- **Needs:** [Retail-like augmentation colors](Settings-Items-Enchanting#retail-like-augmentation-colors-retaillikeaugmentation) to be On — Color odds are only used with retail-like augmentation.
+- **Needs:** [Retail-like augmentation colors](Settings-Items-Enchanting.md#retail-like-augmentation-colors-retaillikeaugmentation) to be On — Color odds are only used with retail-like augmentation.
 
 ### Color odds: top-grade life stone (RetailLikeAugmentationTopGradeChance)
 
@@ -178,7 +178,7 @@ Yellow, blue, purple, red — must add up to 100.
 
 - **Default:** `55,35,7,3`
 - **Allowed:** four percentages that add up to 100
-- **Needs:** [Retail-like augmentation colors](Settings-Items-Enchanting#retail-like-augmentation-colors-retaillikeaugmentation) to be On — Color odds are only used with retail-like augmentation.
+- **Needs:** [Retail-like augmentation colors](Settings-Items-Enchanting.md#retail-like-augmentation-colors-retaillikeaugmentation) to be On — Color odds are only used with retail-like augmentation.
 
 ### Items that can never be augmented (AugmentationBlackList)
 
@@ -262,9 +262,9 @@ Alternative crafting rules. If enabled, the following will be true: Crafting tak
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Crafting time](Settings-Items-Enchanting#crafting-time-altgamecreationspeed) — it only works while this is On
-- **Controls:** [Crafting experience](Settings-Items-Enchanting#crafting-experience-altgamecreationxprate) — it only works while this is On
-- **Controls:** [Crafting skill points](Settings-Items-Enchanting#crafting-skill-points-altgamecreationsprate) — it only works while this is On
+- **Controls:** [Crafting time](Settings-Items-Enchanting.md#crafting-time-altgamecreationspeed) — it only works while this is On
+- **Controls:** [Crafting experience](Settings-Items-Enchanting.md#crafting-experience-altgamecreationxprate) — it only works while this is On
+- **Controls:** [Crafting skill points](Settings-Items-Enchanting.md#crafting-skill-points-altgamecreationsprate) — it only works while this is On
 
 ### Crafting time (AltGameCreationSpeed)
 
@@ -274,7 +274,7 @@ Crafting Time multiplier. The higher the number, the more time the crafting proc
 
 - **Default:** `1`
 - **Allowed:** 0 or more times
-- **Needs:** [Crafting takes time and gives experience](Settings-Items-Enchanting#crafting-takes-time-and-gives-experience-altgamecreation) to be On — Crafting time only applies when crafting takes time.
+- **Needs:** [Crafting takes time and gives experience](Settings-Items-Enchanting.md#crafting-takes-time-and-gives-experience-altgamecreation) to be On — Crafting time only applies when crafting takes time.
 
 ### Crafting experience (AltGameCreationXpRate)
 
@@ -284,7 +284,7 @@ Additional crafting XP/SP rate multiplier.
 
 - **Default:** `1`
 - **Allowed:** 0 or more times
-- **Needs:** [Crafting takes time and gives experience](Settings-Items-Enchanting#crafting-takes-time-and-gives-experience-altgamecreation) to be On — Crafting experience only applies when crafting takes time.
+- **Needs:** [Crafting takes time and gives experience](Settings-Items-Enchanting.md#crafting-takes-time-and-gives-experience-altgamecreation) to be On — Crafting experience only applies when crafting takes time.
 
 ### Crafting skill points (AltGameCreationSpRate)
 
@@ -292,7 +292,7 @@ Additional crafting XP/SP rate multiplier.
 
 - **Default:** `1`
 - **Allowed:** 0 or more times
-- **Needs:** [Crafting takes time and gives experience](Settings-Items-Enchanting#crafting-takes-time-and-gives-experience-altgamecreation) to be On — Crafting skill points only apply when crafting takes time.
+- **Needs:** [Crafting takes time and gives experience](Settings-Items-Enchanting.md#crafting-takes-time-and-gives-experience-altgamecreation) to be On — Crafting skill points only apply when crafting takes time.
 
 ### Blacksmiths use up recipes (AltBlacksmithUseRecipes)
 
@@ -331,7 +331,7 @@ Items on ground management. Allow players to drop items on the ground.
 
 - **Default:** `600`
 - **Allowed:** 0 – 2147483647 seconds
-- **Controls:** [Also remove items dropped by players](Settings-Items-Enchanting#also-remove-items-dropped-by-players-destroyplayerdroppeditem) — it only works while this is `>0`
+- **Controls:** [Also remove items dropped by players](Settings-Items-Enchanting.md#also-remove-items-dropped-by-players-destroyplayerdroppeditem) — it only works while this is `>0`
 
 ### Remove dropped herbs after (AutoDestroyHerbTime)
 
@@ -359,8 +359,8 @@ Also delete from world misc. items dropped by players (all except equip-able ite
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Remove dropped items after](Settings-Items-Enchanting#remove-dropped-items-after-autodestroydroppeditemafter) to be `>0` — Dropped items are never removed while the removal time is 0.
-- **Controls:** [Also remove equipment dropped by players](Settings-Items-Enchanting#also-remove-equipment-dropped-by-players-destroyequipableitem) — it only works while this is On
+- **Needs:** [Remove dropped items after](Settings-Items-Enchanting.md#remove-dropped-items-after-autodestroydroppeditemafter) to be `>0` — Dropped items are never removed while the removal time is 0.
+- **Controls:** [Also remove equipment dropped by players](Settings-Items-Enchanting.md#also-remove-equipment-dropped-by-players-destroyequipableitem) — it only works while this is On
 
 ### Also remove equipment dropped by players (DestroyEquipableItem)
 
@@ -370,7 +370,7 @@ Destroy dropped equippable items (armor, weapon, jewelry). Works only if Destroy
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Also remove items dropped by players](Settings-Items-Enchanting#also-remove-items-dropped-by-players-destroyplayerdroppeditem) to be On — Player-dropped items are not being removed.
+- **Needs:** [Also remove items dropped by players](Settings-Items-Enchanting.md#also-remove-items-dropped-by-players-destroyplayerdroppeditem) to be On — Player-dropped items are not being removed.
 
 ### Players can destroy any item (DestroyAllItems)
 
@@ -389,9 +389,9 @@ Save dropped items into the database for restoring after restart.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Clear saved ground items after loading them](Settings-Items-Enchanting#clear-saved-ground-items-after-loading-them-emptydroppeditemtableafterload) — it only works while this is On
-- **Controls:** [Save ground items every](Settings-Items-Enchanting#save-ground-items-every-savedroppediteminterval) — it only works while this is On
-- **Controls:** [Delete all saved ground items on next start](Settings-Items-Enchanting#delete-all-saved-ground-items-on-next-start-cleardroppeditemtable) — it only works while this is Off
+- **Controls:** [Clear saved ground items after loading them](Settings-Items-Enchanting.md#clear-saved-ground-items-after-loading-them-emptydroppeditemtableafterload) — it only works while this is On
+- **Controls:** [Save ground items every](Settings-Items-Enchanting.md#save-ground-items-every-savedroppediteminterval) — it only works while this is On
+- **Controls:** [Delete all saved ground items on next start](Settings-Items-Enchanting.md#delete-all-saved-ground-items-on-next-start-cleardroppeditemtable) — it only works while this is Off
 
 ### Clear saved ground items after loading them (EmptyDroppedItemTableAfterLoad)
 
@@ -401,7 +401,7 @@ Enable/Disable the emptying of the stored dropped items table after items are lo
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Keep items on the ground through restarts](Settings-Items-Enchanting#keep-items-on-the-ground-through-restarts-savedroppeditem) to be On — Ground items are not being kept through restarts.
+- **Needs:** [Keep items on the ground through restarts](Settings-Items-Enchanting.md#keep-items-on-the-ground-through-restarts-savedroppeditem) to be On — Ground items are not being kept through restarts.
 
 ### Save ground items every (SaveDroppedItemInterval)
 
@@ -411,7 +411,7 @@ Time interval in minutes to save in DB items on ground. Disabled = 0. If SaveDro
 
 - **Default:** `60`
 - **Allowed:** 0 – 2147483647 minutes
-- **Needs:** [Keep items on the ground through restarts](Settings-Items-Enchanting#keep-items-on-the-ground-through-restarts-savedroppeditem) to be On — Ground items are not being kept through restarts.
+- **Needs:** [Keep items on the ground through restarts](Settings-Items-Enchanting.md#keep-items-on-the-ground-through-restarts-savedroppeditem) to be On — Ground items are not being kept through restarts.
 
 ### Delete all saved ground items on next start (ClearDroppedItemTable)
 
@@ -421,7 +421,7 @@ Delete all saved items from the database on next restart? Works only if SaveDrop
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Keep items on the ground through restarts](Settings-Items-Enchanting#keep-items-on-the-ground-through-restarts-savedroppeditem) to be Off — Only works while ground items are not kept through restarts.
+- **Needs:** [Keep items on the ground through restarts](Settings-Items-Enchanting.md#keep-items-on-the-ground-through-restarts-savedroppeditem) to be Off — Only works while ground items are not kept through restarts.
 
 ### Allow dropping several non-stackable items at once (MultipleItemDrop)
 
@@ -442,10 +442,10 @@ Enable/Disable Transmogrification System.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Controls:** [Share appearances across the account](Settings-Items-Enchanting#share-appearances-across-the-account-transmogshareaccount) — it only works while this is On
-- **Controls:** [Price to apply an appearance](Settings-Items-Enchanting#price-to-apply-an-appearance-transmogapplycost) — it only works while this is On
-- **Controls:** [Price to remove an appearance](Settings-Items-Enchanting#price-to-remove-an-appearance-transmogremovecost) — it only works while this is On
-- **Controls:** [Items that can't be used as appearances](Settings-Items-Enchanting#items-that-can-t-be-used-as-appearances-transmogbanneditemids) — it only works while this is On
+- **Controls:** [Share appearances across the account](Settings-Items-Enchanting.md#share-appearances-across-the-account-transmogshareaccount) — it only works while this is On
+- **Controls:** [Price to apply an appearance](Settings-Items-Enchanting.md#price-to-apply-an-appearance-transmogapplycost) — it only works while this is On
+- **Controls:** [Price to remove an appearance](Settings-Items-Enchanting.md#price-to-remove-an-appearance-transmogremovecost) — it only works while this is On
+- **Controls:** [Items that can't be used as appearances](Settings-Items-Enchanting.md#items-that-can-t-be-used-as-appearances-transmogbanneditemids) — it only works while this is On
 
 ### Share appearances across the account (TransmogShareAccount)
 
@@ -455,7 +455,7 @@ Make transmog sharable in the same account.
 
 - **Default:** Off
 - **Allowed:** On or Off
-- **Needs:** [Enable transmogrification](Settings-Items-Enchanting#enable-transmogrification-transmogenabled) to be On
+- **Needs:** [Enable transmogrification](Settings-Items-Enchanting.md#enable-transmogrification-transmogenabled) to be On
 
 ### Price to apply an appearance (TransmogApplyCost)
 
@@ -465,7 +465,7 @@ Transmog apply cost in Adena.
 
 - **Default:** `0`
 - **Allowed:** 0 – 2147483647 adena
-- **Needs:** [Enable transmogrification](Settings-Items-Enchanting#enable-transmogrification-transmogenabled) to be On
+- **Needs:** [Enable transmogrification](Settings-Items-Enchanting.md#enable-transmogrification-transmogenabled) to be On
 
 ### Price to remove an appearance (TransmogRemoveCost)
 
@@ -475,7 +475,7 @@ Transmog remove cost in Adena.
 
 - **Default:** `0`
 - **Allowed:** 0 – 2147483647 adena
-- **Needs:** [Enable transmogrification](Settings-Items-Enchanting#enable-transmogrification-transmogenabled) to be On
+- **Needs:** [Enable transmogrification](Settings-Items-Enchanting.md#enable-transmogrification-transmogenabled) to be On
 
 ### Items that can't be used as appearances (TransmogBannedItemIds)
 
@@ -484,7 +484,7 @@ Transmog remove cost in Adena.
 List of items that cannot be added to transmog, separated by commas.
 
 - **Allowed:** numbers separated by commas, e.g. `57,4037`
-- **Needs:** [Enable transmogrification](Settings-Items-Enchanting#enable-transmogrification-transmogenabled) to be On
+- **Needs:** [Enable transmogrification](Settings-Items-Enchanting.md#enable-transmogrification-transmogenabled) to be On
 
 ## Other item rules
 

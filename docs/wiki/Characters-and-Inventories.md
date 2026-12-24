@@ -3,7 +3,7 @@
 The **Characters** tab changes the adena and items of **player characters** in your world. The simulated players that populate the
 world are never listed.
 
-![The Characters tab](https://raw.githubusercontent.com/PlexXoniC/L2EverDream.com-Config-Editor/main/docs/images/characters.png)
+![The Characters tab](https://raw.githubusercontent.com/drizzlx/L2EverDream.com-Config-Editor/main/docs/images/characters.png)
 
 ## Before you start
 
@@ -20,11 +20,11 @@ Each character shows its level, account, **inventory slots used** of its limit, 
   (`Player.ini › MaxAdena`); 0 removes the adena.
 - **Inventory…** opens the inventory editor.
 
-Every change is backed up first (see [Backups and restore](Backups-and-Restore)).
+Every change is backed up first (see [Backups and restore](Backups-and-Restore.md)).
 
 ## The inventory editor
 
-![An inventory with a waiting delivery and the Add items panel](https://raw.githubusercontent.com/PlexXoniC/L2EverDream.com-Config-Editor/main/docs/images/inventory.png)
+![An inventory with a waiting delivery and the Add items panel](https://raw.githubusercontent.com/drizzlx/L2EverDream.com-Config-Editor/main/docs/images/inventory.png)
 
 The header shows slots used, slots used once waiting deliveries arrive, and which setting the limit comes from.
 
@@ -86,4 +86,4 @@ program adds to the existing stack straight away. No new slot and no delivery ne
 
 Every adena change, item change or removal, and queued or cancelled delivery is recorded in a change backup, with the database rows as
 they were. Restore it from the **Backups** tab while your world is running and the character is logged out. A removed item comes back
-with its original identity only if the world hasn't been restarted since. See [Backups and restore](Backups-and-Restore).
+with its original identity only if the world hasn't been restarted since. See [Backups and restore](Backups-and-Restore.md).

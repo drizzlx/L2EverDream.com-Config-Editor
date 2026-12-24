@@ -44,5 +44,5 @@ Backups are plain copies of your files, so they contain whatever those files con
 
 ## Open source
 
-The full source is on [GitHub](https://github.com/PlexXoniC/L2EverDream.com-Config-Editor) under the MIT licence. Release downloads list
+The full source is on [GitHub](https://github.com/drizzlx/L2EverDream.com-Config-Editor) under the MIT licence. Release downloads list
 SHA-256 fingerprints so you can check a download is the published one.
