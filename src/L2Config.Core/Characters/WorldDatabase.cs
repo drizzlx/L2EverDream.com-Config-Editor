@@ -615,9 +615,15 @@ public sealed partial class WorldDatabase(string connectionString)
 		catch (MySqlException ex)
 		{
 			await connection.DisposeAsync();
-			throw new WorldDatabaseException(
-				"Could not reach the world's database. It only runs while your world is running — start the world from the L2Everdream launcher, then refresh.",
-				ex);
+			var target = new MySqlConnectionStringBuilder(connectionString);
+			var reason = ex.ErrorCode switch
+			{
+				MySqlErrorCode.UnableToConnectToHost => "nothing answered there (refused or timed out). It only runs while your world is running, so start the world from the L2Everdream launcher, then refresh.",
+				MySqlErrorCode.AccessDenied or MySqlErrorCode.DatabaseAccessDenied => $"access was denied for user '{target.UserID}'.",
+				MySqlErrorCode.UnknownDatabase => "a database server answered, but it has no database of that name.",
+				_ => ex.Message,
+			};
+			throw new WorldDatabaseException($"Could not open database '{target.Database}' at {target.Server}:{target.Port}: {reason}", ex);
 		}
 	}
 

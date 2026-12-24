@@ -378,7 +378,7 @@ public sealed class ShopsViewModel : ObservableObject
 
 	private void Write(bool install)
 	{
-		if (_locations() is not { ServerRoot: { } server } || Shop is not { } shop)
+		if (_locations() is not { ServerRoot: { } server } locations || Shop is not { } shop)
 		{
 			return;
 		}
@@ -392,14 +392,16 @@ public sealed class ShopsViewModel : ObservableObject
 			install ? "gm-shop-written" : "gm-shop-removed");
 		try
 		{
+			locations.EnsureCurrent();
+			var overrides = Path.Combine(locations.DataRoot, "datapack", "overrides");
 			if (install)
 			{
-				ShopInstaller.Install(server, shop, backup);
+				ShopInstaller.Install(server, shop, backup, overrides);
 				Message = $"Written. Restart your world from the launcher and the shopkeeper will be standing in {shop.Towns.Count()} place(s).";
 			}
 			else
 			{
-				ShopInstaller.Remove(server, shop, backup);
+				ShopInstaller.Remove(server, shop, backup, overrides);
 				Message = "Removed. Restart your world from the launcher and the shopkeeper will be gone.";
 			}
 		}

@@ -20,6 +20,7 @@ public static class FullBackupRestorer
 		bool clientRunning,
 		string changeBackupsRoot)
 	{
+		locations.EnsureCurrent();
 		var backup = comparison.Backup;
 		var before = new BackupSession(changeBackupsRoot, DateTime.Now, BackupKind.BeforeRestore,
 			$"Before restoring settings from the full backup of {backup.Manifest.Created:d MMM yyyy HH:mm}");

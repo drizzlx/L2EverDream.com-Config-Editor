@@ -1,6 +1,8 @@
 using System.Text.Json;
 using L2Config.Core.Characters;
 
+using L2Config.Core.Storage;
+
 namespace L2Config.Core.Backups;
 
 /// <summary>Lists backups and restores them.</summary>
@@ -102,6 +104,10 @@ public sealed class BackupLibrary(string root)
 		{
 			return RestoreLine.Fail($"{label}: the backup copy has been changed since it was taken, so it was not used.");
 		}
+		if (context.Locations?.IsRetiredWorldFile(target) == true)
+		{
+			return RestoreLine.Fail($"{label}: it belongs to an earlier world version that is no longer used, so it was not put back.");
+		}
 		var isClient = entry.Role == "client" || IsUnder(target, context.ClientSystemDir);
 		if (isClient ? context.ClientRunning : context.WorldRunning)
 		{
@@ -168,7 +174,7 @@ public sealed class BackupLibrary(string root)
 
 public sealed record StoredBackup(string Folder, BackupManifest Manifest);
 
-public sealed record RestoreContext(bool WorldRunning, bool ClientRunning, string? ClientSystemDir, WorldDatabase? Database, InventoryLimits Limits, ItemCatalog Items);
+public sealed record RestoreContext(bool WorldRunning, bool ClientRunning, string? ClientSystemDir, WorldDatabase? Database, InventoryLimits Limits, ItemCatalog Items, L2Locations? Locations = null);
 
 public sealed record RestoreReport(IReadOnlyList<RestoreLine> Lines, string? BeforeRestoreFolder)
 {
